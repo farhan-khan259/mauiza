@@ -1,0 +1,6773 @@
+{
+ "language": "en",
+ "language_name": "English",
+ "title": "Rights I must give to the chosen character",
+ "note": "Pick a character; rights_to_give lists what a person owes that character, numbered from 1, each ending with its Quran or hadith reference.",
+ "characters": [
+  {
+   "id": 1,
+   "name": "Allah (His right over people)",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Worship Him alone.",
+     "reference": "Bukhari 2856; Quran 51:56"
+    },
+    {
+     "no": 2,
+     "right": "Do not worship anything besides Him.",
+     "reference": "Bukhari 2856"
+    },
+    {
+     "no": 3,
+     "right": "Believe in Him together with His angels, books and messengers.",
+     "reference": "Quran 2:285"
+    },
+    {
+     "no": 4,
+     "right": "Obey and submit: say 'we hear and obey' and seek His forgiveness.",
+     "reference": "Quran 2:285"
+    },
+    {
+     "no": 5,
+     "right": "Protect yourself and your family from the Fire.",
+     "reference": "Quran 66:6"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Prophet Muhammad (pbuh)",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Love him more than your children, parents and all people.",
+     "reference": "Bukhari 15"
+    },
+    {
+     "no": 2,
+     "right": "Send blessings and greetings of peace on him.",
+     "reference": "Quran 33:56"
+    },
+    {
+     "no": 3,
+     "right": "Obey him; obeying him is obeying Allah.",
+     "reference": "Quran 4:80"
+    },
+    {
+     "no": 4,
+     "right": "Follow him if you love Allah.",
+     "reference": "Quran 3:31"
+    },
+    {
+     "no": 5,
+     "right": "Accept his judgement in disputes and submit fully without resistance.",
+     "reference": "Quran 4:65"
+    },
+    {
+     "no": 6,
+     "right": "Do not put yourself ahead of Allah and His Messenger.",
+     "reference": "Quran 49:1"
+    },
+    {
+     "no": 7,
+     "right": "Do not raise your voice above his.",
+     "reference": "Quran 49:2"
+    },
+    {
+     "no": 8,
+     "right": "Do not offend or harm him.",
+     "reference": "Quran 33:57; Quran 33:53"
+    },
+    {
+     "no": 9,
+     "right": "Give him priority over yourself; he has a stronger claim on believers than they have on themselves.",
+     "reference": "Quran 33:6"
+    },
+    {
+     "no": 10,
+     "right": "Believe in him and what was revealed to him.",
+     "reference": "Quran 2:285"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Other prophets and messengers",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Believe in all messengers.",
+     "reference": "Quran 2:285"
+    },
+    {
+     "no": 2,
+     "right": "Do not draw a line between any of them in belief.",
+     "reference": "Quran 2:285; Quran 4:152"
+    },
+    {
+     "no": 3,
+     "right": "Do not prefer one prophet over another in a way that belittles the others.",
+     "reference": "Bukhari 3414"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "The Quran",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Listen to it attentively and stay silent when it is recited.",
+     "reference": "Quran 7:204"
+    },
+    {
+     "no": 2,
+     "right": "Recite it in a measured, clear way.",
+     "reference": "Quran 73:4"
+    },
+    {
+     "no": 3,
+     "right": "Touch it only in a state of purity.",
+     "reference": "Quran 56:77-79"
+    },
+    {
+     "no": 4,
+     "right": "Reflect on its verses.",
+     "reference": "Quran 38:29"
+    },
+    {
+     "no": 5,
+     "right": "Act upon it; do not neglect it.",
+     "reference": "Quran 25:30"
+    },
+    {
+     "no": 6,
+     "right": "Hold to it; Allah raises some people and lowers others by it.",
+     "reference": "Muslim 817"
+    },
+    {
+     "no": 7,
+     "right": "Follow the Quran.",
+     "reference": "Quran 6:155"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "The Prophet's wives",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Treat them as mothers of the believers.",
+     "reference": "Quran 33:6"
+    },
+    {
+     "no": 2,
+     "right": "Do not marry them after the Prophet.",
+     "reference": "Quran 33:53"
+    },
+    {
+     "no": 3,
+     "right": "Do not annoy the Prophet or his household.",
+     "reference": "Quran 33:53"
+    },
+    {
+     "no": 4,
+     "right": "Ask them for things only from behind a screen.",
+     "reference": "Quran 33:53"
+    },
+    {
+     "no": 5,
+     "right": "Do not offend the Prophet or his wives.",
+     "reference": "Quran 33:57; Quran 9:61"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Ahl al-Bayt (Prophet's family)",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Be mindful of Allah regarding them.",
+     "reference": "Muslim 2408"
+    },
+    {
+     "no": 2,
+     "right": "Hold to the Book of Allah and the Prophet's household.",
+     "reference": "Muslim 2408"
+    },
+    {
+     "no": 3,
+     "right": "Show them kinship-based kindness.",
+     "reference": "Quran 42:23"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "The Companions",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not revile or abuse them.",
+     "reference": "Bukhari 3673; Muslim 2540"
+    },
+    {
+     "no": 2,
+     "right": "Love the Ansar; loving them is a sign of faith and hating them a sign of hypocrisy.",
+     "reference": "Bukhari 3783; Muslim 75"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Scholars (ulama)",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ask them when you do not know.",
+     "reference": "Quran 16:43"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Angels (general)",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Believe in them as one of the pillars of faith.",
+     "reference": "Quran 2:285"
+    },
+    {
+     "no": 2,
+     "right": "Do not bring foul smells into the mosque, because angels are bothered by what bothers people.",
+     "reference": "Muslim 564"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Jinn (believing)",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not use bones or dung for istinja, because they are food and fodder for believing jinn.",
+     "reference": "Muslim 450"
+    },
+    {
+     "no": 2,
+     "right": "Leave bones for their food; any bone over which Allah's name is mentioned becomes meat for them.",
+     "reference": "Muslim 450"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Jinn (disbelieving) and shayateen",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Guard against Iblis and his followers, who see humans while humans cannot see them.",
+     "reference": "Quran 7:27"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "The believing dead (souls)",
+   "group": "A",
+   "group_name": "Allah, the Prophet, the Book and the unseen",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pray for their forgiveness and mercy.",
+     "reference": "Abu Dawud 3221; Quran 59:10"
+    },
+    {
+     "no": 2,
+     "right": "Pray the funeral prayer for them.",
+     "reference": "Muslim 948"
+    },
+    {
+     "no": 3,
+     "right": "Ask Allah to keep them steadfast after burial.",
+     "reference": "Abu Dawud 3221"
+    },
+    {
+     "no": 4,
+     "right": "Give ongoing charity whose reward reaches them.",
+     "reference": "Muslim 1631"
+    },
+    {
+     "no": 5,
+     "right": "Spread beneficial knowledge in their name.",
+     "reference": "Muslim 1631"
+    },
+    {
+     "no": 6,
+     "right": "Raise righteous children who pray for them.",
+     "reference": "Muslim 1631"
+    },
+    {
+     "no": 7,
+     "right": "Give charity on their behalf.",
+     "reference": "Bukhari 1388; Muslim 1004"
+    },
+    {
+     "no": 8,
+     "right": "Repay their debts, since the soul stays held by debt until paid.",
+     "reference": "Tirmidhi 1078"
+    },
+    {
+     "no": 9,
+     "right": "Fast for them any fasting they owed.",
+     "reference": "Bukhari 1952; Muslim 1147"
+    },
+    {
+     "no": 10,
+     "right": "Perform an obligatory or vowed Hajj on their behalf.",
+     "reference": "Bukhari 1852"
+    },
+    {
+     "no": 11,
+     "right": "Fulfil their valid vows of obedience.",
+     "reference": "Bukhari 6698; Muslim 1638"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Father",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do good to him.",
+     "reference": "Quran 4:36; Quran 17:23"
+    },
+    {
+     "no": 2,
+     "right": "Lower the wing of humility to him out of mercy.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 3,
+     "right": "Make dua for him.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 4,
+     "right": "Bring him happiness and seek his pleasure.",
+     "reference": "Tirmidhi 1899,1900"
+    },
+    {
+     "no": 5,
+     "right": "Spend on him if he is in need and you are able.",
+     "reference": "Ibn Majah 2291"
+    },
+    {
+     "no": 6,
+     "right": "In old age, be patient with his weakness.",
+     "reference": "Muslim 2551a; Quran 17:23"
+    },
+    {
+     "no": 7,
+     "right": "In old age, help with his affairs.",
+     "reference": "Muslim 2551a"
+    },
+    {
+     "no": 8,
+     "right": "In old age, serve and care for him.",
+     "reference": "Muslim 2551a"
+    },
+    {
+     "no": 9,
+     "right": "Obey him in what is right.",
+     "reference": "Bukhari 7257; Muslim 1840"
+    },
+    {
+     "no": 10,
+     "right": "Do not obey him in associating partners with Allah.",
+     "reference": "Quran 31:15"
+    },
+    {
+     "no": 11,
+     "right": "Keep accompanying him kindly in this world even then.",
+     "reference": "Quran 31:15"
+    },
+    {
+     "no": 12,
+     "right": "Do not disobey him, which is a major sin.",
+     "reference": "Bukhari 2654; Muslim 87"
+    },
+    {
+     "no": 13,
+     "right": "After his death, make dua for him.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 14,
+     "right": "After his death, seek forgiveness for him.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 15,
+     "right": "After his death, honour his friends.",
+     "reference": "Muslim 2552b"
+    },
+    {
+     "no": 16,
+     "right": "If he is non-Muslim, honour him and treat him kindly, but do not obey him in disbelief or sin.",
+     "reference": "Quran 31:15"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Mother",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do good to her and be thankful to her.",
+     "reference": "Quran 46:15; Quran 31:14"
+    },
+    {
+     "no": 2,
+     "right": "Make dua for her, in life and after her death.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 3,
+     "right": "In old age, serve her and do not neglect her.",
+     "reference": "Muslim 2551"
+    },
+    {
+     "no": 4,
+     "right": "In old age, serve and care for her.",
+     "reference": "Muslim 2551"
+    },
+    {
+     "no": 5,
+     "right": "Obey her in what is right, but not in sin.",
+     "reference": "Bukhari 7257; Muslim 1840; Quran 31:15"
+    },
+    {
+     "no": 6,
+     "right": "Even when she commands sin, keep treating her with kindness and gentle speech.",
+     "reference": "Quran 31:15"
+    },
+    {
+     "no": 7,
+     "right": "Refuse sinful requests while still treating her well.",
+     "reference": "Quran 31:15"
+    },
+    {
+     "no": 8,
+     "right": "If she is non-Muslim, keep kindness and family ties with her.",
+     "reference": "Bukhari 2620; Muslim 1003"
+    },
+    {
+     "no": 9,
+     "right": "Do not disobey her, which is a major sin.",
+     "reference": "Bukhari 2654; Muslim 87; Bukhari 2408"
+    },
+    {
+     "no": 10,
+     "right": "Give her priority in good companionship, she is named three times before the father.",
+     "reference": "Bukhari 5971; Muslim 2548"
+    },
+    {
+     "no": 11,
+     "right": "After her death, give charity on her behalf.",
+     "reference": "Bukhari 2756; Muslim 1004"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Grandfather",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Respect him as an elder; one who does not honour elders is not of us.",
+     "reference": "Abu Dawud 4943"
+    },
+    {
+     "no": 2,
+     "right": "Keep ties with him as a relative.",
+     "reference": "Quran 4:1"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Grandmother",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Keep ties with her as a relative.",
+     "reference": "Quran 4:1"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Step-mother",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not marry your father's wives; they are forbidden.",
+     "reference": "Quran 4:22"
+    },
+    {
+     "no": 2,
+     "right": "Do not backbite her.",
+     "reference": "Quran 49:12"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Foster father (milk father)",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not marry his daughters; marriage with them is forbidden through milk.",
+     "reference": "Bukhari 2645; Muslim 1444; Quran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "He is your mahram through nursing; do not marry him.",
+     "reference": "Muslim 1445"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Parents who are non-Muslim",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Keep kind companionship with them in this world.",
+     "reference": "Quran 31:15"
+    },
+    {
+     "no": 2,
+     "right": "Do not obey them if they order shirk or sin.",
+     "reference": "Quran 29:8; Quran 31:15"
+    },
+    {
+     "no": 3,
+     "right": "Visit and maintain ties with them.",
+     "reference": "Bukhari 2620; Muslim 1003"
+    },
+    {
+     "no": 4,
+     "right": "Obey them only in what is right.",
+     "reference": "Bukhari 7257; Muslim 1840"
+    },
+    {
+     "no": 5,
+     "right": "Do not seek forgiveness for them after death if they died in disbelief.",
+     "reference": "Quran 9:113"
+    },
+    {
+     "no": 6,
+     "right": "Invite them to Islam gently.",
+     "reference": "Bukhari 2937; Quran 16:125"
+    },
+    {
+     "no": 7,
+     "right": "Pray for their guidance.",
+     "reference": "Bukhari 2937; Quran 16:125"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Elderly parent in care",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not say a word of irritation to them, and do not scold them.",
+     "reference": "Quran 17:23"
+    },
+    {
+     "no": 2,
+     "right": "Speak to them with honourable words.",
+     "reference": "Quran 17:23"
+    },
+    {
+     "no": 3,
+     "right": "Lower the wing of humility to them with mercy.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 4,
+     "right": "Pray for mercy for them.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 5,
+     "right": "Give the mother first claim to good companionship, then the mother again, then the mother, then the father.",
+     "reference": "Bukhari 5971; Muslim 2548"
+    },
+    {
+     "no": 6,
+     "right": "Serve them and strive for their needs; this ranks above voluntary jihad.",
+     "reference": "Bukhari 3004; Muslim 2549"
+    },
+    {
+     "no": 7,
+     "right": "Honour them; honouring parents is among the most beloved deeds after timely prayer.",
+     "reference": "Bukhari 527; Muslim 85"
+    },
+    {
+     "no": 8,
+     "right": "Be grateful to them.",
+     "reference": "Quran 31:14"
+    },
+    {
+     "no": 9,
+     "right": "Provide for them when they need and you are able.",
+     "reference": "Quran 2:215"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Son",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protect them from the Fire and answer for them as a shepherd for the flock.",
+     "reference": "Bukhari 7138; Muslim 1829; Quran 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Choose a righteous spouse, as a means of protecting future children.",
+     "reference": "Bukhari 5090; Muslim 1466"
+    },
+    {
+     "no": 3,
+     "right": "Attribute the child correctly to the father.",
+     "reference": "Quran 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Give a permissible, good name.",
+     "reference": "Muslim 2132"
+    },
+    {
+     "no": 5,
+     "right": "Nurse the child for up to two years.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Provide safe food, care and breastfeeding.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 7,
+     "right": "Provide reasonable financial maintenance.",
+     "reference": "Bukhari 5364; Muslim 1714"
+    },
+    {
+     "no": 8,
+     "right": "Show mercy and affection to children, such as kissing them.",
+     "reference": "Bukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 9,
+     "right": "Be merciful and gentle with children, not harsh.",
+     "reference": "Bukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 10,
+     "right": "Raise them on Tawheed and teach them to pray.",
+     "reference": "Bukhari 1358; Abu Dawud 495; Quran 31:13"
+    },
+    {
+     "no": 11,
+     "right": "Be just between children in gifts and treatment.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 12,
+     "right": "Make dua for their guidance.",
+     "reference": "Quran 25:74"
+    },
+    {
+     "no": 13,
+     "right": "Never curse them in anger.",
+     "reference": "Muslim 3009"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Daughter",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protect them from the Fire and answer for them as a shepherd for the flock.",
+     "reference": "Bukhari 7138; Muslim 1829; Quran 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Choose a righteous spouse, as a means of protecting future children.",
+     "reference": "Bukhari 5090; Muslim 1466"
+    },
+    {
+     "no": 3,
+     "right": "Attribute the child correctly to the father.",
+     "reference": "Quran 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Give a permissible, good name.",
+     "reference": "Muslim 2132"
+    },
+    {
+     "no": 5,
+     "right": "Nurse the child for up to two years.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Provide safe food, care and breastfeeding.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 7,
+     "right": "Provide reasonable financial maintenance.",
+     "reference": "Bukhari 5364; Muslim 1714"
+    },
+    {
+     "no": 8,
+     "right": "Show mercy and affection to children, such as kissing them.",
+     "reference": "Bukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 9,
+     "right": "Be merciful and gentle with children, not harsh.",
+     "reference": "Bukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 10,
+     "right": "Raise them on Tawheed and teach them to pray.",
+     "reference": "Bukhari 1358; Abu Dawud 495; Quran 31:13"
+    },
+    {
+     "no": 11,
+     "right": "Be just between children in gifts and treatment.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 12,
+     "right": "Make dua for their guidance.",
+     "reference": "Quran 25:74"
+    },
+    {
+     "no": 13,
+     "right": "Never curse them in anger.",
+     "reference": "Muslim 3009"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Unborn child",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not kill children for fear of poverty.",
+     "reference": "Quran 6:151; Quran 17:31"
+    },
+    {
+     "no": 2,
+     "right": "Delay the punishment of a pregnant woman until she gives birth and weans the child.",
+     "reference": "Muslim 1695"
+    },
+    {
+     "no": 3,
+     "right": "Provide maintenance to a pregnant divorced woman until delivery.",
+     "reference": "Quran 65:6"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Newborn",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give tahnik: rub a chewed date in his mouth.",
+     "reference": "Bukhari 5467; Muslim 2145"
+    },
+    {
+     "no": 2,
+     "right": "Name him on the seventh day.",
+     "reference": "Abu Dawud 2838; Tirmidhi 1522; Nasa'i 4220"
+    },
+    {
+     "no": 3,
+     "right": "Perform his aqiqah, since every child is pledged for it.",
+     "reference": "Abu Dawud 2838; Tirmidhi 1522; Nasa'i 4220"
+    },
+    {
+     "no": 4,
+     "right": "Circumcise a male child; it is among the fitrah practices.",
+     "reference": "Bukhari 5889; Muslim 257"
+    },
+    {
+     "no": 5,
+     "right": "Take responsibility for his upbringing, as a shepherd for his flock.",
+     "reference": "Bukhari 893; Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Seek refuge for him in Allah.",
+     "reference": "Bukhari 3371"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Breastfed infant",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Let him be nursed for two full years if nursing is to be completed.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 2,
+     "right": "Provide the nursing mother's food and clothing in a fair way.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 3,
+     "right": "If the mother is divorced, give her a wage for suckling.",
+     "reference": "Quran 65:6"
+    },
+    {
+     "no": 4,
+     "right": "Consult each other and agree on weaning.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 5,
+     "right": "Hire another nurse if the mother cannot nurse.",
+     "reference": "Quran 65:6"
+    },
+    {
+     "no": 6,
+     "right": "Do not be stingy: give reasonable maintenance when the mother asks.",
+     "reference": "Bukhari 5364; Muslim 1714"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Toddler / young child",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Show him mercy, affection and kissing.",
+     "reference": "Bukhari 5997"
+    },
+    {
+     "no": 2,
+     "right": "Treat him with the tenderness a mother shows her child.",
+     "reference": "Bukhari 5999"
+    },
+    {
+     "no": 3,
+     "right": "Breastfeed him for up to two full years when you wish to complete nursing.",
+     "reference": "Quran 2:233; Quran 46:15"
+    },
+    {
+     "no": 4,
+     "right": "Provide his food and clothing in a fair measure.",
+     "reference": "Quran 2:233; Quran 65:7"
+    },
+    {
+     "no": 5,
+     "right": "Raise him on the natural religion and do not turn him away from it.",
+     "reference": "Bukhari 1385; Bukhari 1358"
+    },
+    {
+     "no": 6,
+     "right": "Protect him from the Fire through upbringing and guidance.",
+     "reference": "Quran 66:6"
+    },
+    {
+     "no": 7,
+     "right": "Give him an aqiqah on the seventh day.",
+     "reference": "Bukhari 5472; Abu Dawud 2838"
+    },
+    {
+     "no": 8,
+     "right": "Give him a good name on the seventh day.",
+     "reference": "Abu Dawud 2838"
+    },
+    {
+     "no": 9,
+     "right": "Treat him equally with his siblings in gifts and affection.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 10,
+     "right": "Be patient when he wets you and clean up calmly.",
+     "reference": "Bukhari 6002"
+    },
+    {
+     "no": 11,
+     "right": "Carry him.",
+     "reference": "Bukhari 516; Muslim 543"
+    },
+    {
+     "no": 12,
+     "right": "Do not curse him.",
+     "reference": "Muslim 3009"
+    },
+    {
+     "no": 13,
+     "right": "Allow him to play.",
+     "reference": "Bukhari 6130"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "name": "School-age child",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Command him to pray at age seven.",
+     "reference": "Abu Dawud 495"
+    },
+    {
+     "no": 2,
+     "right": "Separate his bed from his siblings' at age ten.",
+     "reference": "Abu Dawud 495"
+    },
+    {
+     "no": 3,
+     "right": "Discipline him for neglecting prayer at age ten.",
+     "reference": "Abu Dawud 495"
+    },
+    {
+     "no": 4,
+     "right": "Guard him from the Fire through teaching and upbringing.",
+     "reference": "Quran 66:6"
+    },
+    {
+     "no": 5,
+     "right": "Guide him, as a shepherd is responsible for his flock.",
+     "reference": "Bukhari 893; Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Command your family to pray and stay steady in it yourself.",
+     "reference": "Quran 20:132"
+    },
+    {
+     "no": 7,
+     "right": "Teach him tawhid.",
+     "reference": "Quran 31:13-19"
+    },
+    {
+     "no": 8,
+     "right": "Teach him good conduct and respect.",
+     "reference": "Quran 31:13-19"
+    },
+    {
+     "no": 9,
+     "right": "Teach him knowledge, since seeking it is a duty.",
+     "reference": "Ibn Majah 224"
+    },
+    {
+     "no": 10,
+     "right": "Teach him table manners kindly, e.g. eat with the right hand and what is near you.",
+     "reference": "Bukhari 5376; Muslim 2022"
+    },
+    {
+     "no": 11,
+     "right": "Treat him with kindness and patience.",
+     "reference": "Bukhari 6038; Muslim 2309"
+    },
+    {
+     "no": 12,
+     "right": "Greet him with salam.",
+     "reference": "Bukhari 6247; Muslim 2168"
+    },
+    {
+     "no": 13,
+     "right": "Do not strike him on the face.",
+     "reference": "Muslim 2612"
+    },
+    {
+     "no": 14,
+     "right": "Train him gradually in fasting at a level he can bear.",
+     "reference": "Bukhari 1960; Muslim 1136"
+    },
+    {
+     "no": 15,
+     "right": "Treat him equally with his siblings.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Teenager / youth",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Guide him in faith and keep him from the Fire.",
+     "reference": "Quran 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Teach him tawhid and good conduct with gentleness.",
+     "reference": "Quran 31:13; Quran 31:17-19"
+    },
+    {
+     "no": 3,
+     "right": "Command him to pray and help him keep it.",
+     "reference": "Quran 20:132"
+    },
+    {
+     "no": 4,
+     "right": "Deal with him gently.",
+     "reference": "Quran 3:159"
+    },
+    {
+     "no": 5,
+     "right": "Consult him.",
+     "reference": "Quran 3:159"
+    },
+    {
+     "no": 6,
+     "right": "Hear his opinion.",
+     "reference": "Quran 37:102"
+    },
+    {
+     "no": 7,
+     "right": "Advise him against harmful dreams or risks without suspicion.",
+     "reference": "Quran 12:5"
+    },
+    {
+     "no": 8,
+     "right": "Recognise and respect him as a believing youth.",
+     "reference": "Quran 18:13"
+    },
+    {
+     "no": 9,
+     "right": "Encourage his worship in youth, which earns shade on the Day of Judgement.",
+     "reference": "Bukhari 660"
+    },
+    {
+     "no": 10,
+     "right": "Teach him to preserve Allah's limits so Allah preserves him.",
+     "reference": "Tirmidhi 2516"
+    },
+    {
+     "no": 11,
+     "right": "Respect his privacy; seek permission to enter.",
+     "reference": "Quran 24:58-59"
+    },
+    {
+     "no": 12,
+     "right": "Do not spy on him or suspect him without cause.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 13,
+     "right": "Pay attention to who his friends are, since a man follows his friend's religion.",
+     "reference": "Abu Dawud 4833; Tirmidhi 2378"
+    },
+    {
+     "no": 14,
+     "right": "Treat him justly among his siblings.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 15,
+     "right": "Do not curse him in anger.",
+     "reference": "Muslim 3009"
+    },
+    {
+     "no": 16,
+     "right": "Advise him and help him to marry when able.",
+     "reference": "Bukhari 5066; Muslim 1400"
+    },
+    {
+     "no": 17,
+     "right": "Do not force them into marriage; seek their consent.",
+     "reference": "Bukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 18,
+     "right": "Give him real responsibility.",
+     "reference": "Bukhari 4469"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Adopted child",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Let him keep his real father's name and lineage; call him by his father's name.",
+     "reference": "Bukhari 4782; Quran 33:5"
+    },
+    {
+     "no": 2,
+     "right": "Do not treat him in law as a true son; adoption does not create lineage.",
+     "reference": "Quran 33:4"
+    },
+    {
+     "no": 3,
+     "right": "If his father is unknown, treat him as a brother in religion and a ward.",
+     "reference": "Quran 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Do not falsely attribute him to someone who is not his father.",
+     "reference": "Bukhari 6766; Muslim 63"
+    },
+    {
+     "no": 5,
+     "right": "Show him kindness and care.",
+     "reference": "Bukhari 5304"
+    },
+    {
+     "no": 6,
+     "right": "Give him a voluntary gift or bequest instead of inheritance.",
+     "reference": "Quran 33:6"
+    },
+    {
+     "no": 7,
+     "right": "Observe hijab with him as with other people, since adoption does not make him a mahram.",
+     "reference": "Bukhari 5088; Muslim 1453"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "name": "Abandoned (found) child",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Save his life; saving one life is like saving all mankind.",
+     "reference": "Quran 5:32"
+    },
+    {
+     "no": 2,
+     "right": "Help him to the best of your ability, since helping in goodness is a duty.",
+     "reference": "Quran 5:2"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Child born out of wedlock",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not make him carry the sin of his parents.",
+     "reference": "Quran 6:164; Quran 17:15"
+    },
+    {
+     "no": 2,
+     "right": "Do not blame him for another's deed.",
+     "reference": "Quran 35:18; Quran 53:38"
+    },
+    {
+     "no": 3,
+     "right": "Treat him as born on the natural religion.",
+     "reference": "Bukhari 1385; Muslim 2658"
+    },
+    {
+     "no": 4,
+     "right": "Do not mock him or insult him by names.",
+     "reference": "Quran 49:11"
+    },
+    {
+     "no": 5,
+     "right": "Preserve his right to life and nursing.",
+     "reference": "Muslim 1695"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Orphan (fatherless)",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protect his property and do not eat it unjustly.",
+     "reference": "Quran 4:10; Quran 4:2; Quran 6:152; Quran 17:34"
+    },
+    {
+     "no": 2,
+     "right": "Do not oppress him or drive him away.",
+     "reference": "Quran 93:9; Quran 107:1-2"
+    },
+    {
+     "no": 3,
+     "right": "Speak kindly to him.",
+     "reference": "Quran 4:8"
+    },
+    {
+     "no": 4,
+     "right": "Honour the orphan and be gracious to him.",
+     "reference": "Quran 89:17"
+    },
+    {
+     "no": 5,
+     "right": "Manage his affairs for his good.",
+     "reference": "Quran 2:220"
+    },
+    {
+     "no": 6,
+     "right": "Show him kindness together with parents and relatives.",
+     "reference": "Quran 2:83; Quran 4:36"
+    },
+    {
+     "no": 7,
+     "right": "Feed him even when food is dear.",
+     "reference": "Quran 76:8"
+    },
+    {
+     "no": 8,
+     "right": "Sponsor him.",
+     "reference": "Bukhari 5304; Bukhari 6005"
+    },
+    {
+     "no": 9,
+     "right": "Do not consume his property; it is among the destructive sins.",
+     "reference": "Bukhari 2766; Muslim 89"
+    },
+    {
+     "no": 10,
+     "right": "Do not leave his property with a weak or unfit guardian.",
+     "reference": "Muslim 1826"
+    },
+    {
+     "no": 11,
+     "right": "Stop treating him as an orphan after puberty.",
+     "reference": "Abu Dawud 2873"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Orphan's guardian",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Allow a poor guardian to take a reasonable amount.",
+     "reference": "Quran 4:6"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "name": "Child with disability",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not blame him or hold him to a burden he cannot bear; there is no blame on the blind, lame or sick.",
+     "reference": "Quran 24:61; Quran 48:17"
+    },
+    {
+     "no": 2,
+     "right": "Do not frown at him or turn him away.",
+     "reference": "Quran 80:1-10"
+    },
+    {
+     "no": 3,
+     "right": "Take him as equal in worth; Allah looks at hearts and deeds, not bodies.",
+     "reference": "Muslim 2564"
+    },
+    {
+     "no": 4,
+     "right": "Be merciful to him, since whoever is not merciful will not be shown mercy.",
+     "reference": "Bukhari 5997"
+    },
+    {
+     "no": 5,
+     "right": "Treat him kindly and do not mock him, since mockery is forbidden.",
+     "reference": "Quran 49:11"
+    },
+    {
+     "no": 6,
+     "right": "Excuse him from duties he cannot do.",
+     "reference": "Quran 9:91"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "name": "Child in war zone",
+   "group": "B",
+   "group_name": "Parents, grandparents, children",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not kill him.",
+     "reference": "Bukhari 3014; Muslim 1744"
+    },
+    {
+     "no": 2,
+     "right": "Do not kill him in fighting; keep the limits of fighting.",
+     "reference": "Quran 2:190"
+    },
+    {
+     "no": 3,
+     "right": "Protect him, as taking a life unjustly is forbidden.",
+     "reference": "Quran 6:151; Quran 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Do not separate him from his mother if captured.",
+     "reference": "Tirmidhi 1566"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Husband",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not refuse intimacy without a Shariah, health or harm-related excuse.",
+     "reference": "Bukhari 5193"
+    },
+    {
+     "no": 2,
+     "right": "Do not observe voluntary fasting while he is present without his permission.",
+     "reference": "Bukhari 5195; Muslim 1026"
+    },
+    {
+     "no": 3,
+     "right": "Do not admit anyone he reasonably objects to into his home without his permission.",
+     "reference": "Bukhari 5195; Muslim 1026"
+    },
+    {
+     "no": 4,
+     "right": "Guard his home and property, as you are responsible for it.",
+     "reference": "Bukhari 5200; Muslim 1829"
+    },
+    {
+     "no": 5,
+     "right": "Safeguard the husband's home and property as a trust.",
+     "reference": "Bukhari 5200; Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Care for the children honorably.",
+     "reference": "Bukhari 5200; Muslim 1829"
+    },
+    {
+     "no": 7,
+     "right": "Treat your spouse kindly, even when you dislike something in them.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 8,
+     "right": "Do not disclose private marital intimacies to others.",
+     "reference": "Muslim 1437"
+    },
+    {
+     "no": 9,
+     "right": "When a dispute becomes serious, seek a trustworthy reconciler; two arbiters, one from each family.",
+     "reference": "Quran 4:35"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Wife",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pay her mahr; it is her exclusive right and do not take it without her genuine consent.",
+     "reference": "Quran 4:4"
+    },
+    {
+     "no": 2,
+     "right": "Provide her food, clothing, housing and basic needs honorably.",
+     "reference": "Muslim 1218; Quran 65:7; Quran 65:6"
+    },
+    {
+     "no": 3,
+     "right": "Provide by reasonable sufficiency, not extravagance or stinginess.",
+     "reference": "Bukhari 5364; Muslim 1714"
+    },
+    {
+     "no": 4,
+     "right": "Feed her when you eat and clothe her when you clothe yourself.",
+     "reference": "Abu Dawud 2142"
+    },
+    {
+     "no": 5,
+     "right": "Do not strike her face.",
+     "reference": "Abu Dawud 2142"
+    },
+    {
+     "no": 6,
+     "right": "Do not insult her.",
+     "reference": "Abu Dawud 2142"
+    },
+    {
+     "no": 7,
+     "right": "Do not forsake her except within the home.",
+     "reference": "Abu Dawud 2142"
+    },
+    {
+     "no": 8,
+     "right": "Do not neglect her rights through excessive extra worship.",
+     "reference": "Bukhari 5199"
+    },
+    {
+     "no": 9,
+     "right": "Do not harm her.",
+     "reference": "Quran 65:6; Quran 2:231"
+    },
+    {
+     "no": 10,
+     "right": "Help your family establish prayer and learn what they need to know.",
+     "reference": "Quran 66:6"
+    },
+    {
+     "no": 11,
+     "right": "If you have more than one wife, be just between them.",
+     "reference": "Abu Dawud 2133"
+    },
+    {
+     "no": 12,
+     "right": "Take part in household work.",
+     "reference": "Bukhari 676"
+    },
+    {
+     "no": 13,
+     "right": "Treat her fairly and with kindness, even when you dislike something in her.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 14,
+     "right": "Do not disclose private marital intimacies to others.",
+     "reference": "Muslim 1437"
+    },
+    {
+     "no": 15,
+     "right": "When a dispute becomes serious, seek a trustworthy reconciler; two arbiters, one from each family.",
+     "reference": "Quran 4:35"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "name": "Second, third, fourth wife",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Treat all your wives with justice equally, or else marry only one.",
+     "reference": "Quran 4:3"
+    },
+    {
+     "no": 2,
+     "right": "Do not leave her like one suspended when you cannot be fully just in feelings.",
+     "reference": "Quran 4:129"
+    },
+    {
+     "no": 3,
+     "right": "Do not favour one wife against another.",
+     "reference": "Abu Dawud 2133"
+    },
+    {
+     "no": 4,
+     "right": "Give her an equal share of nights.",
+     "reference": "Abu Dawud 2135"
+    },
+    {
+     "no": 5,
+     "right": "Provide her food and clothing in a fitting manner.",
+     "reference": "Muslim 1218; Quran 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Live with her kindly.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 7,
+     "right": "Let her settle by agreement and give up her day if she chooses.",
+     "reference": "Bukhari 5212; Quran 4:128"
+    },
+    {
+     "no": 8,
+     "right": "Treat her fairly on travel by drawing lots.",
+     "reference": "Bukhari 2593; Muslim 2445"
+    },
+    {
+     "no": 9,
+     "right": "Give a new bride her extra nights, then return to equal rotation.",
+     "reference": "Bukhari 5213; Muslim 1461"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "name": "Fiance / fiancee",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not propose over their engagement until it ends or permission is given.",
+     "reference": "Bukhari 5142"
+    },
+    {
+     "no": 2,
+     "right": "Do not make open proposals during the waiting period; use only indirect hints.",
+     "reference": "Quran 2:235"
+    },
+    {
+     "no": 3,
+     "right": "Deal honestly with them; whoever deceives is not one of us.",
+     "reference": "Muslim 101"
+    },
+    {
+     "no": 4,
+     "right": "Give honest advice about the suitor.",
+     "reference": "Muslim 1480"
+    },
+    {
+     "no": 5,
+     "right": "Let them look at each other before marriage, within limits.",
+     "reference": "Abu Dawud 2082; Tirmidhi 1087"
+    },
+    {
+     "no": 6,
+     "right": "Look at them otherwise only with lowered gazes.",
+     "reference": "Quran 24:30"
+    },
+    {
+     "no": 7,
+     "right": "Do not be alone with them before the contract.",
+     "reference": "Bukhari 5233; Muslim 1341"
+    },
+    {
+     "no": 8,
+     "right": "Ask for her consent; do not force her.",
+     "reference": "Bukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 9,
+     "right": "Involve her wali.",
+     "reference": "Abu Dawud 2085; Tirmidhi 1101; Ibn Majah 1881"
+    },
+    {
+     "no": 10,
+     "right": "Give the dower as a gift.",
+     "reference": "Quran 4:4"
+    },
+    {
+     "no": 11,
+     "right": "Keep your promises to them.",
+     "reference": "Quran 5:1; Quran 17:34"
+    },
+    {
+     "no": 12,
+     "right": "Advise them to pray istikhara.",
+     "reference": "Bukhari 1166"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Bride",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ask a previously married woman for her consent before marriage.",
+     "reference": "Bukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 2,
+     "right": "Seek a virgin's permission before marriage.",
+     "reference": "Bukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 3,
+     "right": "Treat a virgin's silence as her consent.",
+     "reference": "Bukhari 5136"
+    },
+    {
+     "no": 4,
+     "right": "Provide her with a wali, as the marriage needs one for validity.",
+     "reference": "Abu Dawud 2085; Tirmidhi 1101; Ibn Majah 1881"
+    },
+    {
+     "no": 5,
+     "right": "If no eligible wali exists, let the ruler or judge act as wali.",
+     "reference": "Abu Dawud 2083; Tirmidhi 1102; Ibn Majah 1879"
+    },
+    {
+     "no": 6,
+     "right": "Do not block a suitable man she accepts without a valid reason.",
+     "reference": "Quran 2:232"
+    },
+    {
+     "no": 7,
+     "right": "Give her the mahr; it is hers alone and must be given willingly.",
+     "reference": "Quran 4:4"
+    },
+    {
+     "no": 8,
+     "right": "Do not take any of her mahr without her free, willing consent.",
+     "reference": "Quran 4:4; Quran 4:20"
+    },
+    {
+     "no": 9,
+     "right": "If no mahr was named, give her a mahr like that of women of her family.",
+     "reference": "Abu Dawud 2114; Tirmidhi 1145; Nasa'i 3354"
+    },
+    {
+     "no": 10,
+     "right": "If you divorce her before consummation with no mahr named, give her a fair gift.",
+     "reference": "Quran 2:236"
+    },
+    {
+     "no": 11,
+     "right": "If you divorce her before consummation with a mahr named, give her half of it.",
+     "reference": "Quran 2:237"
+    },
+    {
+     "no": 12,
+     "right": "Fulfill the valid conditions agreed in the contract.",
+     "reference": "Bukhari 2721; Muslim 1418"
+    },
+    {
+     "no": 13,
+     "right": "Honor the marriage as a firm covenant and treat her kindly.",
+     "reference": "Quran 4:21; Quran 4:19"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "name": "Divorced woman",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Carry out divorce with honour; never use it to harm her.",
+     "reference": "Quran 2:231"
+    },
+    {
+     "no": 2,
+     "right": "Do not expel her from the marital home during a revocable iddah.",
+     "reference": "Quran 65:1"
+    },
+    {
+     "no": 3,
+     "right": "Give her housing during a revocable iddah; maintain her if pregnant.",
+     "reference": "Quran 65:6; Quran 2:233"
+    },
+    {
+     "no": 4,
+     "right": "If she is pregnant, give her maintenance and housing until delivery.",
+     "reference": "Quran 65:6"
+    },
+    {
+     "no": 5,
+     "right": "After consummation, pay the full agreed mahr.",
+     "reference": "Quran 4:20; Quran 2:229"
+    },
+    {
+     "no": 6,
+     "right": "If you divorce her before consummation with a mahr named, give her half.",
+     "reference": "Quran 2:237"
+    },
+    {
+     "no": 7,
+     "right": "Give her a divorce gift.",
+     "reference": "Quran 2:241; Quran 2:236"
+    },
+    {
+     "no": 8,
+     "right": "Leave her own money, salary and property hers.",
+     "reference": "Quran 4:32"
+    },
+    {
+     "no": 9,
+     "right": "Do not take back what you gave her, except in khul' by her agreement.",
+     "reference": "Quran 4:20; Quran 2:229"
+    },
+    {
+     "no": 10,
+     "right": "Take her back only for reconciliation, not to harm her.",
+     "reference": "Quran 2:228; Quran 2:231"
+    },
+    {
+     "no": 11,
+     "right": "After her iddah, do not prevent her from remarrying.",
+     "reference": "Quran 2:232"
+    },
+    {
+     "no": 12,
+     "right": "Pay fair maintenance for the nursing mother and child; do not harm either over the child.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 13,
+     "right": "Part with kindness; do not harm or oppress her.",
+     "reference": "Quran 2:229"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "name": "Divorced husband",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Let him take his wife back during a revocable iddah without a new contract.",
+     "reference": "Quran 2:228"
+    },
+    {
+     "no": 2,
+     "right": "Let him take her back or let her go with kindness.",
+     "reference": "Quran 65:2; Quran 2:229"
+    },
+    {
+     "no": 3,
+     "right": "Do not harm the father over his child; decide weaning and care by mutual consultation.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 4,
+     "right": "Let him marry another woman (up to four, justly), but not women forbidden to him.",
+     "reference": "Quran 4:3; Quran 4:23"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "name": "Widow",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Let her stay in the home where she lived when her husband died until the iddah ends.",
+     "reference": "Abu Dawud 2300; Tirmidhi 1204; Nasa'i 3529"
+    },
+    {
+     "no": 2,
+     "right": "Give her one-eighth if he left children, one-fourth if none.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 3,
+     "right": "Pay estate debts, including any unpaid mahr, before dividing inheritance.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 4,
+     "right": "If he died before consummation with no mahr named, give her a comparable mahr.",
+     "reference": "Abu Dawud 2114; Tirmidhi 1145; Nasa'i 3354"
+    },
+    {
+     "no": 5,
+     "right": "If he died before consummation with no mahr named, let her inherit.",
+     "reference": "Abu Dawud 2114; Tirmidhi 1145; Nasa'i 3354"
+    },
+    {
+     "no": 6,
+     "right": "Do not pressure her to give back part of what you gave her, such as her mahr.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 7,
+     "right": "Do not inherit her as property or keep her from marrying.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 8,
+     "right": "After the iddah, let her marry whom she wishes.",
+     "reference": "Quran 2:234"
+    },
+    {
+     "no": 9,
+     "right": "Make only an indirect proposal to her during iddah, never an explicit one.",
+     "reference": "Quran 2:235"
+    },
+    {
+     "no": 10,
+     "right": "Leave a will providing her a year of support and housing where she leaves willingly; a mansukh/ikhtilaf point.",
+     "reference": "Quran 2:240"
+    },
+    {
+     "no": 11,
+     "right": "Strive to support widows; those who do are like those who strive in Allah's way.",
+     "reference": "Bukhari 5353; Muslim 2982"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Widower",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give him one-half of his wife's estate if she left no child, one-fourth if she did.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 2,
+     "right": "Help him; those who care for the needy are rewarded.",
+     "reference": "Bukhari 6006"
+    },
+    {
+     "no": 3,
+     "right": "Let him remarry; he must not marry women forbidden to him.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 4,
+     "right": "Treat him with dignity and do not hurt him with gossip.",
+     "reference": "Quran 49:11-12"
+    },
+    {
+     "no": 5,
+     "right": "Protect his property rights; do not take them unjustly.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "name": "Woman seeking khul'",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Let her seek khul' when she has a settled aversion and fears she will not meet her husband's rights.",
+     "reference": "Bukhari 5273"
+    },
+    {
+     "no": 2,
+     "right": "Allow her to pay compensation for her release.",
+     "reference": "Quran 2:229"
+    },
+    {
+     "no": 3,
+     "right": "Do not force compensation by threats or exploitation; it must be freely agreed.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 4,
+     "right": "Do not take compensation exceeding the mahr she received.",
+     "reference": "Bukhari 5273; Ibn Majah 2056"
+    },
+    {
+     "no": 5,
+     "right": "Do not harm her to extract payment; doing so is unlawful.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 6,
+     "right": "If you refuse, let her bring the case to a judge.",
+     "reference": "Bukhari 5273"
+    },
+    {
+     "no": 7,
+     "right": "Give her maintenance and housing while she is pregnant.",
+     "reference": "Quran 65:6"
+    },
+    {
+     "no": 8,
+     "right": "Do not cancel her children's custody and maintenance as a price for khul'.",
+     "reference": "Quran 2:233"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Mother-in-law",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not marry your wife's mother; she is permanently forbidden to you.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Treat her with kindness and good manners, as part of keeping kinship ties.",
+     "reference": "Bukhari 5985; Muslim 2555"
+    },
+    {
+     "no": 3,
+     "right": "Live with the wife's family in good fellowship and speak well of them.",
+     "reference": "Quran 2:83"
+    },
+    {
+     "no": 4,
+     "right": "Speak good or stay silent about her.",
+     "reference": "Bukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Greet, visit and assist her without suspicion; she is a mahram.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 6,
+     "right": "Do not insult or backbite her.",
+     "reference": "Quran 49:11-12"
+    },
+    {
+     "no": 7,
+     "right": "Cooperate with her in righteousness, not in sin.",
+     "reference": "Quran 5:2"
+    },
+    {
+     "no": 8,
+     "right": "Maintain family ties with her; a person who cuts them will not enter Paradise.",
+     "reference": "Bukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 9,
+     "right": "If she is poor, give her charity, which counts as charity and kinship.",
+     "reference": "Tirmidhi 658; Nasa'i 2582"
+    },
+    {
+     "no": 10,
+     "right": "Do not harm her by false accusation.",
+     "reference": "Quran 24:23"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "name": "Father-in-law",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not marry your husband's father.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Treat him as permanently forbidden to you, as he is to his son's wife.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 3,
+     "right": "Treat him with kindness and maintain family ties.",
+     "reference": "Bukhari 5985; Muslim 2555"
+    },
+    {
+     "no": 4,
+     "right": "Keep his company without suspicion as a mahram.",
+     "reference": "Quran 24:31"
+    },
+    {
+     "no": 5,
+     "right": "Do not insult or backbite him.",
+     "reference": "Quran 49:11-12"
+    },
+    {
+     "no": 6,
+     "right": "Treat him justly in any dispute.",
+     "reference": "Quran 4:58"
+    },
+    {
+     "no": 7,
+     "right": "Do not harm him; a Muslim is one from whose hands and tongue others are safe.",
+     "reference": "Bukhari 10; Muslim 40"
+    },
+    {
+     "no": 8,
+     "right": "Honour him as an elder.",
+     "reference": "Tirmidhi 1919"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "name": "Son-in-law / daughter-in-law",
+   "group": "C",
+   "group_name": "Marriage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not marry your son's wife; she is permanently forbidden.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Do not marry your wife's daughter once the marriage with the mother is consummated.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 3,
+     "right": "Treat your daughter-in-law as a mahram.",
+     "reference": "Quran 4:23; Quran 24:31"
+    },
+    {
+     "no": 4,
+     "right": "Speak kindly to the new in-laws and treat them with fellowship.",
+     "reference": "Quran 2:83"
+    },
+    {
+     "no": 5,
+     "right": "Keep good ties with relatives and do not cut them off.",
+     "reference": "Bukhari 5985; Muslim 2555"
+    },
+    {
+     "no": 6,
+     "right": "Do not backbite or insult them.",
+     "reference": "Quran 49:11-12"
+    },
+    {
+     "no": 7,
+     "right": "Do not harm them; a Muslim is one from whose hands and tongue others are safe.",
+     "reference": "Bukhari 10; Muslim 40"
+    },
+    {
+     "no": 8,
+     "right": "Treat them with justice and give each family its due.",
+     "reference": "Quran 4:58"
+    },
+    {
+     "no": 9,
+     "right": "Help them in good deeds.",
+     "reference": "Quran 5:2"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "name": "Brother",
+   "group": "D",
+   "group_name": "Extended family",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Make peace between believers, who are brothers.",
+     "reference": "Quran 49:10"
+    },
+    {
+     "no": 2,
+     "right": "Do not wrong or abandon your brother.",
+     "reference": "Bukhari 2442; Muslim 2580"
+    },
+    {
+     "no": 3,
+     "right": "Help your brother in his need; whoever helps his brother's need, Allah helps his.",
+     "reference": "Bukhari 2442; Muslim 2580"
+    },
+    {
+     "no": 4,
+     "right": "Let him inherit from you if you die without children or parents.",
+     "reference": "Quran 4:176"
+    },
+    {
+     "no": 5,
+     "right": "Give a brother his share at two to one with sisters.",
+     "reference": "Quran 4:176"
+    },
+    {
+     "no": 6,
+     "right": "Keep ties with him; do not cut off kinship.",
+     "reference": "Bukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 7,
+     "right": "Do not shun him beyond three days.",
+     "reference": "Bukhari 6077; Muslim 2560"
+    },
+    {
+     "no": 8,
+     "right": "Love for him what you love for yourself.",
+     "reference": "Bukhari 13; Muslim 45"
+    },
+    {
+     "no": 9,
+     "right": "Do not envy, hate or spy on him.",
+     "reference": "Bukhari 6064"
+    },
+    {
+     "no": 10,
+     "right": "Do not backbite him.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 11,
+     "right": "Spend on a brother in need if you are able and he is poor.",
+     "reference": "Nasa'i 2582"
+    },
+    {
+     "no": 12,
+     "right": "Make a fair settlement of disputes between brothers.",
+     "reference": "Quran 49:9-10"
+    },
+    {
+     "no": 13,
+     "right": "Do not break your promise to him.",
+     "reference": "Quran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "name": "Sister",
+   "group": "D",
+   "group_name": "Extended family",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Raise her well and be patient with her.",
+     "reference": "Tirmidhi 1916"
+    },
+    {
+     "no": 2,
+     "right": "Give her half a brother's share of inheritance.",
+     "reference": "Quran 4:176"
+    },
+    {
+     "no": 3,
+     "right": "Do not cut ties with her.",
+     "reference": "Bukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 4,
+     "right": "Do not slander or falsely accuse her.",
+     "reference": "Quran 24:4"
+    },
+    {
+     "no": 5,
+     "right": "Spend on her if she is poor and in need.",
+     "reference": "Nasa'i 2582"
+    },
+    {
+     "no": 6,
+     "right": "Do not marry her off without her consent.",
+     "reference": "Bukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 7,
+     "right": "Give her the mahr due to her and do not take it.",
+     "reference": "Quran 4:4"
+    },
+    {
+     "no": 8,
+     "right": "Be fair between sons and daughters in gifts; do not favour sons.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 9,
+     "right": "Treat her as an equal counterpart of men.",
+     "reference": "Abu Dawud 236; Tirmidhi 113"
+    },
+    {
+     "no": 10,
+     "right": "Escort her when she travels.",
+     "reference": "Bukhari 1862; Muslim 1341"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "name": "Twin / siblings in general",
+   "group": "D",
+   "group_name": "Extended family",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not envy him or her.",
+     "reference": "Quran 12:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Make peace among siblings, for believers are brothers.",
+     "reference": "Quran 49:10"
+    },
+    {
+     "no": 3,
+     "right": "Do not cut family ties.",
+     "reference": "Bukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 4,
+     "right": "Do not hate or envy him or her.",
+     "reference": "Bukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Do not shun a sibling beyond three nights.",
+     "reference": "Bukhari 6077; Muslim 2560"
+    },
+    {
+     "no": 6,
+     "right": "Give siblings their inheritance share as fixed in the Quran.",
+     "reference": "Quran 4:11-12; Quran 4:176"
+    },
+    {
+     "no": 7,
+     "right": "Forgive a sibling's wrongs.",
+     "reference": "Quran 12:92"
+    },
+    {
+     "no": 8,
+     "right": "Help one another in good.",
+     "reference": "Quran 5:2"
+    },
+    {
+     "no": 9,
+     "right": "Do not tell tales or spy on one another.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 10,
+     "right": "Keep promises between siblings.",
+     "reference": "Quran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "name": "Paternal uncle (amm)",
+   "group": "D",
+   "group_name": "Extended family",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Treat him with the respect owed to a father.",
+     "reference": "Muslim 983"
+    },
+    {
+     "no": 2,
+     "right": "Uphold the ties of kinship with him and do not cut him off.",
+     "reference": "Bukhari 5984; Quran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "name": "Paternal aunt",
+   "group": "D",
+   "group_name": "Extended family",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Uphold the ties of kinship with her and do not cut her off.",
+     "reference": "Bukhari 5984; Quran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "name": "Maternal uncle (khal)",
+   "group": "D",
+   "group_name": "Extended family",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Uphold the ties of kinship with him and do not cut him off.",
+     "reference": "Bukhari 5984; Quran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "name": "Maternal aunt (khala)",
+   "group": "D",
+   "group_name": "Extended family",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Treat her as a mother, notably for custody.",
+     "reference": "Abu Dawud 2278"
+    },
+    {
+     "no": 2,
+     "right": "Treat her kindly, especially when one has no mother; it is an act of repentance for a grave sin.",
+     "reference": "Tirmidhi 1904"
+    },
+    {
+     "no": 3,
+     "right": "Uphold ties with her and never cut her off.",
+     "reference": "Bukhari 5984; Quran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "name": "Cousin",
+   "group": "D",
+   "group_name": "Extended family",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not sever ties of kinship with him or her.",
+     "reference": "Bukhari 5984"
+    },
+    {
+     "no": 2,
+     "right": "Give him or her priority as a blood relative over other believers in inheritance.",
+     "reference": "Quran 8:75; Quran 33:6"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "name": "Nephew and niece",
+   "group": "D",
+   "group_name": "Extended family",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Uphold the ties of kinship with them and do not cut them off.",
+     "reference": "Bukhari 5984; Quran 47:22"
+    },
+    {
+     "no": 2,
+     "right": "Give them priority as blood relatives over other believers in inheritance.",
+     "reference": "Quran 8:75; Quran 33:6"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "name": "Relatives (all kin)",
+   "group": "D",
+   "group_name": "Extended family",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maintain ties with relatives; severing them is a major sin.",
+     "reference": "Bukhari 5984; Muslim 2556; Quran 47:22-23"
+    },
+    {
+     "no": 2,
+     "right": "Honour the loved ones and friends of your late father.",
+     "reference": "Muslim 2552"
+    },
+    {
+     "no": 3,
+     "right": "Maintain ties as worship for Allah's sake, not only for kindness received.",
+     "reference": "Quran 4:1; Quran 13:21"
+    },
+    {
+     "no": 4,
+     "right": "Keep maintaining ties even when relatives sever them.",
+     "reference": "Bukhari 5991"
+    },
+    {
+     "no": 5,
+     "right": "Give charity to a needy relative; it counts as charity and kinship ties.",
+     "reference": "Tirmidhi 658; Nasa'i 2582; Ibn Majah 1844"
+    },
+    {
+     "no": 6,
+     "right": "Give charity to a relative, which counts twice.",
+     "reference": "Tirmidhi 658; Nasa'i 2582; Ibn Majah 1844"
+    },
+    {
+     "no": 7,
+     "right": "Reconcile relatives when a dispute occurs.",
+     "reference": "Quran 49:10"
+    },
+    {
+     "no": 8,
+     "right": "Greet a relative first when meeting, even after a dispute.",
+     "reference": "Bukhari 6077; Muslim 2560"
+    },
+    {
+     "no": 9,
+     "right": "Keep ties with a non-Muslim relative through permissible kindness, without obeying them in sin.",
+     "reference": "Bukhari 2620; Muslim 1003; Quran 60:8"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "name": "Neighbour next door",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Be kind to neighbours; kindness to them is commanded.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Give neighbours' rights great importance.",
+     "reference": "Bukhari 6014; Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Treat your neighbour well, which is part of faith.",
+     "reference": "Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Do not harm your neighbour.",
+     "reference": "Bukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Do not make your neighbour unsafe from your harm.",
+     "reference": "Bukhari 6016; Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Do not spy on the neighbour or look into their home.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Do not record the neighbour's conversations.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Do not backbite about the neighbour or expose his private affairs.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Add extra broth when cooking.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Look after your neighbours when cooking.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Do not belittle a gift to a neighbour, even a small one.",
+     "reference": "Bukhari 2566; Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Do not wrong, harm or look down on a non-Muslim neighbour.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Show a non-Muslim neighbour customary kindness and act justly.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Send food to a non-Muslim neighbour too.",
+     "reference": "Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Give priority to the nearest neighbour, then the next nearest.",
+     "reference": "Bukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "name": "Neighbour far away",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Be kind to neighbours; kindness to them is commanded.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Give neighbours' rights great importance.",
+     "reference": "Bukhari 6014; Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Treat your neighbour well, which is part of faith.",
+     "reference": "Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Do not harm your neighbour.",
+     "reference": "Bukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Do not make your neighbour unsafe from your harm.",
+     "reference": "Bukhari 6016; Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Do not spy on the neighbour or look into their home.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Do not record the neighbour's conversations.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Do not backbite about the neighbour or expose his private affairs.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Add extra broth when cooking.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Look after your neighbours when cooking.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Do not belittle a gift to a neighbour, even a small one.",
+     "reference": "Bukhari 2566; Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Do not wrong, harm or look down on a non-Muslim neighbour.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Show a non-Muslim neighbour customary kindness and act justly.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Send food to a non-Muslim neighbour too.",
+     "reference": "Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Give priority to the nearest neighbour, then the next nearest.",
+     "reference": "Bukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "name": "Non-Muslim neighbour",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Be kind to neighbours; kindness to them is commanded.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Give neighbours' rights great importance.",
+     "reference": "Bukhari 6014; Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Treat your neighbour well, which is part of faith.",
+     "reference": "Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Do not harm your neighbour.",
+     "reference": "Bukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Do not make your neighbour unsafe from your harm.",
+     "reference": "Bukhari 6016; Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Do not spy on the neighbour or look into their home.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Do not record the neighbour's conversations.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Do not backbite about the neighbour or expose his private affairs.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Add extra broth when cooking.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Look after your neighbours when cooking.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Do not belittle a gift to a neighbour, even a small one.",
+     "reference": "Bukhari 2566; Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Do not wrong, harm or look down on a non-Muslim neighbour.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Show a non-Muslim neighbour customary kindness and act justly.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Send food to a non-Muslim neighbour too.",
+     "reference": "Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Give priority to the nearest neighbour, then the next nearest.",
+     "reference": "Bukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "name": "Guest",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honour him generously.",
+     "reference": "Bukhari 6019; Bukhari 6135; Muslim 48"
+    },
+    {
+     "no": 2,
+     "right": "Give him a special, better meal for a day and a night.",
+     "reference": "Bukhari 6135; Abu Dawud 3748"
+    },
+    {
+     "no": 3,
+     "right": "Host him for three days; anything beyond counts as charity.",
+     "reference": "Bukhari 6019; Bukhari 6135; Abu Dawud 3748"
+    },
+    {
+     "no": 4,
+     "right": "Welcome and greet him.",
+     "reference": "Quran 51:24-27"
+    },
+    {
+     "no": 5,
+     "right": "Answer his greeting.",
+     "reference": "Quran 51:24-27"
+    },
+    {
+     "no": 6,
+     "right": "Serve him food readily, and offer it politely.",
+     "reference": "Quran 51:26-27"
+    },
+    {
+     "no": 7,
+     "right": "Give the guest his due, or he may take it from you.",
+     "reference": "Bukhari 2461; Bukhari 6137; Muslim 1727"
+    },
+    {
+     "no": 8,
+     "right": "Say good or keep silent in his presence.",
+     "reference": "Muslim 48; Bukhari 6019"
+    },
+    {
+     "no": 9,
+     "right": "Be good to the guest.",
+     "reference": "Muslim 48; Bukhari 6019"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "name": "Host",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not stay so long that you burden the host.",
+     "reference": "Bukhari 6135; Abu Dawud 3748"
+    },
+    {
+     "no": 2,
+     "right": "Do not demand hospitality beyond three days; it is charity, not an obligation.",
+     "reference": "Bukhari 6019; Bukhari 6135"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "name": "Traveller (ibn al-sabil)",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give him his share of the zakat funds.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Give him of one's wealth as part of righteousness.",
+     "reference": "Quran 2:177"
+    },
+    {
+     "no": 3,
+     "right": "Be kind to the traveller in need.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 4,
+     "right": "Give surplus provisions to him if he has none.",
+     "reference": "Muslim 1728"
+    },
+    {
+     "no": 5,
+     "right": "Host him for a day and night with a better meal, up to three days.",
+     "reference": "Bukhari 6135; Abu Dawud 3748"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "name": "Stranger / newcomer",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Greet him and answer his greeting.",
+     "reference": "Quran 51:25"
+    },
+    {
+     "no": 2,
+     "right": "Treat him with kindness; the verse covers neighbours near and far and travellers.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 3,
+     "right": "Honour him as a guest.",
+     "reference": "Bukhari 6019; Muslim 48"
+    },
+    {
+     "no": 4,
+     "right": "Do not oppress him.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Wish for him what you like for yourself.",
+     "reference": "Bukhari 13"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "name": "Fellow Muslim",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Greet him when you meet him.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 2,
+     "right": "Accept his invitation.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 3,
+     "right": "Give him sincere advice when he asks for it.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 4,
+     "right": "Say 'may Allah have mercy on you' when he sneezes and praises Allah.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 5,
+     "right": "Visit him when he is ill.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 6,
+     "right": "Follow his funeral when he dies.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 7,
+     "right": "Make peace between brothers in faith.",
+     "reference": "Quran 49:10"
+    },
+    {
+     "no": 8,
+     "right": "Be his ally, enjoining good and forbidding wrong.",
+     "reference": "Quran 9:71"
+    },
+    {
+     "no": 9,
+     "right": "Do not oppress him.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 10,
+     "right": "Do not hand him over to an oppressor.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 11,
+     "right": "Relieve his distress.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 12,
+     "right": "Meet his needs.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 13,
+     "right": "Conceal his faults.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 14,
+     "right": "Wish for him what you wish for yourself.",
+     "reference": "Bukhari 13"
+    },
+    {
+     "no": 15,
+     "right": "Do not wrong, abandon or despise him.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 16,
+     "right": "Treat his blood, wealth and honour as inviolable.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 17,
+     "right": "Help him and recommend him when he asks for help.",
+     "reference": "Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "name": "Friend",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Keep your friendship on piety, because close friendship turns to enmity on the Day of Judgment except among the righteous.",
+     "reference": "Quran 43:67"
+    },
+    {
+     "no": 2,
+     "right": "Be his ally, enjoining good and forbidding wrong.",
+     "reference": "Quran 9:71"
+    },
+    {
+     "no": 3,
+     "right": "Wish for him what you wish for yourself.",
+     "reference": "Bukhari 13"
+    },
+    {
+     "no": 4,
+     "right": "Do not oppress him or abandon him to an oppressor.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Meet his needs.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 6,
+     "right": "Relieve his distress.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 7,
+     "right": "Conceal his faults.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 8,
+     "right": "Greet him.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 9,
+     "right": "Accept his invitation.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 10,
+     "right": "Advise him.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 11,
+     "right": "Visit him when he is ill.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 12,
+     "right": "Help him when he asks.",
+     "reference": "Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "name": "Enemy / opponent",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Be just toward him even when you dislike him; do not let hatred push you into unfairness.",
+     "reference": "Quran 5:8"
+    },
+    {
+     "no": 2,
+     "right": "Do not cooperate in aggression or let hostility toward a group make you overstep limits.",
+     "reference": "Quran 5:2"
+    },
+    {
+     "no": 3,
+     "right": "Show kindness and fairness to those who have not fought you over religion or expelled you.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 4,
+     "right": "Grant protection to one who asks for refuge, let him hear the message, then take him to safety.",
+     "reference": "Quran 9:6"
+    },
+    {
+     "no": 5,
+     "right": "Do not kill women and children in war.",
+     "reference": "Bukhari 3015"
+    },
+    {
+     "no": 6,
+     "right": "Do not oppress him; oppression becomes darknesses on the Day of Resurrection.",
+     "reference": "Bukhari 2447"
+    },
+    {
+     "no": 7,
+     "right": "Feed the captive out of kindness, expecting no reward or thanks.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 8,
+     "right": "Release the captive.",
+     "reference": "Bukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "name": "Muslim minority in a land",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Help them in matters of religion if they ask, except against a people bound by treaty.",
+     "reference": "Quran 8:72"
+    },
+    {
+     "no": 2,
+     "right": "Hold firmly together with them and do not split; give unity and mutual support.",
+     "reference": "Quran 3:103"
+    },
+    {
+     "no": 3,
+     "right": "Support them as the parts of a building strengthen each other.",
+     "reference": "Bukhari 6026"
+    },
+    {
+     "no": 4,
+     "right": "Do not wrong a Muslim brother or abandon him to a wrongdoer.",
+     "reference": "Bukhari 2442; Muslim 2580"
+    },
+    {
+     "no": 5,
+     "right": "Treat their life, property and honour as sacred.",
+     "reference": "Bukhari 1739"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "name": "Believers as one community",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Reconcile between believers, who are brothers.",
+     "reference": "Quran 49:10"
+    },
+    {
+     "no": 2,
+     "right": "Do not mock them, nor insult them with offensive nicknames.",
+     "reference": "Quran 49:11"
+    },
+    {
+     "no": 3,
+     "right": "Avoid excessive suspicion, spying and backbiting.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 4,
+     "right": "Do not wrong a fellow Muslim or abandon him to a wrongdoer.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Fulfil your brother's needs.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 6,
+     "right": "Relieve a Muslim's distress.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 7,
+     "right": "Conceal a Muslim's faults.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 8,
+     "right": "Do not envy, hate or turn away from one another.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 9,
+     "right": "Do not look down on a Muslim.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 10,
+     "right": "Treat a Muslim's blood, wealth and honour as inviolable.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 11,
+     "right": "Avoid suspicion, spying, jealousy and cutting off relations.",
+     "reference": "Bukhari 6064"
+    },
+    {
+     "no": 12,
+     "right": "Treat their lives, property and honour as sacred.",
+     "reference": "Bukhari 1739"
+    },
+    {
+     "no": 13,
+     "right": "Help one another like the parts of a building.",
+     "reference": "Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "name": "Fellow passenger on a journey",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lower your gaze on the road/gathering place.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 2,
+     "right": "Refrain from harming others.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 3,
+     "right": "Return greetings.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 4,
+     "right": "Enjoin good and forbid evil.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 5,
+     "right": "Help him with his mount or luggage; it is a charity.",
+     "reference": "Bukhari 2989"
+    },
+    {
+     "no": 6,
+     "right": "Do not make another get up from his seat to sit there.",
+     "reference": "Bukhari 6269"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "name": "People in a queue / public space",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Cooperate in good and do not cooperate in wrongdoing.",
+     "reference": "Quran 5:2"
+    },
+    {
+     "no": 2,
+     "right": "Do not make another get up from his seat to sit in it.",
+     "reference": "Bukhari 6269"
+    },
+    {
+     "no": 3,
+     "right": "Refrain from harming others in public ways.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 4,
+     "right": "Return greetings in public places.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Refrain from harming others on the road.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 6,
+     "right": "Judge fairly between people in public.",
+     "reference": "Bukhari 2989"
+    },
+    {
+     "no": 7,
+     "right": "Help others in public.",
+     "reference": "Bukhari 2989"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "name": "Residents of a street/city",
+   "group": "E",
+   "group_name": "Neighbours and community",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Remove harmful things from the paths of Muslims.",
+     "reference": "Muslim 2618a"
+    },
+    {
+     "no": 2,
+     "right": "Remove a thorny branch from the road; it earns Allah's thanks and forgiveness.",
+     "reference": "Muslim 1914"
+    },
+    {
+     "no": 3,
+     "right": "Remove a harmful object from the path; it is a charity.",
+     "reference": "Bukhari 2989"
+    },
+    {
+     "no": 4,
+     "right": "Do not relieve yourself on people's paths or in their shade.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 5,
+     "right": "Give the street its rights: lower your gaze.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 6,
+     "right": "Give the street its rights: do no harm.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 7,
+     "right": "Give the street its rights: return greetings.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 8,
+     "right": "Give the street its rights: enjoin good.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 9,
+     "right": "Do not harm your neighbour; keep him safe from your evil, for the one whose neighbour is not safe from it does not truly believe.",
+     "reference": "Bukhari 6016"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "name": "Poor (faqir)",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give zakat to the poor, who are the first category entitled to it.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Set aside a known share of your wealth for the beggar and the deprived.",
+     "reference": "Quran 51:19"
+    },
+    {
+     "no": 3,
+     "right": "Take zakat from the rich and give it back to their poor.",
+     "reference": "Bukhari 1496"
+    },
+    {
+     "no": 4,
+     "right": "Look after and provide for the poor.",
+     "reference": "Bukhari 5353"
+    },
+    {
+     "no": 5,
+     "right": "Do not turn away the one who asks.",
+     "reference": "Quran 93:10"
+    },
+    {
+     "no": 6,
+     "right": "Feed the hungry.",
+     "reference": "Bukhari 5373"
+    },
+    {
+     "no": 7,
+     "right": "Give your surplus provisions to one who has none.",
+     "reference": "Muslim 1728"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "name": "Needy (miskin)",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give zakat to the needy, who are named recipients.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Give the needy their share in your wealth.",
+     "reference": "Quran 51:19; Quran 70:24-25"
+    },
+    {
+     "no": 3,
+     "right": "Encourage feeding the needy; neglecting it is a sign of denial of the judgment.",
+     "reference": "Quran 107:1-3"
+    },
+    {
+     "no": 4,
+     "right": "Look after and provide for the needy.",
+     "reference": "Bukhari 6007"
+    },
+    {
+     "no": 5,
+     "right": "Feed the captive, the orphan and the needy for Allah's sake.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 6,
+     "right": "Spot and help those too dignified to ask; they do not beg.",
+     "reference": "Quran 2:273"
+    },
+    {
+     "no": 7,
+     "right": "Feed the hungry.",
+     "reference": "Bukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "name": "Beggar who asks",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not drive away the one who asks.",
+     "reference": "Quran 93:10"
+    },
+    {
+     "no": 2,
+     "right": "Give the one who asks a known share of your wealth.",
+     "reference": "Quran 51:19"
+    },
+    {
+     "no": 3,
+     "right": "Give the one who asks and the deprived a fixed share.",
+     "reference": "Quran 70:24-25"
+    },
+    {
+     "no": 4,
+     "right": "Feed the hungry.",
+     "reference": "Bukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "name": "Deprived person (mahrum)",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give the deprived person who does not ask a known share in your wealth.",
+     "reference": "Quran 51:19"
+    },
+    {
+     "no": 2,
+     "right": "Give the asker and the deprived a fixed share.",
+     "reference": "Quran 70:24-25"
+    },
+    {
+     "no": 3,
+     "right": "Find out and help those restrained from begging.",
+     "reference": "Quran 2:273"
+    },
+    {
+     "no": 4,
+     "right": "Give your surplus goods to those who have none.",
+     "reference": "Muslim 1728"
+    },
+    {
+     "no": 5,
+     "right": "Intercede for the one who asks for help.",
+     "reference": "Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "name": "Homeless person",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give zakat to the poor, needy and stranded traveller.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Give surplus provisions or a mount to one who has none.",
+     "reference": "Muslim 1728"
+    },
+    {
+     "no": 3,
+     "right": "Feed the hungry.",
+     "reference": "Bukhari 5373"
+    },
+    {
+     "no": 4,
+     "right": "Pay zakat from wealth for the poor.",
+     "reference": "Bukhari 1496"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "name": "Refugee / displaced",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give protection to one who seeks refuge, then take him to a safe place.",
+     "reference": "Quran 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Welcome those who migrate to you and prefer them over yourselves even in need.",
+     "reference": "Quran 59:9"
+    },
+    {
+     "no": 3,
+     "right": "Help the believers who seek help in religion, except against a treaty-bound people.",
+     "reference": "Quran 8:72"
+    },
+    {
+     "no": 4,
+     "right": "Be kind and just to those who did not fight you or expel you.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Feed the captive and needy for Allah's sake.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 6,
+     "right": "Feed the hungry.",
+     "reference": "Bukhari 5373"
+    },
+    {
+     "no": 7,
+     "right": "Do not oppress; oppression is darkness on the Day of Resurrection.",
+     "reference": "Bukhari 2447"
+    },
+    {
+     "no": 8,
+     "right": "Do not abandon a Muslim to a wrongdoer; meet his needs.",
+     "reference": "Bukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "name": "Asylum seeker",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Grant protection to one who asks for it so he can hear God's word.",
+     "reference": "Quran 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Escort him to a place of safety afterwards; he stays safe until he returns home.",
+     "reference": "Quran 9:6"
+    },
+    {
+     "no": 3,
+     "right": "Honour a protection granted by even the humblest Muslim; it binds all Muslims.",
+     "reference": "Muslim 1370"
+    },
+    {
+     "no": 4,
+     "right": "Welcome those who come to the Muslim community and give them preference over your own need.",
+     "reference": "Quran 59:9"
+    },
+    {
+     "no": 5,
+     "right": "Honour the protection a Muslim has granted; do not betray it.",
+     "reference": "Muslim 1370"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "name": "Hungry person",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give food to the hungry.",
+     "reference": "Bukhari 5373"
+    },
+    {
+     "no": 2,
+     "right": "Urge the feeding of the poor.",
+     "reference": "Quran 107:3"
+    },
+    {
+     "no": 3,
+     "right": "Feed the poor, orphan and captive for God's sake, expecting no thanks.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 4,
+     "right": "Feed a person on a day of famine.",
+     "reference": "Quran 90:14-16"
+    },
+    {
+     "no": 5,
+     "right": "Do not be full while your neighbour goes hungry.",
+     "reference": "Al-Adab al-Mufrad 112"
+    },
+    {
+     "no": 6,
+     "right": "Feed the hungry for God's sake; God will say on the Day of Judgement that He was hungry and was not fed.",
+     "reference": "Muslim 2569"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "name": "Sick person",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Visit the sick; it is a Muslim's right.",
+     "reference": "Bukhari 1240; Muslim 2162"
+    },
+    {
+     "no": 2,
+     "right": "Say \"No harm; may it be a purification, if Allah wills\", as a hope, not a guarantee.",
+     "reference": "Bukhari 7470"
+    },
+    {
+     "no": 3,
+     "right": "Supplicate seven times for his recovery.",
+     "reference": "Abu Dawud 3106"
+    },
+    {
+     "no": 4,
+     "right": "Make the supplication taught for the sick.",
+     "reference": "Bukhari 5743; Muslim 2191"
+    },
+    {
+     "no": 5,
+     "right": "Gently remind the patient of the reward for patience, if it will console them.",
+     "reference": "Bukhari 5641,5642; Muslim 2573"
+    },
+    {
+     "no": 6,
+     "right": "Visit a sick non-Muslim too.",
+     "reference": "Bukhari 1356"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "name": "Disabled person",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not blame or restrict the blind, disabled or sick, including in eating with others in homes.",
+     "reference": "Quran 24:61"
+    },
+    {
+     "no": 2,
+     "right": "Do not blame them for staying behind from fighting.",
+     "reference": "Quran 48:17"
+    },
+    {
+     "no": 3,
+     "right": "Do not look down on them: help and provision come through the weak among the community.",
+     "reference": "Bukhari 2896"
+    },
+    {
+     "no": 4,
+     "right": "Do not burden disabled people beyond their ability; they are accountable only as far as they are able.",
+     "reference": "Quran 64:16"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "name": "Blind person",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not turn him away or ignore him in favour of a wealthy person.",
+     "reference": "Quran 80:1-10"
+    },
+    {
+     "no": 2,
+     "right": "Do not blame or restrict the blind in eating with others.",
+     "reference": "Quran 24:61"
+    },
+    {
+     "no": 3,
+     "right": "Do not blame the blind for staying behind from fighting.",
+     "reference": "Quran 48:17"
+    },
+    {
+     "no": 4,
+     "right": "Respect the blind for their trial; patience with blindness is rewarded with Paradise.",
+     "reference": "Bukhari 5653"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "name": "Deaf / mute person",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Accept his gesture of agreement as an answer.",
+     "reference": "Bukhari 2746"
+    },
+    {
+     "no": 2,
+     "right": "Do not blame or restrict those with disability.",
+     "reference": "Quran 24:61"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "name": "Person with mental illness",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not hand his property over to one who cannot manage it.",
+     "reference": "Quran 4:5"
+    },
+    {
+     "no": 2,
+     "right": "Feed and clothe him from his property.",
+     "reference": "Quran 4:5"
+    },
+    {
+     "no": 3,
+     "right": "Speak to him kindly and properly.",
+     "reference": "Quran 4:5"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "name": "Elderly person",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Show respect to elders.",
+     "reference": "Tirmidhi 1919"
+    },
+    {
+     "no": 2,
+     "right": "Honour elderly parents.",
+     "reference": "Quran 17:23-24"
+    },
+    {
+     "no": 3,
+     "right": "Do not say a harsh word to them; speak respectfully, be humble and pray for mercy for them.",
+     "reference": "Quran 17:23-24"
+    },
+    {
+     "no": 4,
+     "right": "Do not belittle the weak: provision and help come through them.",
+     "reference": "Bukhari 2896"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "name": "Dying person",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Say only good in his presence, because angels say amin.",
+     "reference": "Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "name": "Deceased",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Follow the funeral procession; it is a right of a Muslim over another.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 2,
+     "right": "Say only good and make dua in the presence of the dead.",
+     "reference": "Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "name": "Bereaved family",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Say only good words in front of the afflicted.",
+     "reference": "Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "name": "Person in debt (debtor)",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give an insolvent debtor time until ease.",
+     "reference": "Quran 2:280"
+    },
+    {
+     "no": 2,
+     "right": "Write off the debt, which is better still.",
+     "reference": "Quran 2:280"
+    },
+    {
+     "no": 3,
+     "right": "Give zakah to a debtor unable to repay.",
+     "reference": "Quran 9:60"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "name": "Prisoner",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Feed captives, even when food is dear to you.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Release the captive as a favour or for ransom once the war ends.",
+     "reference": "Quran 47:4"
+    },
+    {
+     "no": 3,
+     "right": "Help free the captive: spend zakat on ransom or release.",
+     "reference": "Quran 9:60"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "name": "Convert to Islam",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give a share of zakat to win his heart.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Do not burden him beyond ability; Allah does not charge a soul beyond its capacity.",
+     "reference": "Quran 2:286"
+    },
+    {
+     "no": 3,
+     "right": "Require Hajj of him only if he is able.",
+     "reference": "Quran 3:97"
+    },
+    {
+     "no": 4,
+     "right": "Give him hope in repentance; do not let him despair of Allah's mercy over past sins.",
+     "reference": "Quran 39:53"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "name": "Victim of injustice",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Help and defend him.",
+     "reference": "Quran 4:75"
+    },
+    {
+     "no": 2,
+     "right": "Do not wrong him or hand him over to a wrongdoer.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 3,
+     "right": "Meet his needs and relieve his distress.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 4,
+     "right": "Conceal his faults.",
+     "reference": "Bukhari 2442; Muslim 2590"
+    },
+    {
+     "no": 5,
+     "right": "Uphold justice even against yourself or your relatives, so his case is heard fairly.",
+     "reference": "Quran 4:135"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "name": "Victim of crime",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Let him choose retaliation in killing, or pardon with fair blood-money.",
+     "reference": "Quran 2:178"
+    },
+    {
+     "no": 2,
+     "right": "Give the heirs of a person unjustly killed authority to seek justice, within limits.",
+     "reference": "Quran 17:33"
+    },
+    {
+     "no": 3,
+     "right": "Be just in his case, as judge or witness.",
+     "reference": "Quran 4:135; Quran 5:8"
+    },
+    {
+     "no": 4,
+     "right": "Do not leave him to a wrongdoer; help meet his need.",
+     "reference": "Bukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "name": "Wrongdoer / accused",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Judge him with justice, even if you dislike him.",
+     "reference": "Quran 5:8"
+    },
+    {
+     "no": 2,
+     "right": "Judge him with justice even against your own interest or kin.",
+     "reference": "Quran 4:135"
+    },
+    {
+     "no": 3,
+     "right": "Base judgment on sure knowledge, not on assumption.",
+     "reference": "Quran 17:36"
+    },
+    {
+     "no": 4,
+     "right": "Conceal his faults.",
+     "reference": "Bukhari 2442; Muslim 2590"
+    },
+    {
+     "no": 5,
+     "right": "Question a confessor about his sanity before punishment; check the confession.",
+     "reference": "Bukhari 6815"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "name": "Repentant sinner",
+   "group": "F",
+   "group_name": "Needy, poor, vulnerable",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not let him despair: Allah forgives all sins.",
+     "reference": "Quran 39:53"
+    },
+    {
+     "no": 2,
+     "right": "Conceal his sins and do not expose them; Allah conceals the faults of one whose faults are concealed.",
+     "reference": "Muslim 2590"
+    },
+    {
+     "no": 3,
+     "right": "Do not expose or advertise him; publicising sins is a wrong.",
+     "reference": "Bukhari 6069"
+    },
+    {
+     "no": 4,
+     "right": "Cover his faults, as Allah will cover yours.",
+     "reference": "Bukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "name": "Employee",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pay his wage before his sweat dries.",
+     "reference": "Ibn Majah 2443"
+    },
+    {
+     "no": 2,
+     "right": "Pay full wages; Allah opposes the one who takes full work and withholds pay.",
+     "reference": "Bukhari 2227"
+    },
+    {
+     "no": 3,
+     "right": "Share your food and clothing with him.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Do not give him work beyond his ability.",
+     "reference": "Bukhari 30; Muslim 1661; Quran 2:286"
+    },
+    {
+     "no": 5,
+     "right": "Help him if he is given a heavy task.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 6,
+     "right": "Do not oppress him.",
+     "reference": "Muslim 2564"
+    },
+    {
+     "no": 7,
+     "right": "Treat him gently.",
+     "reference": "Bukhari 6038; Muslim 2328"
+    },
+    {
+     "no": 8,
+     "right": "Do not slap or beat him; Islam treats it as a serious wrong.",
+     "reference": "Muslim 1657"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "name": "Employer",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Be strong and trustworthy in your work.",
+     "reference": "Quran 28:26"
+    },
+    {
+     "no": 2,
+     "right": "Fulfil the contract you agreed to.",
+     "reference": "Quran 5:1"
+    },
+    {
+     "no": 3,
+     "right": "Handle entrusted things honestly and trustworthily.",
+     "reference": "Bukhari 33; Quran 4:58"
+    },
+    {
+     "no": 4,
+     "right": "Perform the assigned work well and fulfil agreed conditions.",
+     "reference": "Quran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "name": "Domestic worker / housekeeper",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Feed and clothe him or her the same as yourself.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 2,
+     "right": "Do not give him or her tasks beyond his or her strength.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 3,
+     "right": "Help if the work is heavy.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Treat him or her as a brother or sister in faith.",
+     "reference": "Bukhari 30"
+    },
+    {
+     "no": 5,
+     "right": "If he serves the food, seat him or give him a share of it.",
+     "reference": "Bukhari 5460; Muslim 1663"
+    },
+    {
+     "no": 6,
+     "right": "Forgive faults many times.",
+     "reference": "Abu Dawud 5164"
+    },
+    {
+     "no": 7,
+     "right": "Show kindness, including toward those under your care.",
+     "reference": "Quran 4:36; Quran 2:195"
+    },
+    {
+     "no": 8,
+     "right": "Pay wages in full and on time.",
+     "reference": "Ibn Majah 2443; Bukhari 2227"
+    },
+    {
+     "no": 9,
+     "right": "Do not strike him or her; the expiation is freeing a slave.",
+     "reference": "Muslim 1657"
+    },
+    {
+     "no": 10,
+     "right": "Do not falsely accuse him or her.",
+     "reference": "Bukhari 6858"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "name": "Servant / slave",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Feed him what you eat and clothe him as you dress.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 2,
+     "right": "Do not burden him beyond ability.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 3,
+     "right": "Help him if heavy work is given.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Treat him as a brother under your authority.",
+     "reference": "Bukhari 30"
+    },
+    {
+     "no": 5,
+     "right": "Be kind to those under your care.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 6,
+     "right": "Grant a written contract of freedom to a slave who asks and has good in him.",
+     "reference": "Quran 24:33"
+    },
+    {
+     "no": 7,
+     "right": "Give him of the wealth when granting the contract of freedom.",
+     "reference": "Quran 24:33"
+    },
+    {
+     "no": 8,
+     "right": "Free a slave as expiation for slapping or beating him.",
+     "reference": "Muslim 1657"
+    },
+    {
+     "no": 9,
+     "right": "Do not falsely accuse him; the accuser is flogged on the Day of Resurrection.",
+     "reference": "Bukhari 6858"
+    },
+    {
+     "no": 10,
+     "right": "Forgive his faults many times.",
+     "reference": "Abu Dawud 5164"
+    },
+    {
+     "no": 11,
+     "right": "Give a share of zakat to freeing slaves.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 12,
+     "right": "Free captives.",
+     "reference": "Bukhari 3046"
+    },
+    {
+     "no": 13,
+     "right": "Do not sell a free man into slavery; Allah condemns it.",
+     "reference": "Bukhari 2227"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "name": "Driver (taxi, bus)",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honour contracts, including fare agreements.",
+     "reference": "Quran 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Pay full wages to a hired worker.",
+     "reference": "Bukhari 2227"
+    },
+    {
+     "no": 3,
+     "right": "Pay before his sweat dries.",
+     "reference": "Ibn Majah 2443"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "name": "Farmer",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honour your contracts with him.",
+     "reference": "Quran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "name": "Craftsman / labourer",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pay his wages in full; Allah opposes the one who hires a worker, takes the full work and does not pay him.",
+     "reference": "Bukhari 2227"
+    },
+    {
+     "no": 2,
+     "right": "Pay him promptly, before his sweat dries.",
+     "reference": "Ibn Majah 2443"
+    },
+    {
+     "no": 3,
+     "right": "Do not burden him with work beyond his capacity.",
+     "reference": "Quran 2:286"
+    },
+    {
+     "no": 4,
+     "right": "Honour his honest manual labour: the best food is what one earns by his own hands.",
+     "reference": "Bukhari 2072"
+    },
+    {
+     "no": 5,
+     "right": "Recognise his skill and honesty: a strong and trustworthy worker is the best to hire.",
+     "reference": "Quran 28:26"
+    },
+    {
+     "no": 6,
+     "right": "Hire an expert worker and trust him with the job.",
+     "reference": "Bukhari 2263"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "name": "Seller",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Trade with him only by mutual consent, without taking his wealth wrongfully.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "name": "Buyer",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Let him keep or return the goods until the two parties separate.",
+     "reference": "Bukhari 2079; Bukhari 2113"
+    },
+    {
+     "no": 2,
+     "right": "Be truthful with him about defects and qualities; lying removes the blessing from the sale.",
+     "reference": "Bukhari 2079"
+    },
+    {
+     "no": 3,
+     "right": "Tell him of any defect; do not sell a flawed item undisclosed.",
+     "reference": "Ibn Majah 2246"
+    },
+    {
+     "no": 4,
+     "right": "Do not deceive him about the goods.",
+     "reference": "Muslim 102; Abu Dawud 3452"
+    },
+    {
+     "no": 5,
+     "right": "Take his wealth only by trade with his own consent.",
+     "reference": "Quran 4:29"
+    },
+    {
+     "no": 6,
+     "right": "Protect him from usurious dealings: trade is permitted and riba is forbidden.",
+     "reference": "Quran 2:275"
+    },
+    {
+     "no": 7,
+     "right": "Give him honest weights; cheating in measure is condemned.",
+     "reference": "Quran 83:1-3"
+    },
+    {
+     "no": 8,
+     "right": "Treat him leniently in the deal.",
+     "reference": "Bukhari 2076"
+    },
+    {
+     "no": 9,
+     "right": "Keep the agreed conditions of the sale.",
+     "reference": "Tirmidhi 1352"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "name": "Business partner",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Keep the agreed terms between you and him.",
+     "reference": "Tirmidhi 1352; Quran 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Do not wrong him; many partners do.",
+     "reference": "Quran 38:24"
+    },
+    {
+     "no": 3,
+     "right": "Do not take his wealth wrongfully.",
+     "reference": "Quran 4:29"
+    },
+    {
+     "no": 4,
+     "right": "Deal honestly with him and avoid deception, as he is a fellow Muslim.",
+     "reference": "Muslim 102"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "name": "Trustee / custodian",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honour the agreed obligations with him.",
+     "reference": "Quran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "name": "Lender / creditor",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Write the debt down for a fixed term, with a fair scribe.",
+     "reference": "Quran 2:282"
+    },
+    {
+     "no": 2,
+     "right": "Have witnesses attest the debt, or give a pledge when no scribe is found.",
+     "reference": "Quran 2:282; Quran 2:283"
+    },
+    {
+     "no": 3,
+     "right": "Deal fairly with him when he asks for his money.",
+     "reference": "Bukhari 2306; Bukhari 2390; Muslim 1601"
+    },
+    {
+     "no": 4,
+     "right": "Do not delay repaying him when you are able to pay; delay by one who can pay is injustice.",
+     "reference": "Bukhari 2287"
+    },
+    {
+     "no": 5,
+     "right": "Repay him well and generously; the best are the best in repaying.",
+     "reference": "Bukhari 2306; Muslim 1601"
+    },
+    {
+     "no": 6,
+     "right": "Let him take a pledge as security when needed.",
+     "reference": "Quran 2:283"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "name": "Borrower",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give him more time if he is in hardship, and forgive him.",
+     "reference": "Quran 2:280"
+    },
+    {
+     "no": 2,
+     "right": "Do not charge him an increase for borrowing.",
+     "reference": "Quran 2:275"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "name": "Tenant",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Keep the agreed terms of the contract with him.",
+     "reference": "Tirmidhi 1352; Quran 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Do not wrong him or take his wealth unfairly.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "name": "Contractor / builder",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pay him his agreed wage in full; Allah opposes one who takes full work and withholds the wage.",
+     "reference": "Bukhari 2227"
+    },
+    {
+     "no": 2,
+     "right": "Pay him promptly, before his sweat dries.",
+     "reference": "Ibn Majah 2443"
+    },
+    {
+     "no": 3,
+     "right": "Keep the agreed contract terms; they bind both sides.",
+     "reference": "Tirmidhi 1352; Quran 5:1"
+    },
+    {
+     "no": 4,
+     "right": "Hire him for his skill and trustworthiness.",
+     "reference": "Bukhari 2263; Quran 28:26"
+    },
+    {
+     "no": 5,
+     "right": "Honour his honest earnings by his hands, which are the best food.",
+     "reference": "Bukhari 2072"
+    },
+    {
+     "no": 6,
+     "right": "Do not take payment unjustly from him; deal with him by mutual consent.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "name": "Shop customer",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give him honest measure and weight; those who give less are condemned.",
+     "reference": "Quran 83:1-3"
+    },
+    {
+     "no": 2,
+     "right": "Do not deceive him in the goods sold.",
+     "reference": "Muslim 102; Abu Dawud 3452"
+    },
+    {
+     "no": 3,
+     "right": "Disclose defects to him.",
+     "reference": "Ibn Majah 2246"
+    },
+    {
+     "no": 4,
+     "right": "Let him keep or return the goods until you and he part.",
+     "reference": "Bukhari 2079; Bukhari 2113"
+    },
+    {
+     "no": 5,
+     "right": "Be truthful with him about the qualities and defects; a sale is blessed only when both are truthful.",
+     "reference": "Bukhari 2079"
+    },
+    {
+     "no": 6,
+     "right": "Be lenient with him.",
+     "reference": "Bukhari 2076"
+    },
+    {
+     "no": 7,
+     "right": "Keep the sale terms.",
+     "reference": "Tirmidhi 1352; Quran 5:1"
+    },
+    {
+     "no": 8,
+     "right": "Take his money only by trade with his consent.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "name": "Finder of lost property",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Let him keep a lost sheep he finds.",
+     "reference": "Bukhari 2436; Muslim 1722a"
+    },
+    {
+     "no": 2,
+     "right": "Let the item become his after a year without a claimant, though you keep your claim to it if you later appear.",
+     "reference": "Muslim 1722a; Muslim 1722b"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "name": "Zakat collector",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give the collector his named share of zakat funds as one of the eight categories.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Give him his share of zakat funds for his work as a collector.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 3,
+     "right": "Review his accounts fairly.",
+     "reference": "Bukhari 1500; Bukhari 6979"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "name": "Beneficiary of waqf",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give the yield to the groups the founder named.",
+     "reference": "Bukhari 2737"
+    },
+    {
+     "no": 2,
+     "right": "Do not sell, give away or inherit the endowed property, so the beneficiaries' benefit stays permanent.",
+     "reference": "Bukhari 2737"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "name": "Heir",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give a son twice a daughter's share.",
+     "reference": "Quran 4:11"
+    },
+    {
+     "no": 2,
+     "right": "Give a single daughter half; give two or more daughters two-thirds to share.",
+     "reference": "Quran 4:11"
+    },
+    {
+     "no": 3,
+     "right": "Give each parent one-sixth if the deceased left children.",
+     "reference": "Quran 4:11"
+    },
+    {
+     "no": 4,
+     "right": "Give a mother one-third if there are no children and no siblings; one-sixth if siblings exist.",
+     "reference": "Quran 4:11"
+    },
+    {
+     "no": 5,
+     "right": "Give a husband half or a quarter.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 6,
+     "right": "Give a wife a quarter or an eighth.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 7,
+     "right": "Give a single sibling in kalalah one-sixth; give two or more one-third to share.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 8,
+     "right": "Give a sister of a childless, parentless deceased half; give two sisters two-thirds; a brother takes all from a sister.",
+     "reference": "Quran 4:176"
+    },
+    {
+     "no": 9,
+     "right": "Give the fixed shares to the entitled heirs first; give the remainder to the closest male relative.",
+     "reference": "Bukhari 6746"
+    },
+    {
+     "no": 10,
+     "right": "Do not make a bequest to an heir, so heirs keep their fixed shares.",
+     "reference": "Abu Dawud 2870; Tirmidhi 2120; Ibn Majah 2713"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "name": "Testator (will-maker)",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Allow him to bequeath up to one third; a third is already a lot.",
+     "reference": "Bukhari 2742; Muslim 1628"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "name": "Slave seeking freedom (mukatab)",
+   "group": "G",
+   "group_name": "Money, work and trade",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Agree to his contract to buy his freedom when you see good in him.",
+     "reference": "Quran 24:33"
+    },
+    {
+     "no": 2,
+     "right": "Give him some of Allah's wealth to help pay.",
+     "reference": "Quran 24:33"
+    },
+    {
+     "no": 3,
+     "right": "Give him a share of zakat, as freeing slaves is one of the categories.",
+     "reference": "Quran 9:60"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "name": "Ruler / leader",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Obey him in what is good, along with Allah and the Messenger.",
+     "reference": "Quran 4:59"
+    },
+    {
+     "no": 2,
+     "right": "Obey him in what you like or dislike, but not in disobedience to Allah.",
+     "reference": "Bukhari 7144"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "name": "Citizen / ruled person",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Return trusts to their owners.",
+     "reference": "Quran 4:58"
+    },
+    {
+     "no": 2,
+     "right": "Judge justly between people.",
+     "reference": "Quran 4:58"
+    },
+    {
+     "no": 3,
+     "right": "Care for those under you as their guardian, knowing you are answerable for them.",
+     "reference": "Bukhari 893; Muslim 1829"
+    },
+    {
+     "no": 4,
+     "right": "Do not deceive your subjects; govern them honestly.",
+     "reference": "Bukhari 7151"
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "name": "Litigant",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Rule fairly for him.",
+     "reference": "Quran 4:58"
+    },
+    {
+     "no": 2,
+     "right": "Judge him without letting hatred or preferences affect the ruling.",
+     "reference": "Quran 5:8"
+    },
+    {
+     "no": 3,
+     "right": "Do not award someone else his right because of clever speech.",
+     "reference": "Bukhari 2680"
+    },
+    {
+     "no": 4,
+     "right": "Give fair testimony in his case, even against relatives, rich or poor.",
+     "reference": "Quran 4:135"
+    },
+    {
+     "no": 5,
+     "right": "Do not buy a verdict, and protect him from a bought one.",
+     "reference": "Abu Dawud 3580"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "name": "Witness",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not harm the scribe or the witnesses.",
+     "reference": "Quran 2:282"
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "name": "Soldier",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Urge soldiers to fear Allah and treat the Muslims with them well.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 2,
+     "right": "Look after a fighter's dependents well, so his family is cared for.",
+     "reference": "Bukhari 2843"
+    },
+    {
+     "no": 3,
+     "right": "When besieged enemies ask for Allah's ruling, do not promise it; decide by your own judgment.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Prepare and strengthen soldiers for defence, giving them means and training.",
+     "reference": "Quran 8:60"
+    },
+    {
+     "no": 5,
+     "right": "Accept peace if the enemy inclines to it, sparing soldiers needless fighting.",
+     "reference": "Quran 8:61"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "name": "Enemy combatant",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fight only those who fight you and do not exceed the limits.",
+     "reference": "Quran 2:190"
+    },
+    {
+     "no": 2,
+     "right": "Do not be treacherous or break pledges with the enemy.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 3,
+     "right": "Do not mutilate the bodies of enemy dead.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Do not steal from the spoils; take only what is rightful.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 5,
+     "right": "Do not kill their children.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Do not execute people by burning with fire; only Allah punishes with fire.",
+     "reference": "Bukhari 3016; Bukhari 3017"
+    },
+    {
+     "no": 7,
+     "right": "Accept peace if the enemy inclines to it.",
+     "reference": "Quran 8:61"
+    },
+    {
+     "no": 8,
+     "right": "Show kindness and fairness to those who do not fight you over faith.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 9,
+     "right": "Do not tell someone who offers peace or greets you that he is no believer just for worldly gain; verify first.",
+     "reference": "Quran 4:94"
+    },
+    {
+     "no": 10,
+     "right": "Give a pledge the commander can keep to besieged enemies who ask for one, and honour it.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 11,
+     "right": "Do not cut down fruit-bearing trees or destroy inhabited places.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "name": "Prisoner of war",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Feed captives, even out of your own need; this is praised as righteous.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Free captives as a favour or by ransom once the war ends.",
+     "reference": "Quran 47:4"
+    },
+    {
+     "no": 3,
+     "right": "Free the captive, feed the hungry, visit the sick.",
+     "reference": "Bukhari 3046"
+    },
+    {
+     "no": 4,
+     "right": "Do not punish captives by burning them with fire.",
+     "reference": "Bukhari 3016; Bukhari 3017"
+    },
+    {
+     "no": 5,
+     "right": "Do not kill women and children in war.",
+     "reference": "Bukhari 3014; Bukhari 3015"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "name": "Non-combatants (women, children, elderly)",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fight only those who fight you; do not transgress.",
+     "reference": "Quran 2:190"
+    },
+    {
+     "no": 2,
+     "right": "Do not kill women and children.",
+     "reference": "Bukhari 3014"
+    },
+    {
+     "no": 3,
+     "right": "Do not kill women and children.",
+     "reference": "Bukhari 3015"
+    },
+    {
+     "no": 4,
+     "right": "Do not kill children.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 5,
+     "right": "Do not mutilate.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Do not be treacherous towards them.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 7,
+     "right": "Do not kill the aged, infirm person.",
+     "reference": "Muwatta Malik 21.3.10"
+    },
+    {
+     "no": 8,
+     "right": "Do not cut fruit trees or destroy inhabited places, which protects civilians' livelihood.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "name": "Monk / worshipper of other faiths",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protect monasteries, churches, synagogues and mosques, where Allah's name is mentioned and Allah repels some people by others.",
+     "reference": "Quran 22:40"
+    },
+    {
+     "no": 2,
+     "right": "Do not argue with others over their faith except in the best manner.",
+     "reference": "Quran 29:46"
+    },
+    {
+     "no": 3,
+     "right": "Do not compel anyone in religion.",
+     "reference": "Quran 2:256"
+    },
+    {
+     "no": 4,
+     "right": "Show kindness and fairness to non-combatants of other faiths.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Do not be treacherous.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Do not mutilate.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 7,
+     "right": "Leave monks and those who devote themselves to worship in seclusion alone in war.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "name": "Non-Muslim citizen (dhimmi)",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not compel them in religion.",
+     "reference": "Quran 2:256"
+    },
+    {
+     "no": 2,
+     "right": "Do not wrong a covenant-holder, burden him beyond capacity or take his property without consent.",
+     "reference": "Abu Dawud 3052"
+    },
+    {
+     "no": 3,
+     "right": "Honour their agreements.",
+     "reference": "Bukhari 3052"
+    },
+    {
+     "no": 4,
+     "right": "Defend them.",
+     "reference": "Bukhari 3052"
+    },
+    {
+     "no": 5,
+     "right": "Do not tax them beyond their capacity.",
+     "reference": "Bukhari 3052"
+    },
+    {
+     "no": 6,
+     "right": "Show them kindness and justice.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 7,
+     "right": "Do not kill a person under treaty; whoever does will not smell Paradise.",
+     "reference": "Bukhari 3166"
+    },
+    {
+     "no": 8,
+     "right": "Protect their places of worship, which are among those Allah protects.",
+     "reference": "Quran 22:40"
+    },
+    {
+     "no": 9,
+     "right": "Honour pledges and covenants.",
+     "reference": "Bukhari 3174"
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "name": "Treaty partner (mu'ahid)",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not kill a person who has a treaty with the Muslims; whoever does will not smell Paradise, whose scent is perceived from forty years away.",
+     "reference": "Bukhari 3166"
+    },
+    {
+     "no": 2,
+     "right": "Show kindness and fairness to those who do not fight you over faith.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 3,
+     "right": "Do not betray or break pledges.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Do not cut short or take treaty rights without consent.",
+     "reference": "Abu Dawud 3052"
+    },
+    {
+     "no": 5,
+     "right": "Honour the covenant.",
+     "reference": "Bukhari 3174; Bukhari 3052"
+    },
+    {
+     "no": 6,
+     "right": "Accept peace if the other side inclines to it.",
+     "reference": "Quran 8:61"
+    },
+    {
+     "no": 7,
+     "right": "Honour pledges even to the other side during a truce.",
+     "reference": "Bukhari 3174"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "name": "Protected visitor (musta'min)",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Grant protection to a person from the other side who asks for it, so he may hear Allah's word, then escort him to his place of safety.",
+     "reference": "Quran 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Do not betray a pledge of safety.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 3,
+     "right": "Do not kill a person under covenant; whoever does will not smell Paradise.",
+     "reference": "Bukhari 3166"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "name": "People of the Book",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not argue with them except in the best way, apart from those who act wrongfully.",
+     "reference": "Quran 29:46"
+    },
+    {
+     "no": 2,
+     "right": "Treat their food as lawful for you, and let them eat your lawful food.",
+     "reference": "Quran 5:5"
+    },
+    {
+     "no": 3,
+     "right": "Pay the dowry if you marry their chaste women.",
+     "reference": "Quran 5:5"
+    },
+    {
+     "no": 4,
+     "right": "Show them kindness and fairness unless they fight you over faith.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Protect their places of worship.",
+     "reference": "Quran 22:40"
+    },
+    {
+     "no": 6,
+     "right": "Do not compel them in religion.",
+     "reference": "Quran 2:256"
+    },
+    {
+     "no": 7,
+     "right": "Do not wrong them under a covenant.",
+     "reference": "Abu Dawud 3052"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "name": "Spy or informant",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Avoid suspicion and do not spy on one another.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Beware of suspicion, do not search out faults or spy.",
+     "reference": "Bukhari 6064"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "name": "Hypocrite",
+   "group": "H",
+   "group_name": "Law, government and war",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Deal with a hypocrite by what he outwardly says, even when his oath is false, until revelation clarifies it.",
+     "reference": "Bukhari 4900; Muslim 2772"
+    },
+    {
+     "no": 2,
+     "right": "Do not have a hypocrite killed, so people do not say Muhammad kills his companions.",
+     "reference": "Bukhari 4905"
+    },
+    {
+     "no": 3,
+     "right": "Do not tell one who offers the greeting of peace that he is no believer; verify first.",
+     "reference": "Quran 4:94"
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "name": "Teacher",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honour those given knowledge, whom Allah raises in rank.",
+     "reference": "Quran 58:11"
+    },
+    {
+     "no": 2,
+     "right": "Honour the teaching circle, whose people are rewarded with tranquility, mercy and an eased path to Paradise.",
+     "reference": "Muslim 2699a"
+    },
+    {
+     "no": 3,
+     "right": "As a learner, ask Allah to increase your knowledge.",
+     "reference": "Quran 20:114"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "name": "Student",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Teach a student who asks, from the guidance you were given.",
+     "reference": "Quran 18:66"
+    },
+    {
+     "no": 2,
+     "right": "Explain matters to the student in time, even if you first set a condition of patience.",
+     "reference": "Quran 18:67-70"
+    },
+    {
+     "no": 3,
+     "right": "Teach with ease and good news, and do not drive learners away.",
+     "reference": "Bukhari 69"
+    },
+    {
+     "no": 4,
+     "right": "Write knowledge down for a student who asks.",
+     "reference": "Bukhari 112"
+    },
+    {
+     "no": 5,
+     "right": "Correct a student's mistake gently, without scolding, beating or reviling.",
+     "reference": "Muslim 537a"
+    },
+    {
+     "no": 6,
+     "right": "Answer students when they ask questions.",
+     "reference": "Muslim 537a"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "name": "Doctor / nurse",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honour the doctor's work, for Allah created a treatment for every disease and the work of the doctor is encouraged.",
+     "reference": "Bukhari 5678"
+    },
+    {
+     "no": 2,
+     "right": "Hold liable only one who practises medicine without being known as a practitioner, not a recognised doctor.",
+     "reference": "Abu Dawud 4586"
+    },
+    {
+     "no": 3,
+     "right": "Respect the doctor or nurse and do not harm them, for a Muslim's blood, wealth and honour are inviolable.",
+     "reference": "Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "name": "Patient",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Allow the patient to seek treatment, for every disease has a treatment.",
+     "reference": "Bukhari 5678"
+    },
+    {
+     "no": 2,
+     "right": "Allow the sick to seek treatment; Allah has not made a disease without a remedy except old age.",
+     "reference": "Abu Dawud 3855"
+    },
+    {
+     "no": 3,
+     "right": "Visit the sick, which is one of the five rights of a Muslim over another.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 4,
+     "right": "Visit the sick.",
+     "reference": "Bukhari 5649"
+    },
+    {
+     "no": 5,
+     "right": "Place a hand on the patient and make the narrated supplication when visiting.",
+     "reference": "Muslim 2191"
+    },
+    {
+     "no": 6,
+     "right": "Do not let the patient be treated by someone not known as a practitioner.",
+     "reference": "Abu Dawud 4586"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "name": "Pharmacist",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Recognise the pharmacist's work as a legitimate service, for every disease has a created treatment.",
+     "reference": "Bukhari 5678"
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "name": "Writer / scribe",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not harm the scribe or the witnesses.",
+     "reference": "Quran 2:282"
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "name": "Journalist / media person",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Respect the journalist's blood, wealth and honour, which are inviolable.",
+     "reference": "Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "name": "Social-media user",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not spy on or backbite him; backbiting is compared to eating a dead brother's flesh.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Verify news before sharing it.",
+     "reference": "Quran 49:6"
+    },
+    {
+     "no": 3,
+     "right": "Speak good of him or keep silent.",
+     "reference": "Bukhari 6018; Bukhari 6475"
+    },
+    {
+     "no": 4,
+     "right": "Beware of suspicion; do not search for his faults or spy on him.",
+     "reference": "Bukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Do not backbite him or hunt his faults.",
+     "reference": "Abu Dawud 4880"
+    },
+    {
+     "no": 6,
+     "right": "Do not violate his blood, wealth or honour, which are inviolable.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 7,
+     "right": "Do not harm him with tongue or hands.",
+     "reference": "Bukhari 10"
+    },
+    {
+     "no": 8,
+     "right": "Do not narrate everything you hear.",
+     "reference": "Muslim 5"
+    },
+    {
+     "no": 9,
+     "right": "Do not tell him even a small lie.",
+     "reference": "Abu Dawud 4991"
+    },
+    {
+     "no": 10,
+     "right": "Do not mention him in his absence in a way he would dislike, even if it is a real fault.",
+     "reference": "Muslim 2589"
+    },
+    {
+     "no": 11,
+     "right": "Do not engage in tale-bearing, which is severely warned against.",
+     "reference": "Muslim 105"
+    },
+    {
+     "no": 12,
+     "right": "Let a victim seek redress and disclose only what is needed to someone who can help.",
+     "reference": "Bukhari 5364"
+    },
+    {
+     "no": 13,
+     "right": "Put right any wrong done to him in his honour or otherwise, and seek his forgiveness.",
+     "reference": "Bukhari 2449"
+    },
+    {
+     "no": 14,
+     "right": "Do not rely on worship alone to erase wrongs done to him; put them right.",
+     "reference": "Muslim 2581"
+    },
+    {
+     "no": 15,
+     "right": "Do not give way to anger in arguments with him.",
+     "reference": "Bukhari 6116"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "name": "Online stranger",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Avoid suspicion, spying and backbiting, even of someone you have never met.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Verify news before acting on it or spreading it.",
+     "reference": "Quran 49:6"
+    },
+    {
+     "no": 3,
+     "right": "Speak good of him or keep silent.",
+     "reference": "Bukhari 6018; Bukhari 6475"
+    },
+    {
+     "no": 4,
+     "right": "Do not search out his faults.",
+     "reference": "Bukhari 6064; Abu Dawud 4880"
+    },
+    {
+     "no": 5,
+     "right": "Do not violate his blood, wealth or honour, which are inviolable.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 6,
+     "right": "Do not harm him with tongue or hands.",
+     "reference": "Bukhari 10"
+    },
+    {
+     "no": 7,
+     "right": "Do not spread everything you hear.",
+     "reference": "Muslim 5"
+    },
+    {
+     "no": 8,
+     "right": "Do not tell him even a small lie.",
+     "reference": "Abu Dawud 4991"
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "name": "Public speaker / imam",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pray that Allah guide the imams, for the imam is responsible.",
+     "reference": "Abu Dawud 517"
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "name": "Muezzin",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Trust the muezzin and ask Allah to forgive muezzins.",
+     "reference": "Abu Dawud 517"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "name": "Mosque visitor",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Teach a visitor gently if he errs; mosques are for remembrance, prayer and Quran.",
+     "reference": "Muslim 285"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "name": "Pilgrim (hajji)",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Keep the pilgrim safe in the sacred House; whoever enters it is safe.",
+     "reference": "Quran 3:97"
+    },
+    {
+     "no": 2,
+     "right": "Do not provoke or quarrel with a pilgrim, so his pilgrimage stays free of obscene talk, wrongdoing and quarrelling.",
+     "reference": "Quran 2:197"
+    },
+    {
+     "no": 3,
+     "right": "Respect a pilgrim who performs Hajj sincerely, without obscenity or sin, for he returns as free of sins as a newborn.",
+     "reference": "Bukhari 1521"
+    },
+    {
+     "no": 4,
+     "right": "Do not obstruct or discourage a pilgrim, for an accepted Hajj has no reward less than Paradise.",
+     "reference": "Bukhari 1773"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "name": "Giver of advice",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Accept the adviser's sincere advice, for the religion is sincere advice.",
+     "reference": "Muslim 55"
+    },
+    {
+     "no": 2,
+     "right": "Return the adviser's greetings.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 3,
+     "right": "Visit the adviser when he is sick.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 4,
+     "right": "Follow the adviser's funeral.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 5,
+     "right": "Accept the adviser's invitations.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 6,
+     "right": "Bless the adviser when he sneezes.",
+     "reference": "Bukhari 1240"
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "name": "Good-doer (muhsin)",
+   "group": "I",
+   "group_name": "Education, health, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not blame or complain against those who do good.",
+     "reference": "Quran 9:91"
+    },
+    {
+     "no": 2,
+     "right": "Repay good with good, for the reward of goodness is goodness.",
+     "reference": "Quran 55:60"
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "name": "Camel / horse / donkey (riding animals)",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fear Allah concerning these dumb animals and ride them when fit.",
+     "reference": "Abu Dawud 2548"
+    },
+    {
+     "no": 2,
+     "right": "Feed them well.",
+     "reference": "Abu Dawud 2548"
+    },
+    {
+     "no": 3,
+     "right": "Show kindness to every living creature, e.g. give water to a thirsty one.",
+     "reference": "Abu Dawud 2550"
+    },
+    {
+     "no": 4,
+     "right": "Do not use animals as targets for sport.",
+     "reference": "Muslim 1957"
+    },
+    {
+     "no": 5,
+     "right": "Do not shoot at or cruelly treat a tied animal; whoever does is cursed.",
+     "reference": "Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "name": "Cattle, sheep, goats (livestock)",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Care for livestock, which give you a pure drink in their milk.",
+     "reference": "Quran 16:66"
+    },
+    {
+     "no": 2,
+     "right": "Do not lock up an animal without food or water; a person is punished for this.",
+     "reference": "Bukhari 2365"
+    },
+    {
+     "no": 3,
+     "right": "Be kind to every living creature, including giving water.",
+     "reference": "Abu Dawud 2550"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "name": "Animals for slaughter",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do excellence in all things; when slaughtering, do it well.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 2,
+     "right": "Sharpen the knife so that the animal dies comfortably.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 3,
+     "right": "Do not use living creatures as targets or corner them for sport.",
+     "reference": "Muslim 1957"
+    },
+    {
+     "no": 4,
+     "right": "Do not use living creatures as targets; whoever does is cursed.",
+     "reference": "Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "name": "Dog",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Be kind to a thirsty dog and give it water; a man was forgiven for this.",
+     "reference": "Bukhari 2363"
+    },
+    {
+     "no": 2,
+     "right": "Give a thirsty dog water.",
+     "reference": "Bukhari 3467"
+    },
+    {
+     "no": 3,
+     "right": "Give a thirsty dog water.",
+     "reference": "Muslim 2245a"
+    },
+    {
+     "no": 4,
+     "right": "Be kind to every living creature; there is reward for it.",
+     "reference": "Bukhari 2363"
+    },
+    {
+     "no": 5,
+     "right": "Do not use a hen or animal as a target.",
+     "reference": "Muslim 1957; Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "name": "Cat",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not tie up a cat, neither feeding it nor letting it forage.",
+     "reference": "Bukhari 3318"
+    },
+    {
+     "no": 2,
+     "right": "Do not starve a cat or withhold water.",
+     "reference": "Bukhari 2365"
+    },
+    {
+     "no": 3,
+     "right": "Be kind to every living creature; there is reward for it.",
+     "reference": "Bukhari 2363"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "name": "Birds",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not distress a mother bird by taking her chicks.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 2,
+     "right": "Return the chicks to the mother bird.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 3,
+     "right": "Do not use birds as targets for archery.",
+     "reference": "Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "name": "Ants and insects",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not burn an ant colony.",
+     "reference": "Muslim 2241"
+    },
+    {
+     "no": 2,
+     "right": "Do not punish ants with fire; that belongs only to the Lord of the Fire.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 3,
+     "right": "Avoid harming ants.",
+     "reference": "Quran 27:18"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "name": "Fish and sea creatures",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not take living creatures as targets.",
+     "reference": "Muslim 1957"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "name": "Wild animals",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not hunt or kill land game while in ihram.",
+     "reference": "Quran 5:95"
+    },
+    {
+     "no": 2,
+     "right": "Pay compensation if you deliberately kill game in ihram.",
+     "reference": "Quran 5:95"
+    },
+    {
+     "no": 3,
+     "right": "Do not hunt land game during pilgrimage.",
+     "reference": "Quran 5:96"
+    },
+    {
+     "no": 4,
+     "right": "Do not chase game in the Makkah sanctuary.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Do not cut the thorny bushes and plants of the Makkah sanctuary.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 6,
+     "right": "Do not use a living animal as a target for sport.",
+     "reference": "Bukhari 5515; Muslim 1958"
+    },
+    {
+     "no": 7,
+     "right": "Do not mutilate a living animal.",
+     "reference": "Bukhari 5515"
+    },
+    {
+     "no": 8,
+     "right": "Do not burn an ant colony; fire punishment belongs only to the Lord of fire.",
+     "reference": "Abu Dawud 5268; Bukhari 3019"
+    },
+    {
+     "no": 9,
+     "right": "Return chicks taken from a distressed mother bird.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 10,
+     "right": "When killing is lawful, do it in the best way and spare the animal suffering.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 11,
+     "right": "Do not wrong animals; their rights will be given to them on the Day of Resurrection.",
+     "reference": "Muslim 2582"
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "name": "Animals in fights",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not strike animals on the face.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 2,
+     "right": "Do not brand animals on the face.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 3,
+     "right": "Do not use a living animal as a shooting target.",
+     "reference": "Bukhari 5515; Muslim 1958"
+    },
+    {
+     "no": 4,
+     "right": "Do not mutilate a living animal.",
+     "reference": "Bukhari 5515"
+    },
+    {
+     "no": 5,
+     "right": "Do not punish an animal by burning.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 6,
+     "right": "Keep an animal's suffering minimal even when slaughtering.",
+     "reference": "Muslim 1955"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "name": "Animals in general (all creatures)",
+   "group": "J",
+   "group_name": "Animals",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Show kindness, e.g. give water, to any living creature; it earns reward.",
+     "reference": "Bukhari 2363; Muslim 2244"
+    },
+    {
+     "no": 2,
+     "right": "Do not confine an animal without feeding it or letting it feed.",
+     "reference": "Bukhari 3318; Muslim 2242"
+    },
+    {
+     "no": 3,
+     "right": "Do excellence in everything, including slaughter; sharpen the knife and spare the animal.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 4,
+     "right": "Do not use a living animal as a target.",
+     "reference": "Bukhari 5515; Muslim 1958"
+    },
+    {
+     "no": 5,
+     "right": "Do not mutilate animals.",
+     "reference": "Bukhari 5515"
+    },
+    {
+     "no": 6,
+     "right": "Do not burn animals.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 7,
+     "right": "Do not strike an animal on the face.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 8,
+     "right": "Do not brand an animal on the face.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 9,
+     "right": "Return young taken from their distressed mother.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 10,
+     "right": "Do not wrong animals; their rights will be settled between them on the Day of Resurrection.",
+     "reference": "Muslim 2582"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "name": "Earth",
+   "group": "K",
+   "group_name": "Environment and things",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not spread corruption on earth after it was set in order.",
+     "reference": "Quran 7:56"
+    },
+    {
+     "no": 2,
+     "right": "Do not strive to spread mischief or destroy crops and cattle; Allah dislikes mischief.",
+     "reference": "Quran 2:205"
+    },
+    {
+     "no": 3,
+     "right": "Do not do deeds that spread corruption on land and sea.",
+     "reference": "Quran 30:41"
+    },
+    {
+     "no": 4,
+     "right": "Do not waste resources.",
+     "reference": "Quran 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Plant trees or crops; it is ongoing charity.",
+     "reference": "Muslim 1552; Bukhari 2320"
+    },
+    {
+     "no": 6,
+     "right": "Plant even if the Hour is upon you and you hold a sapling.",
+     "reference": "Ahmad 12902"
+    },
+    {
+     "no": 7,
+     "right": "Do not defile roads or shaded resting places.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 8,
+     "right": "Remove harmful things from paths.",
+     "reference": "Muslim 2618; Muslim 553"
+    },
+    {
+     "no": 9,
+     "right": "Keep the balance of creation and do not upset it.",
+     "reference": "Quran 55:7-9"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "name": "Trees and plants",
+   "group": "K",
+   "group_name": "Environment and things",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Plant a tree or sow seed; what any person, bird or animal eats from it is charity.",
+     "reference": "Bukhari 2320"
+    },
+    {
+     "no": 2,
+     "right": "Plant a sapling even if the Hour is about to come.",
+     "reference": "Ahmad 12902"
+    },
+    {
+     "no": 3,
+     "right": "Do not destroy crops; Allah dislikes spreading mischief.",
+     "reference": "Quran 2:205"
+    },
+    {
+     "no": 4,
+     "right": "Do not cut thorny bushes or plants in the Makkah sanctuary.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Do not cut trees of the Madinah sanctuary.",
+     "reference": "Bukhari 1867"
+    },
+    {
+     "no": 6,
+     "right": "Do not spread corruption on earth.",
+     "reference": "Quran 7:56"
+    },
+    {
+     "no": 7,
+     "right": "Do not waste resources.",
+     "reference": "Quran 7:31"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "name": "Water (rivers, wells)",
+   "group": "K",
+   "group_name": "Environment and things",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Share pasture, water and fire with Muslims.",
+     "reference": "Abu Dawud 3477"
+    },
+    {
+     "no": 2,
+     "right": "Do not withhold surplus water, which stops others grazing their animals.",
+     "reference": "Bukhari 2353"
+    },
+    {
+     "no": 3,
+     "right": "Give water to a thirsty creature; it earns reward.",
+     "reference": "Bukhari 2363; Muslim 2244"
+    },
+    {
+     "no": 4,
+     "right": "Eat and drink but do not waste.",
+     "reference": "Quran 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Do not urinate in still water and then wash in it.",
+     "reference": "Bukhari 239"
+    },
+    {
+     "no": 6,
+     "right": "Do not relieve yourself in roads or shaded resting places.",
+     "reference": "Muslim 269"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "name": "Air and pollution",
+   "group": "K",
+   "group_name": "Environment and things",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not spread corruption on earth.",
+     "reference": "Quran 7:56"
+    },
+    {
+     "no": 2,
+     "right": "Do not defile roads or shade used by people.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 3,
+     "right": "Remove harmful things from the Muslims' path.",
+     "reference": "Muslim 2618"
+    },
+    {
+     "no": 4,
+     "right": "Do not waste resources.",
+     "reference": "Quran 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Do not point a weapon at your brother.",
+     "reference": "Muslim 2617"
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "name": "Roads",
+   "group": "K",
+   "group_name": "Environment and things",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "If you sit on roads, give the road its right.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 2,
+     "right": "Lower the gaze on the road.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 3,
+     "right": "Do not harm others on the road.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 4,
+     "right": "Return the greeting on the road.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Enjoin good and forbid evil on the road.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 6,
+     "right": "Remove troublesome things from the path.",
+     "reference": "Muslim 2618; Muslim 553"
+    },
+    {
+     "no": 7,
+     "right": "Do not relieve yourself on thoroughfares or in shade where people rest.",
+     "reference": "Muslim 269"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "name": "Public spaces and parks",
+   "group": "K",
+   "group_name": "Environment and things",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Remove troublesome things from the paths of Muslims.",
+     "reference": "Muslim 2618"
+    },
+    {
+     "no": 2,
+     "right": "Remove harm from the path.",
+     "reference": "Muslim 553"
+    },
+    {
+     "no": 3,
+     "right": "Do not relieve yourself in public paths or shade.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 4,
+     "right": "Do not harm others in public places.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Do not spread corruption.",
+     "reference": "Quran 7:56"
+    },
+    {
+     "no": 6,
+     "right": "Do not waste.",
+     "reference": "Quran 7:31"
+    },
+    {
+     "no": 7,
+     "right": "Do not destroy crops or livestock to spread corruption.",
+     "reference": "Quran 2:205"
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "name": "Mosque (building)",
+   "group": "K",
+   "group_name": "Environment and things",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not call on anyone besides Allah in mosques, which belong to Him.",
+     "reference": "Quran 72:18"
+    },
+    {
+     "no": 2,
+     "right": "Let only believers who believe in Allah and the Last Day maintain mosques.",
+     "reference": "Quran 9:18"
+    },
+    {
+     "no": 3,
+     "right": "Do not spit in the mosque; it is a sin, and its expiation is to bury it.",
+     "reference": "Bukhari 415; Muslim 553"
+    },
+    {
+     "no": 4,
+     "right": "Do not use mosques for urine or filth; keep them for dhikr, prayer and Quran, and wash off any impurity.",
+     "reference": "Muslim 285"
+    },
+    {
+     "no": 5,
+     "right": "Build mosques in neighborhoods and keep them clean and perfumed.",
+     "reference": "Abu Dawud 455"
+    },
+    {
+     "no": 6,
+     "right": "Sweep the mosque.",
+     "reference": "Bukhari 458"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "name": "The Haram and Madinah sanctuary",
+   "group": "K",
+   "group_name": "Environment and things",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not violate the rites, the sacred months or the offerings.",
+     "reference": "Quran 5:2"
+    },
+    {
+     "no": 2,
+     "right": "Treat Makkah as a safe haven.",
+     "reference": "Quran 29:67"
+    },
+    {
+     "no": 3,
+     "right": "Do not chase the game of Makkah, a sanctuary.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 4,
+     "right": "Do not cut the thorns and grass of Makkah.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Take lost property in Makkah only to announce it.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 6,
+     "right": "Do not fight in Makkah.",
+     "reference": "Bukhari 1834"
+    },
+    {
+     "no": 7,
+     "right": "Do not cut the trees of Madinah, a sanctuary.",
+     "reference": "Bukhari 1867"
+    },
+    {
+     "no": 8,
+     "right": "Do not innovate in Madinah; the innovator bears the curse of Allah, angels and all people.",
+     "reference": "Muslim 1370; Muslim 1366; Bukhari 1867"
+    },
+    {
+     "no": 9,
+     "right": "Do not shelter an innovator in Madinah.",
+     "reference": "Muslim 1370; Muslim 1366"
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "name": "Sky, mountains and sea (creation)",
+   "group": "K",
+   "group_name": "Environment and things",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not transgress the balance; weigh with justice.",
+     "reference": "Quran 55:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Do not spread corruption on earth after it is set in order.",
+     "reference": "Quran 7:56"
+    },
+    {
+     "no": 3,
+     "right": "Take sea game as lawful provision, with limits during ihram.",
+     "reference": "Quran 5:96"
+    },
+    {
+     "no": 4,
+     "right": "Do not punish a creature with fire; even ants glorify Allah.",
+     "reference": "Bukhari 3019; Abu Dawud 5268"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "name": "Food and wealth",
+   "group": "K",
+   "group_name": "Environment and things",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not waste food and wealth; eat and drink but do not be wasteful.",
+     "reference": "Quran 7:31"
+    },
+    {
+     "no": 2,
+     "right": "Do not spend wastefully; the wasteful are brothers of the devils.",
+     "reference": "Quran 17:26-27"
+    },
+    {
+     "no": 3,
+     "right": "Do not waste wealth through extravagance, which Allah dislikes.",
+     "reference": "Bukhari 1477"
+    },
+    {
+     "no": 4,
+     "right": "Share food; food for two is enough for three, and for three enough for four.",
+     "reference": "Bukhari 5392"
+    },
+    {
+     "no": 5,
+     "right": "Use food fully: lick the fingers and dish, since you do not know where the blessing lies.",
+     "reference": "Muslim 2033a"
+    },
+    {
+     "no": 6,
+     "right": "Do not take or consume wealth unjustly; trade only by mutual consent.",
+     "reference": "Quran 4:29"
+    },
+    {
+     "no": 7,
+     "right": "Spend wealth rightly and do not withhold it from relatives, the poor and travellers.",
+     "reference": "Quran 17:26"
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "name": "Oneself (soul)",
+   "group": "L",
+   "group_name": "The self",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not kill yourselves.",
+     "reference": "Quran 4:29"
+    },
+    {
+     "no": 2,
+     "right": "Do not throw yourselves into destruction.",
+     "reference": "Quran 2:195"
+    },
+    {
+     "no": 3,
+     "right": "Do not commit suicide by any means; it is forbidden and gravely warned against.",
+     "reference": "Bukhari 5778"
+    },
+    {
+     "no": 4,
+     "right": "Do not kill a believer unjustly; it is a grave sin.",
+     "reference": "Quran 4:93"
+    },
+    {
+     "no": 5,
+     "right": "Give the self its right: keep a balance of worship and rest.",
+     "reference": "Abu Dawud 1369"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "name": "Body",
+   "group": "L",
+   "group_name": "The self",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Give the body its right: do not fast and pray at night without rest.",
+     "reference": "Bukhari 1975"
+    },
+    {
+     "no": 2,
+     "right": "Give the self its right: fast and break the fast, pray and sleep.",
+     "reference": "Abu Dawud 1369"
+    },
+    {
+     "no": 3,
+     "right": "Do not throw yourself into destruction.",
+     "reference": "Quran 2:195"
+    },
+    {
+     "no": 4,
+     "right": "Avoid intoxicants, which are filth from Satan's work.",
+     "reference": "Quran 5:90"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "name": "Eyes",
+   "group": "L",
+   "group_name": "The self",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lower the gaze and guard chastity.",
+     "reference": "Quran 24:30"
+    },
+    {
+     "no": 2,
+     "right": "Do not look at the forbidden; the eyes commit zina by it.",
+     "reference": "Bukhari 6243"
+    },
+    {
+     "no": 3,
+     "right": "Do not follow what you have no knowledge of; sight will be questioned.",
+     "reference": "Quran 17:36"
+    },
+    {
+     "no": 4,
+     "right": "Give the eyes their right: do not stay up all night in worship leaving them no rest.",
+     "reference": "Bukhari 1975"
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "name": "Ears and tongue",
+   "group": "L",
+   "group_name": "The self",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not follow without knowledge; hearing, sight and heart will be questioned.",
+     "reference": "Quran 17:36"
+    },
+    {
+     "no": 2,
+     "right": "Speak good or keep silent.",
+     "reference": "Bukhari 6475; Bukhari 6018"
+    },
+    {
+     "no": 3,
+     "right": "Guard what is between your jaws and legs, to get Paradise.",
+     "reference": "Bukhari 6474"
+    },
+    {
+     "no": 4,
+     "right": "Do not speak about the forbidden; that is the tongue's zina.",
+     "reference": "Bukhari 6243"
+    },
+    {
+     "no": 5,
+     "right": "Keep others safe from your tongue and hands.",
+     "reference": "Bukhari 10"
+    },
+    {
+     "no": 6,
+     "right": "Do not backbite.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Do not spy.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Do not mock.",
+     "reference": "Quran 49:11"
+    },
+    {
+     "no": 9,
+     "right": "Do not insult with nicknames.",
+     "reference": "Quran 49:11"
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "name": "Hands and feet",
+   "group": "L",
+   "group_name": "The self",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not harm others with your tongue or hands.",
+     "reference": "Bukhari 10"
+    },
+    {
+     "no": 2,
+     "right": "Do not throw yourselves into destruction with your own hands.",
+     "reference": "Quran 2:195"
+    },
+    {
+     "no": 3,
+     "right": "Do not take life unjustly.",
+     "reference": "Quran 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Do not take others' wealth unjustly.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "name": "Heart",
+   "group": "L",
+   "group_name": "The self",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bring a sound heart to Allah, for only one who does so is saved.",
+     "reference": "Quran 26:88-89"
+    },
+    {
+     "no": 2,
+     "right": "Keep your heart sound, since its soundness decides the soundness of the whole body.",
+     "reference": "Bukhari 52"
+    },
+    {
+     "no": 3,
+     "right": "Do not envy, hate or turn away from one another; piety is here.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 4,
+     "right": "Beware of suspicion, jealousy and hatred.",
+     "reference": "Bukhari 6064"
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "name": "Mind",
+   "group": "L",
+   "group_name": "The self",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Avoid intoxicants, which are filth from Satan's work.",
+     "reference": "Quran 5:90"
+    },
+    {
+     "no": 2,
+     "right": "Do not drink any intoxicant; every intoxicant is khamr and forbidden.",
+     "reference": "Muslim 2003a"
+    },
+    {
+     "no": 3,
+     "right": "Do not drink khamr in this world without repenting, or you are deprived of it in the Hereafter.",
+     "reference": "Bukhari 5575"
+    },
+    {
+     "no": 4,
+     "right": "Do not follow what you have no knowledge of; hearing, sight and intellect will be questioned.",
+     "reference": "Quran 17:36"
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "name": "Time and health",
+   "group": "L",
+   "group_name": "The self",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Spend your time in belief, good deeds, and urging truth and patience.",
+     "reference": "Quran 103:1-3"
+    },
+    {
+     "no": 2,
+     "right": "Do not waste health and free time, two blessings many people lose.",
+     "reference": "Bukhari 6412"
+    },
+    {
+     "no": 3,
+     "right": "Give your body and self their right to rest; do not overburden them.",
+     "reference": "Bukhari 1975; Abu Dawud 1369"
+    },
+    {
+     "no": 4,
+     "right": "Do not destroy yourselves.",
+     "reference": "Quran 2:195"
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "name": "Privacy and honour of a person",
+   "group": "L",
+   "group_name": "The self",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not spy, seek faults or backbite.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Do not mock or defame others or use insulting nicknames.",
+     "reference": "Quran 49:11"
+    },
+    {
+     "no": 3,
+     "right": "Do not enter homes without permission and greeting.",
+     "reference": "Quran 24:27"
+    },
+    {
+     "no": 4,
+     "right": "Beware of suspicion; do not spy, envy or hate.",
+     "reference": "Bukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Treat a Muslim's blood, wealth and honour as inviolable.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 6,
+     "right": "Treat life, wealth and honour as sacred, like this day.",
+     "reference": "Bukhari 1739"
+    },
+    {
+     "no": 7,
+     "right": "Do not spread indecency among believers; it is punished.",
+     "reference": "Quran 24:19"
+    },
+    {
+     "no": 8,
+     "right": "Do not wrong, forsake or despise a fellow Muslim.",
+     "reference": "Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "name": "Life of a human being",
+   "group": "L",
+   "group_name": "The self",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Do not kill one person unjustly; it is like killing all of humanity, and saving one is like saving all.",
+     "reference": "Quran 5:32"
+    },
+    {
+     "no": 2,
+     "right": "Do not kill the life Allah made sacred except by right.",
+     "reference": "Quran 6:151"
+    },
+    {
+     "no": 3,
+     "right": "Do not take a sacred life except by legal right; if you are an heir with authority, do not exceed limits.",
+     "reference": "Quran 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Do not intentionally kill a believer; it is punished with Hell.",
+     "reference": "Quran 4:93"
+    },
+    {
+     "no": 5,
+     "right": "Treat lives, wealth and honour as sacred.",
+     "reference": "Bukhari 1739"
+    },
+    {
+     "no": 6,
+     "right": "Treat a Muslim's blood as inviolable.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 7,
+     "right": "Do not kill yourselves.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6773 @@
+{
+ "language": "fil",
+ "language_name": "Filipino",
+ "title": "Mga karapatang dapat kong ibigay sa napiling karakter",
+ "note": "Pumili ng karakter; ang rights_to_give ay naglilista ng mga utang ng isang tao sa karakter na iyon, binibilang mula 1, bawat isa ay nagtatapos sa sanggunian nito sa Quran o hadith.",
+ "characters": [
+  {
+   "id": 1,
+   "name": "Allah (Ang Kanyang karapatan sa mga tao)",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sambahin Siya lamang.",
+     "reference": "Sahih al-Bukhari 2856; Quran 51:56"
+    },
+    {
+     "no": 2,
+     "right": "Huwag sumamba sa anumang bagay bukod sa Kanya.",
+     "reference": "Sahih al-Bukhari 2856"
+    },
+    {
+     "no": 3,
+     "right": "Manampalataya sa Kanya kasama ang Kanyang mga anghel, aklat at sugo.",
+     "reference": "Quran 2:285"
+    },
+    {
+     "no": 4,
+     "right": "Sumunod at magpasakop: sabihin ang 'nakikinig kami at sumusunod kami' at humingi ng Kanyang kapatawaran.",
+     "reference": "Quran 2:285"
+    },
+    {
+     "no": 5,
+     "right": "Protektahan ang iyong sarili at ang iyong pamilya mula sa Apoy.",
+     "reference": "Quran 66:6"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Propeta Muhammad (pbuh)",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Mahalin siya nang higit kaysa sa iyong mga anak, magulang at lahat ng tao.",
+     "reference": "Sahih al-Bukhari 15"
+    },
+    {
+     "no": 2,
+     "right": "Magpadala ng basbas at pagbati ng kapayapaan sa kanya.",
+     "reference": "Quran 33:56"
+    },
+    {
+     "no": 3,
+     "right": "Sundin siya; ang pagsunod sa kanya ay pagsunod kay Allah.",
+     "reference": "Quran 4:80"
+    },
+    {
+     "no": 4,
+     "right": "Sundan siya kung iniibig mo si Allah.",
+     "reference": "Quran 3:31"
+    },
+    {
+     "no": 5,
+     "right": "Tanggapin ang kanyang hatol sa mga alitan at lubos na magpasakop nang walang pagtutol.",
+     "reference": "Quran 4:65"
+    },
+    {
+     "no": 6,
+     "right": "Huwag mong unahin ang iyong sarili kay Allah at sa Kanyang Sugo.",
+     "reference": "Quran 49:1"
+    },
+    {
+     "no": 7,
+     "right": "Huwag mong itaas ang iyong tinig nang higit sa kanyang tinig.",
+     "reference": "Quran 49:2"
+    },
+    {
+     "no": 8,
+     "right": "Huwag siyang saktan o pinsalain.",
+     "reference": "Quran 33:57; Quran 33:53"
+    },
+    {
+     "no": 9,
+     "right": "Unahin siya kaysa sa iyong sarili; mas matimbang ang kanyang karapatan sa mga mananampalataya kaysa sa kanilang sarili.",
+     "reference": "Quran 33:6"
+    },
+    {
+     "no": 10,
+     "right": "Manampalataya sa kanya at sa ipinahayag sa kanya.",
+     "reference": "Quran 2:285"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Iba pang mga propeta at sugo",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Manampalataya sa lahat ng sugo.",
+     "reference": "Quran 2:285"
+    },
+    {
+     "no": 2,
+     "right": "Huwag magtangi sa pagitan ng alinman sa kanila sa paniniwala.",
+     "reference": "Quran 2:285; Quran 4:152"
+    },
+    {
+     "no": 3,
+     "right": "Huwag ituring na higit ang isang propeta sa iba sa paraang maliitin ang iba.",
+     "reference": "Sahih al-Bukhari 3414"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Ang Quran",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Making nang mabuti rito at manahimik habang ito ay binibigkas.",
+     "reference": "Quran 7:204"
+    },
+    {
+     "no": 2,
+     "right": "Bigkasin ito nang mahinahon at malinaw.",
+     "reference": "Quran 73:4"
+    },
+    {
+     "no": 3,
+     "right": "Hawakan lamang ito kapag nasa kalagayan ng kalinisan.",
+     "reference": "Quran 56:77-79"
+    },
+    {
+     "no": 4,
+     "right": "Pagnilayan ang mga talata nito.",
+     "reference": "Quran 38:29"
+    },
+    {
+     "no": 5,
+     "right": "Isabuhay ito; huwag itong pabayaan.",
+     "reference": "Quran 25:30"
+    },
+    {
+     "no": 6,
+     "right": "Kumapit dito; itinataas ni Allah ang ilang tao at ibinababa ang iba sa pamamagitan nito.",
+     "reference": "Sahih Muslim 817"
+    },
+    {
+     "no": 7,
+     "right": "Sundin ang Quran.",
+     "reference": "Quran 6:155"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Mga asawa ng Propeta",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ituring silang mga ina ng mga mananampalataya.",
+     "reference": "Quran 33:6"
+    },
+    {
+     "no": 2,
+     "right": "Huwag silang pakasalan pagkatapos ng Propeta.",
+     "reference": "Quran 33:53"
+    },
+    {
+     "no": 3,
+     "right": "Huwag abalahin ang Propeta o ang kanyang sambahayan.",
+     "reference": "Quran 33:53"
+    },
+    {
+     "no": 4,
+     "right": "Humingi lamang sa kanila ng anumang bagay mula sa likod ng tabing.",
+     "reference": "Quran 33:53"
+    },
+    {
+     "no": 5,
+     "right": "Huwag saktan ang damdamin ng Propeta o ng kanyang mga asawa.",
+     "reference": "Quran 33:57; Quran 9:61"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Ahl al-Bayt (pamilya ng Propeta)",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Matakot kay Allah tungkol sa kanila.",
+     "reference": "Sahih Muslim 2408"
+    },
+    {
+     "no": 2,
+     "right": "Kumapit sa Aklat ni Allah at sa sambahayan ng Propeta.",
+     "reference": "Sahih Muslim 2408"
+    },
+    {
+     "no": 3,
+     "right": "Magpakita sa kanila ng kabaitang bunga ng ugnayan ng pamilya.",
+     "reference": "Quran 42:23"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Ang mga Sahaba",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag silang laitin o abusuhin.",
+     "reference": "Sahih al-Bukhari 3673; Sahih Muslim 2540"
+    },
+    {
+     "no": 2,
+     "right": "Mahalin ang mga Ansar; ang pagmamahal sa kanila ay tanda ng pananampalataya at ang pagkamuhi sa kanila ay tanda ng pagkukunwari.",
+     "reference": "Sahih al-Bukhari 3783; Sahih Muslim 75"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Mga iskolar (ulama)",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Tanungin sila kapag hindi mo alam.",
+     "reference": "Quran 16:43"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Mga anghel (pangkalahatan)",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Manampalataya sa kanila bilang isa sa mga haligi ng pananampalataya.",
+     "reference": "Quran 2:285"
+    },
+    {
+     "no": 2,
+     "right": "Huwag magdala ng mabahong amoy sa moske, dahil naiistorbo ang mga anghel sa ikinaiistorbo ng mga tao.",
+     "reference": "Sahih Muslim 564"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Jinn (mananampalataya)",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag gumamit ng buto o dumi ng hayop sa istinja, dahil pagkain at kumpay ang mga iyon ng mga jinn na mananampalataya.",
+     "reference": "Sahih Muslim 450"
+    },
+    {
+     "no": 2,
+     "right": "Iwanan ang mga buto bilang kanilang pagkain; anumang buto na binanggit ang pangalan ni Allah ay nagiging karne para sa kanila.",
+     "reference": "Sahih Muslim 450"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Jinn (hindi mananampalataya) at mga shayateen",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Mag-ingat kay Iblis at sa kanyang mga tagasunod, na nakikita ang tao samantalang hindi sila nakikita ng tao.",
+     "reference": "Quran 7:27"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Ang mga yumaong mananampalataya (mga kaluluwa)",
+   "group": "A",
+   "group_name": "Allah, ang Propeta, ang Aklat at ang di-nakikita",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ipanalangin ang kanilang kapatawaran at awa.",
+     "reference": "Sunan Abu Dawud 3221; Quran 59:10"
+    },
+    {
+     "no": 2,
+     "right": "Ipagdasal ang libing nila sa pamamagitan ng dasal ng libing.",
+     "reference": "Sahih Muslim 948"
+    },
+    {
+     "no": 3,
+     "right": "Hilingin kay Allah na patatagin sila pagkatapos ng libing.",
+     "reference": "Sunan Abu Dawud 3221"
+    },
+    {
+     "no": 4,
+     "right": "Magbigay ng patuloy na kawanggawa na umaabot sa kanila ang gantimpala.",
+     "reference": "Sahih Muslim 1631"
+    },
+    {
+     "no": 5,
+     "right": "Ipalaganap ang kapaki-pakinabang na kaalaman sa kanilang pangalan.",
+     "reference": "Sahih Muslim 1631"
+    },
+    {
+     "no": 6,
+     "right": "Palakihin ang mabubuting anak na magdarasal para sa kanila.",
+     "reference": "Sahih Muslim 1631"
+    },
+    {
+     "no": 7,
+     "right": "Magbigay ng kawanggawa para sa kanila.",
+     "reference": "Sahih al-Bukhari 1388; Sahih Muslim 1004"
+    },
+    {
+     "no": 8,
+     "right": "Bayaran ang kanilang mga utang, sapagkat ang kaluluwa ay nananatiling nakatali sa utang hanggang mabayaran ito.",
+     "reference": "Jami at-Tirmidhi 1078"
+    },
+    {
+     "no": 9,
+     "right": "Mag-ayuno para sa kanila ng anumang ayunong utang nila.",
+     "reference": "Sahih al-Bukhari 1952; Sahih Muslim 1147"
+    },
+    {
+     "no": 10,
+     "right": "Isagawa ang obligado o ipinangakong Hajj para sa kanila.",
+     "reference": "Sahih al-Bukhari 1852"
+    },
+    {
+     "no": 11,
+     "right": "Tuparin ang kanilang mga wastong panata ng pagsunod.",
+     "reference": "Sahih al-Bukhari 6698; Sahih Muslim 1638"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Ama",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gumawa ng mabuti sa kanya.",
+     "reference": "Quran 4:36; Quran 17:23"
+    },
+    {
+     "no": 2,
+     "right": "Ibaba ang pakpak ng pagpapakumbaba sa kanya dahil sa habag.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 3,
+     "right": "Ipanalangin siya (dua).",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 4,
+     "right": "Bigyan siya ng kasiyahan at hanapin ang kanyang kaluguran.",
+     "reference": "Jami at-Tirmidhi 1899,1900"
+    },
+    {
+     "no": 5,
+     "right": "Gastusan siya kung siya ay nangangailangan at kaya mo.",
+     "reference": "Sunan Ibn Majah 2291"
+    },
+    {
+     "no": 6,
+     "right": "Sa kanyang pagtanda, magtiis sa kanyang kahinaan.",
+     "reference": "Sahih Muslim 2551a; Quran 17:23"
+    },
+    {
+     "no": 7,
+     "right": "Sa kanyang pagtanda, tulungan siya sa kanyang mga gawain.",
+     "reference": "Sahih Muslim 2551a"
+    },
+    {
+     "no": 8,
+     "right": "Sa kanyang pagtanda, paglingkuran at alagaan siya.",
+     "reference": "Sahih Muslim 2551a"
+    },
+    {
+     "no": 9,
+     "right": "Sundin siya sa tama.",
+     "reference": "Sahih al-Bukhari 7257; Sahih Muslim 1840"
+    },
+    {
+     "no": 10,
+     "right": "Huwag siyang sundin sa pagtatambal ng iba kay Allah.",
+     "reference": "Quran 31:15"
+    },
+    {
+     "no": 11,
+     "right": "Patuloy siyang samahan nang mabait sa mundong ito kahit pa noon.",
+     "reference": "Quran 31:15"
+    },
+    {
+     "no": 12,
+     "right": "Huwag siyang suwayin, na isang malaking kasalanan.",
+     "reference": "Sahih al-Bukhari 2654; Sahih Muslim 87"
+    },
+    {
+     "no": 13,
+     "right": "Pagkamatay niya, ipanalangin siya.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 14,
+     "right": "Pagkamatay niya, humingi ng kapatawaran para sa kanya.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 15,
+     "right": "Pagkamatay niya, igalang ang kanyang mga kaibigan.",
+     "reference": "Sahih Muslim 2552b"
+    },
+    {
+     "no": 16,
+     "right": "Kung siya ay hindi Muslim, igalang siya at pakitunguhan nang mabait, ngunit huwag siyang sundin sa kawalan ng pananampalataya o kasalanan.",
+     "reference": "Quran 31:15"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Ina",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gumawa ng mabuti sa kanya at magpasalamat sa kanya.",
+     "reference": "Quran 46:15; Quran 31:14"
+    },
+    {
+     "no": 2,
+     "right": "Ipanalangin siya (dua), sa buhay at pagkamatay niya.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 3,
+     "right": "Sa kanyang pagtanda, paglingkuran siya at huwag pabayaan.",
+     "reference": "Sahih Muslim 2551"
+    },
+    {
+     "no": 4,
+     "right": "Sa kanyang pagtanda, paglingkuran at alagaan siya.",
+     "reference": "Sahih Muslim 2551"
+    },
+    {
+     "no": 5,
+     "right": "Sundin siya sa tama, ngunit hindi sa kasalanan.",
+     "reference": "Sahih al-Bukhari 7257; Sahih Muslim 1840; Quran 31:15"
+    },
+    {
+     "no": 6,
+     "right": "Kahit utusan ka niya sa kasalanan, patuloy siyang pakitunguhan nang may kabaitan at malumanay na pananalita.",
+     "reference": "Quran 31:15"
+    },
+    {
+     "no": 7,
+     "right": "Tanggihan ang mga hiling na makasalanan habang patuloy siyang pinakikitunguhan nang mabuti.",
+     "reference": "Quran 31:15"
+    },
+    {
+     "no": 8,
+     "right": "Kung siya ay hindi Muslim, panatilihin ang kabaitan at ugnayan ng pamilya sa kanya.",
+     "reference": "Sahih al-Bukhari 2620; Sahih Muslim 1003"
+    },
+    {
+     "no": 9,
+     "right": "Huwag siyang suwayin, na isang malaking kasalanan.",
+     "reference": "Sahih al-Bukhari 2654; Sahih Muslim 87; Sahih al-Bukhari 2408"
+    },
+    {
+     "no": 10,
+     "right": "Unahin siya sa mabuting pakikisama, tatlong ulit siyang binanggit bago ang ama.",
+     "reference": "Sahih al-Bukhari 5971; Sahih Muslim 2548"
+    },
+    {
+     "no": 11,
+     "right": "Pagkamatay niya, magbigay ng kawanggawa para sa kanya.",
+     "reference": "Sahih al-Bukhari 2756; Sahih Muslim 1004"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Lolo",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Igalang siya bilang nakatatanda; hindi kabilang sa atin ang hindi gumagalang sa nakatatanda.",
+     "reference": "Sunan Abu Dawud 4943"
+    },
+    {
+     "no": 2,
+     "right": "Panatilihin ang ugnayan sa kanya bilang kamag-anak.",
+     "reference": "Quran 4:1"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Lola",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Panatilihin ang ugnayan sa kanya bilang kamag-anak.",
+     "reference": "Quran 4:1"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Madrasta",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag pakasalan ang mga asawa ng iyong ama; bawal sila.",
+     "reference": "Quran 4:22"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang siraan sa likuran niya.",
+     "reference": "Quran 49:12"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Amang pinasuso (ama sa gatas)",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag pakasalan ang kanyang mga anak na babae; ipinagbabawal ang pag-aasawa sa kanila dahil sa gatas.",
+     "reference": "Sahih al-Bukhari 2645; Sahih Muslim 1444; Quran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Siya ay iyong mahram dahil sa pagpapasuso; huwag siyang pakasalan.",
+     "reference": "Sahih Muslim 1445"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Mga magulang na hindi Muslim",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Makisama sa kanila nang mabait sa mundong ito.",
+     "reference": "Quran 31:15"
+    },
+    {
+     "no": 2,
+     "right": "Huwag silang sundin kung ipinag-uutos nila ang shirk o kasalanan.",
+     "reference": "Quran 29:8; Quran 31:15"
+    },
+    {
+     "no": 3,
+     "right": "Dalawin sila at panatilihin ang ugnayan sa kanila.",
+     "reference": "Sahih al-Bukhari 2620; Sahih Muslim 1003"
+    },
+    {
+     "no": 4,
+     "right": "Sundin sila sa tama lamang.",
+     "reference": "Sahih al-Bukhari 7257; Sahih Muslim 1840"
+    },
+    {
+     "no": 5,
+     "right": "Huwag humingi ng kapatawaran para sa kanila pagkamatay nila kung namatay sila sa kawalan ng pananampalataya.",
+     "reference": "Quran 9:113"
+    },
+    {
+     "no": 6,
+     "right": "Anyayahan sila sa Islam nang malumanay.",
+     "reference": "Sahih al-Bukhari 2937; Quran 16:125"
+    },
+    {
+     "no": 7,
+     "right": "Ipanalangin ang kanilang paggabay.",
+     "reference": "Sahih al-Bukhari 2937; Quran 16:125"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Matandang magulang na inaalagaan",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag silang sabihan ng salita ng inis, at huwag silang pagalitan.",
+     "reference": "Quran 17:23"
+    },
+    {
+     "no": 2,
+     "right": "Kausapin sila ng mararangal na salita.",
+     "reference": "Quran 17:23"
+    },
+    {
+     "no": 3,
+     "right": "Ibaba ang pakpak ng pagpapakumbaba sa kanila nang may awa.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 4,
+     "right": "Ipanalangin ang awa para sa kanila.",
+     "reference": "Quran 17:24"
+    },
+    {
+     "no": 5,
+     "right": "Ibigay sa ina ang unang karapatan sa mabuting pakikisama, pagkatapos ay ang ina muli, pagkatapos ay ang ina, pagkatapos ay ang ama.",
+     "reference": "Sahih al-Bukhari 5971; Sahih Muslim 2548"
+    },
+    {
+     "no": 6,
+     "right": "Paglingkuran sila at pagsikapan ang kanilang mga pangangailangan; higit ito sa kusang-loob na jihad.",
+     "reference": "Sahih al-Bukhari 3004; Sahih Muslim 2549"
+    },
+    {
+     "no": 7,
+     "right": "Igalang sila; ang paggalang sa mga magulang ay kabilang sa pinakamamahal na gawa pagkatapos ng dasal sa tamang oras.",
+     "reference": "Sahih al-Bukhari 527; Sahih Muslim 85"
+    },
+    {
+     "no": 8,
+     "right": "Magpasalamat sa kanila.",
+     "reference": "Quran 31:14"
+    },
+    {
+     "no": 9,
+     "right": "Tustusan sila kapag kailangan nila at kaya mo.",
+     "reference": "Quran 2:215"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Anak na lalaki",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protektahan sila mula sa Apoy at managot para sa kanila bilang pastol sa kawan.",
+     "reference": "Sahih al-Bukhari 7138; Sahih Muslim 1829; Quran 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Pumili ng matuwid na asawa, bilang paraan ng pagprotekta sa mga magiging anak.",
+     "reference": "Sahih al-Bukhari 5090; Sahih Muslim 1466"
+    },
+    {
+     "no": 3,
+     "right": "Ibigay nang tama ang pagkakakilanlan ng anak sa ama.",
+     "reference": "Quran 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Magbigay ng pinahihintulutan at magandang pangalan.",
+     "reference": "Sahih Muslim 2132"
+    },
+    {
+     "no": 5,
+     "right": "Pasusuhin ang bata hanggang dalawang taon.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Magbigay ng ligtas na pagkain, pag-aalaga at pagpapasuso.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 7,
+     "right": "Magbigay ng makatwirang suportang pinansyal.",
+     "reference": "Sahih al-Bukhari 5364; Sahih Muslim 1714"
+    },
+    {
+     "no": 8,
+     "right": "Magpakita ng awa at pagmamahal sa mga bata, tulad ng paghalik sa kanila.",
+     "reference": "Sahih al-Bukhari 5997; Sahih Muslim 2318"
+    },
+    {
+     "no": 9,
+     "right": "Maging maawain at mahinahon sa mga bata, hindi malupit.",
+     "reference": "Sahih al-Bukhari 5997; Sahih Muslim 2318"
+    },
+    {
+     "no": 10,
+     "right": "Palakihin sila sa Tawheed at turuan silang magdasal.",
+     "reference": "Sahih al-Bukhari 1358; Sunan Abu Dawud 495; Quran 31:13"
+    },
+    {
+     "no": 11,
+     "right": "Maging makatarungan sa mga anak sa mga regalo at pakikitungo.",
+     "reference": "Sahih al-Bukhari 2587; Sahih Muslim 1623"
+    },
+    {
+     "no": 12,
+     "right": "Ipanalangin ang kanilang paggabay.",
+     "reference": "Quran 25:74"
+    },
+    {
+     "no": 13,
+     "right": "Huwag silang isumpa kailanman dahil sa galit.",
+     "reference": "Sahih Muslim 3009"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Anak na babae",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protektahan sila mula sa Apoy at managot para sa kanila bilang pastol sa kawan.",
+     "reference": "Sahih al-Bukhari 7138; Sahih Muslim 1829; Quran 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Pumili ng matuwid na asawa, bilang paraan ng pagprotekta sa mga magiging anak.",
+     "reference": "Sahih al-Bukhari 5090; Sahih Muslim 1466"
+    },
+    {
+     "no": 3,
+     "right": "Ibigay nang tama ang pagkakakilanlan ng anak sa ama.",
+     "reference": "Quran 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Magbigay ng pinahihintulutan at magandang pangalan.",
+     "reference": "Sahih Muslim 2132"
+    },
+    {
+     "no": 5,
+     "right": "Pasusuhin ang bata hanggang dalawang taon.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Magbigay ng ligtas na pagkain, pag-aalaga at pagpapasuso.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 7,
+     "right": "Magbigay ng makatwirang suportang pinansyal.",
+     "reference": "Sahih al-Bukhari 5364; Sahih Muslim 1714"
+    },
+    {
+     "no": 8,
+     "right": "Magpakita ng awa at pagmamahal sa mga bata, tulad ng paghalik sa kanila.",
+     "reference": "Sahih al-Bukhari 5997; Sahih Muslim 2318"
+    },
+    {
+     "no": 9,
+     "right": "Maging maawain at mahinahon sa mga bata, hindi malupit.",
+     "reference": "Sahih al-Bukhari 5997; Sahih Muslim 2318"
+    },
+    {
+     "no": 10,
+     "right": "Palakihin sila sa Tawheed at turuan silang magdasal.",
+     "reference": "Sahih al-Bukhari 1358; Sunan Abu Dawud 495; Quran 31:13"
+    },
+    {
+     "no": 11,
+     "right": "Maging makatarungan sa mga anak sa mga regalo at pakikitungo.",
+     "reference": "Sahih al-Bukhari 2587; Sahih Muslim 1623"
+    },
+    {
+     "no": 12,
+     "right": "Ipanalangin ang kanilang paggabay.",
+     "reference": "Quran 25:74"
+    },
+    {
+     "no": 13,
+     "right": "Huwag silang isumpa kailanman dahil sa galit.",
+     "reference": "Sahih Muslim 3009"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Sanggol sa sinapupunan",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag patayin ang mga bata dahil sa takot sa kahirapan.",
+     "reference": "Quran 6:151; Quran 17:31"
+    },
+    {
+     "no": 2,
+     "right": "Ipagpaliban ang parusa sa buntis hanggang makapanganak siya at maawat ang bata sa pagpapasuso.",
+     "reference": "Sahih Muslim 1695"
+    },
+    {
+     "no": 3,
+     "right": "Magbigay ng suporta sa buntis na hiwalay sa asawa hanggang sa kanyang panganganak.",
+     "reference": "Quran 65:6"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Bagong silang na sanggol",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gawin ang tahnik: ipahid sa kanyang bibig ang nginuyang datiles.",
+     "reference": "Sahih al-Bukhari 5467; Sahih Muslim 2145"
+    },
+    {
+     "no": 2,
+     "right": "Pangalanan siya sa ikapitong araw.",
+     "reference": "Sunan Abu Dawud 2838; Jami at-Tirmidhi 1522; Sunan an-Nasa'i 4220"
+    },
+    {
+     "no": 3,
+     "right": "Isagawa ang kanyang aqiqah, sapagkat ang bawat bata ay nakatali rito.",
+     "reference": "Sunan Abu Dawud 2838; Jami at-Tirmidhi 1522; Sunan an-Nasa'i 4220"
+    },
+    {
+     "no": 4,
+     "right": "Tuliin ang batang lalaki; kabilang ito sa mga gawi ng fitrah.",
+     "reference": "Sahih al-Bukhari 5889; Sahih Muslim 257"
+    },
+    {
+     "no": 5,
+     "right": "Akuin ang responsibilidad sa kanyang pagpapalaki, bilang pastol sa kanyang kawan.",
+     "reference": "Sahih al-Bukhari 893; Sahih Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Ipagdasal siyang ilagay sa proteksyon ni Allah.",
+     "reference": "Sahih al-Bukhari 3371"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Sanggol na pinasususo",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hayaang pasusuhin siya nang dalawang buong taon kung nais kumpletuhin ang pagpapasuso.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 2,
+     "right": "Ibigay nang patas ang pagkain at damit ng inang nagpapasuso.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 3,
+     "right": "Kung hiwalay ang ina, bayaran siya ng sahod sa pagpapasuso.",
+     "reference": "Quran 65:6"
+    },
+    {
+     "no": 4,
+     "right": "Magkonsulta sa isa't isa at magkasundo sa pag-awat.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 5,
+     "right": "Kumuha ng ibang tagapasuso kung hindi makapagpasuso ang ina.",
+     "reference": "Quran 65:6"
+    },
+    {
+     "no": 6,
+     "right": "Huwag maging kuripot: magbigay ng makatwirang suporta kapag humingi ang ina.",
+     "reference": "Sahih al-Bukhari 5364; Sahih Muslim 1714"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Paslit / batang musmos",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magpakita sa kanya ng awa, pagmamahal at paghalik.",
+     "reference": "Sahih al-Bukhari 5997"
+    },
+    {
+     "no": 2,
+     "right": "Pakitunguhan siya nang may lambing na ipinapakita ng ina sa kanyang anak.",
+     "reference": "Sahih al-Bukhari 5999"
+    },
+    {
+     "no": 3,
+     "right": "Pasusuhin siya hanggang dalawang buong taon kapag nais mong kumpletuhin ang pagpapasuso.",
+     "reference": "Quran 2:233; Quran 46:15"
+    },
+    {
+     "no": 4,
+     "right": "Ibigay nang patas ang kanyang pagkain at damit.",
+     "reference": "Quran 2:233; Quran 65:7"
+    },
+    {
+     "no": 5,
+     "right": "Palakihin siya sa likas na relihiyon at huwag siyang ilayo rito.",
+     "reference": "Sahih al-Bukhari 1385; Sahih al-Bukhari 1358"
+    },
+    {
+     "no": 6,
+     "right": "Protektahan siya mula sa Apoy sa pamamagitan ng pagpapalaki at paggabay.",
+     "reference": "Quran 66:6"
+    },
+    {
+     "no": 7,
+     "right": "Gawin ang kanyang aqiqah sa ikapitong araw.",
+     "reference": "Sahih al-Bukhari 5472; Sunan Abu Dawud 2838"
+    },
+    {
+     "no": 8,
+     "right": "Bigyan siya ng magandang pangalan sa ikapitong araw.",
+     "reference": "Sunan Abu Dawud 2838"
+    },
+    {
+     "no": 9,
+     "right": "Pakitunguhan siyang pantay sa kanyang mga kapatid sa mga regalo at pagmamahal.",
+     "reference": "Sahih al-Bukhari 2587; Sahih Muslim 1623"
+    },
+    {
+     "no": 10,
+     "right": "Magtiis kapag binasa ka niya at linisin ito nang mahinahon.",
+     "reference": "Sahih al-Bukhari 6002"
+    },
+    {
+     "no": 11,
+     "right": "Karga-kargahin siya.",
+     "reference": "Sahih al-Bukhari 516; Sahih Muslim 543"
+    },
+    {
+     "no": 12,
+     "right": "Huwag siyang isumpa.",
+     "reference": "Sahih Muslim 3009"
+    },
+    {
+     "no": 13,
+     "right": "Payagan siyang maglaro.",
+     "reference": "Sahih al-Bukhari 6130"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Batang nag-aaral",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Utusan siyang magdasal sa edad na pito.",
+     "reference": "Sunan Abu Dawud 495"
+    },
+    {
+     "no": 2,
+     "right": "Paghiwalayin ang higaan niya sa higaan ng kanyang mga kapatid sa edad na sampu.",
+     "reference": "Sunan Abu Dawud 495"
+    },
+    {
+     "no": 3,
+     "right": "Disiplinahin siya sa pagpapabaya sa dasal sa edad na sampu.",
+     "reference": "Sunan Abu Dawud 495"
+    },
+    {
+     "no": 4,
+     "right": "Ingatan siya mula sa Apoy sa pamamagitan ng pagtuturo at pagpapalaki.",
+     "reference": "Quran 66:6"
+    },
+    {
+     "no": 5,
+     "right": "Gabayan siya, sapagkat ang pastol ay may pananagutan sa kanyang kawan.",
+     "reference": "Sahih al-Bukhari 893; Sahih Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Utusan ang iyong pamilya na magdasal at manatiling matatag dito.",
+     "reference": "Quran 20:132"
+    },
+    {
+     "no": 7,
+     "right": "Turuan siya ng tawhid.",
+     "reference": "Quran 31:13-19"
+    },
+    {
+     "no": 8,
+     "right": "Turuan siya ng mabuting asal at paggalang.",
+     "reference": "Quran 31:13-19"
+    },
+    {
+     "no": 9,
+     "right": "Turuan siya ng kaalaman, sapagkat tungkulin ang paghahanap nito.",
+     "reference": "Sunan Ibn Majah 224"
+    },
+    {
+     "no": 10,
+     "right": "Turuan siya nang mabait ng asal sa hapag-kainan, hal. kumain gamit ang kanang kamay at ng malapit sa iyo.",
+     "reference": "Sahih al-Bukhari 5376; Sahih Muslim 2022"
+    },
+    {
+     "no": 11,
+     "right": "Pakitunguhan siya nang may kabaitan at pasensya.",
+     "reference": "Sahih al-Bukhari 6038; Sahih Muslim 2309"
+    },
+    {
+     "no": 12,
+     "right": "Batiin siya ng salam.",
+     "reference": "Sahih al-Bukhari 6247; Sahih Muslim 2168"
+    },
+    {
+     "no": 13,
+     "right": "Huwag siyang paluin sa mukha.",
+     "reference": "Sahih Muslim 2612"
+    },
+    {
+     "no": 14,
+     "right": "Sanayin siya nang paunti-unti sa pag-aayuno sa antas na kaya niya.",
+     "reference": "Sahih al-Bukhari 1960; Sahih Muslim 1136"
+    },
+    {
+     "no": 15,
+     "right": "Pakitunguhan siyang pantay sa kanyang mga kapatid.",
+     "reference": "Sahih al-Bukhari 2587; Sahih Muslim 1623"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Tinedyer / kabataan",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gabayan siya sa pananampalataya at ilayo sa Apoy.",
+     "reference": "Quran 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Turuan siya ng tawhid at mabuting asal nang may kahinahunan.",
+     "reference": "Quran 31:13; Quran 31:17-19"
+    },
+    {
+     "no": 3,
+     "right": "Utusan siyang magdasal at tulungan siyang panatilihin ito.",
+     "reference": "Quran 20:132"
+    },
+    {
+     "no": 4,
+     "right": "Pakitunguhan siya nang malumanay.",
+     "reference": "Quran 3:159"
+    },
+    {
+     "no": 5,
+     "right": "Konsultahin siya.",
+     "reference": "Quran 3:159"
+    },
+    {
+     "no": 6,
+     "right": "Pakinggan ang kanyang opinyon.",
+     "reference": "Quran 37:102"
+    },
+    {
+     "no": 7,
+     "right": "Payuhan siya laban sa mapaminsalang panaginip o panganib nang walang hinala.",
+     "reference": "Quran 12:5"
+    },
+    {
+     "no": 8,
+     "right": "Kilalanin at igalang siya bilang kabataang mananampalataya.",
+     "reference": "Quran 18:13"
+    },
+    {
+     "no": 9,
+     "right": "Himukin ang kanyang pagsamba sa kabataan, na nagkakamit ng lilim sa Araw ng Paghuhukom.",
+     "reference": "Sahih al-Bukhari 660"
+    },
+    {
+     "no": 10,
+     "right": "Turuan siyang pangalagaan ang mga hangganan ni Allah upang pangalagaan siya ni Allah.",
+     "reference": "Jami at-Tirmidhi 2516"
+    },
+    {
+     "no": 11,
+     "right": "Igalang ang kanyang privacy; humingi ng pahintulot bago pumasok.",
+     "reference": "Quran 24:58-59"
+    },
+    {
+     "no": 12,
+     "right": "Huwag siyang tiktikan o pagsuspetsahan nang walang dahilan.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 13,
+     "right": "Bigyang-pansin kung sino ang kanyang mga kaibigan, sapagkat ang tao ay sumusunod sa relihiyon ng kanyang kaibigan.",
+     "reference": "Sunan Abu Dawud 4833; Jami at-Tirmidhi 2378"
+    },
+    {
+     "no": 14,
+     "right": "Pakitunguhan siya nang makatarungan sa kanyang mga kapatid.",
+     "reference": "Sahih al-Bukhari 2587; Sahih Muslim 1623"
+    },
+    {
+     "no": 15,
+     "right": "Huwag siyang isumpa dahil sa galit.",
+     "reference": "Sahih Muslim 3009"
+    },
+    {
+     "no": 16,
+     "right": "Payuhan siya at tulungang mag-asawa kapag kaya na.",
+     "reference": "Sahih al-Bukhari 5066; Sahih Muslim 1400"
+    },
+    {
+     "no": 17,
+     "right": "Huwag silang pilitin sa pag-aasawa; hingin ang kanilang pagsang-ayon.",
+     "reference": "Sahih al-Bukhari 5136; Sahih Muslim 1419"
+    },
+    {
+     "no": 18,
+     "right": "Bigyan siya ng tunay na responsibilidad.",
+     "reference": "Sahih al-Bukhari 4469"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Batang inampon",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hayaan siyang panatilihin ang pangalan at lahi ng kanyang tunay na ama; tawagin siya sa pangalan ng kanyang ama.",
+     "reference": "Sahih al-Bukhari 4782; Quran 33:5"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang ituring sa batas na tunay na anak; ang pag-ampon ay hindi lumilikha ng lahi.",
+     "reference": "Quran 33:4"
+    },
+    {
+     "no": 3,
+     "right": "Kung hindi kilala ang kanyang ama, ituring siyang kapatid sa relihiyon at isang inaalagaan.",
+     "reference": "Quran 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Huwag siyang ibintang sa taong hindi niya ama.",
+     "reference": "Sahih al-Bukhari 6766; Sahih Muslim 63"
+    },
+    {
+     "no": 5,
+     "right": "Magpakita sa kanya ng kabaitan at pag-aaruga.",
+     "reference": "Sahih al-Bukhari 5304"
+    },
+    {
+     "no": 6,
+     "right": "Bigyan siya ng kusang-loob na regalo o habilin sa halip na mana.",
+     "reference": "Quran 33:6"
+    },
+    {
+     "no": 7,
+     "right": "Magsuot ng hijab sa harap niya tulad ng sa ibang tao, sapagkat hindi siya ginagawang mahram ng pag-ampon.",
+     "reference": "Sahih al-Bukhari 5088; Sahih Muslim 1453"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "name": "Batang iniwan (napulot)",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Iligtas ang kanyang buhay; ang pagliligtas ng isang buhay ay parang pagliligtas sa buong sangkatauhan.",
+     "reference": "Quran 5:32"
+    },
+    {
+     "no": 2,
+     "right": "Tulungan siya sa abot ng iyong makakaya, sapagkat tungkulin ang pagtulong sa kabutihan.",
+     "reference": "Quran 5:2"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Batang ipinanganak sa labas ng kasal",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag siyang pasanin ng kasalanan ng kanyang mga magulang.",
+     "reference": "Quran 6:164; Quran 17:15"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang sisihin sa gawa ng iba.",
+     "reference": "Quran 35:18; Quran 53:38"
+    },
+    {
+     "no": 3,
+     "right": "Ituring siyang ipinanganak sa likas na relihiyon.",
+     "reference": "Sahih al-Bukhari 1385; Sahih Muslim 2658"
+    },
+    {
+     "no": 4,
+     "right": "Huwag siyang tuyain o laitin sa pamamagitan ng mga bansag.",
+     "reference": "Quran 49:11"
+    },
+    {
+     "no": 5,
+     "right": "Pangalagaan ang kanyang karapatan sa buhay at pagpapasuso.",
+     "reference": "Sahih Muslim 1695"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Ulila (walang ama)",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protektahan ang kanyang ari-arian at huwag itong kainin nang hindi makatarungan.",
+     "reference": "Quran 4:10; Quran 4:2; Quran 6:152; Quran 17:34"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang api-apihin o palayasin.",
+     "reference": "Quran 93:9; Quran 107:1-2"
+    },
+    {
+     "no": 3,
+     "right": "Magsalita sa kanya nang mabait.",
+     "reference": "Quran 4:8"
+    },
+    {
+     "no": 4,
+     "right": "Igalang ang ulila at maging magiliw sa kanya.",
+     "reference": "Quran 89:17"
+    },
+    {
+     "no": 5,
+     "right": "Pamahalaan ang kanyang mga gawain para sa kanyang kabutihan.",
+     "reference": "Quran 2:220"
+    },
+    {
+     "no": 6,
+     "right": "Magpakita sa kanya ng kabaitan kasama ng mga magulang at kamag-anak.",
+     "reference": "Quran 2:83; Quran 4:36"
+    },
+    {
+     "no": 7,
+     "right": "Pakainin siya kahit mahal ang pagkain.",
+     "reference": "Quran 76:8"
+    },
+    {
+     "no": 8,
+     "right": "Kupkupin siya.",
+     "reference": "Sahih al-Bukhari 5304; Sahih al-Bukhari 6005"
+    },
+    {
+     "no": 9,
+     "right": "Huwag lamunin ang kanyang ari-arian; kabilang ito sa mga mapaminsalang kasalanan.",
+     "reference": "Sahih al-Bukhari 2766; Sahih Muslim 89"
+    },
+    {
+     "no": 10,
+     "right": "Huwag iwan ang kanyang ari-arian sa mahina o di-karapat-dapat na tagapangalaga.",
+     "reference": "Sahih Muslim 1826"
+    },
+    {
+     "no": 11,
+     "right": "Tumigil sa pagturing sa kanya bilang ulila pagkatapos ng pagbibinata/pagdadalaga.",
+     "reference": "Sunan Abu Dawud 2873"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Tagapangalaga ng ulila",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Payagan ang mahirap na tagapangalaga na kumuha ng makatwirang halaga.",
+     "reference": "Quran 4:6"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "name": "Batang may kapansanan",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag siyang sisihin o pabigatan ng hindi niya kaya; walang sisi sa bulag, pilay o may sakit.",
+     "reference": "Quran 24:61; Quran 48:17"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang simangutan o talikuran.",
+     "reference": "Quran 80:1-10"
+    },
+    {
+     "no": 3,
+     "right": "Ituring siyang kapantay sa halaga; tinitingnan ni Allah ang mga puso at gawa, hindi ang katawan.",
+     "reference": "Sahih Muslim 2564"
+    },
+    {
+     "no": 4,
+     "right": "Maging maawain sa kanya, sapagkat ang hindi maawain ay hindi kaaawaan.",
+     "reference": "Sahih al-Bukhari 5997"
+    },
+    {
+     "no": 5,
+     "right": "Pakitunguhan siya nang mabait at huwag siyang tuyain, sapagkat ipinagbabawal ang pangungutya.",
+     "reference": "Quran 49:11"
+    },
+    {
+     "no": 6,
+     "right": "Patawarin siya sa mga tungkuling hindi niya kaya.",
+     "reference": "Quran 9:91"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "name": "Bata sa lugar ng digmaan",
+   "group": "B",
+   "group_name": "Mga magulang, lolo't lola, mga anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag siyang patayin.",
+     "reference": "Sahih al-Bukhari 3014; Sahih Muslim 1744"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang patayin sa labanan; panatilihin ang mga hangganan ng pakikipaglaban.",
+     "reference": "Quran 2:190"
+    },
+    {
+     "no": 3,
+     "right": "Protektahan siya, sapagkat ipinagbabawal ang pagkitil ng buhay nang hindi makatarungan.",
+     "reference": "Quran 6:151; Quran 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Huwag siyang ihiwalay sa kanyang ina kung mabihag.",
+     "reference": "Jami at-Tirmidhi 1566"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Asawang lalaki",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag tanggihan ang pagpapalagayang mag-asawa nang walang dahilang batay sa Shariah, kalusugan o pinsala.",
+     "reference": "Sahih al-Bukhari 5193"
+    },
+    {
+     "no": 2,
+     "right": "Huwag mag-ayuno nang kusang-loob habang naroon siya nang walang pahintulot niya.",
+     "reference": "Sahih al-Bukhari 5195; Sahih Muslim 1026"
+    },
+    {
+     "no": 3,
+     "right": "Huwag magpapasok sa kanyang tahanan ng sinumang may makatwirang tutol siya nang walang pahintulot niya.",
+     "reference": "Sahih al-Bukhari 5195; Sahih Muslim 1026"
+    },
+    {
+     "no": 4,
+     "right": "Bantayan ang kanyang tahanan at ari-arian, sapagkat ikaw ay may pananagutan dito.",
+     "reference": "Sahih al-Bukhari 5200; Sahih Muslim 1829"
+    },
+    {
+     "no": 5,
+     "right": "Pangalagaan ang tahanan at ari-arian ng asawang lalaki bilang isang tiwala.",
+     "reference": "Sahih al-Bukhari 5200; Sahih Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Alagaan nang marangal ang mga anak.",
+     "reference": "Sahih al-Bukhari 5200; Sahih Muslim 1829"
+    },
+    {
+     "no": 7,
+     "right": "Pakitunguhan nang mabait ang iyong asawa, kahit may hindi ka nagugustuhan sa kanya.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 8,
+     "right": "Huwag ibunyag sa iba ang pribadong pagsasama ng mag-asawa.",
+     "reference": "Sahih Muslim 1437"
+    },
+    {
+     "no": 9,
+     "right": "Kapag seryoso na ang alitan, humanap ng mapagkakatiwalaang tagapamagitan; dalawang tagapamagitan, isa mula sa bawat pamilya.",
+     "reference": "Quran 4:35"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Asawang babae",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bayaran ang kanyang mahr; ito ang kanyang eksklusibong karapatan at huwag itong kunin nang walang tunay niyang pagsang-ayon.",
+     "reference": "Quran 4:4"
+    },
+    {
+     "no": 2,
+     "right": "Ibigay sa kanya nang marangal ang pagkain, damit, tirahan at pangunahing pangangailangan.",
+     "reference": "Sahih Muslim 1218; Quran 65:7; Quran 65:6"
+    },
+    {
+     "no": 3,
+     "right": "Magbigay ayon sa makatwirang sapat, hindi sa labis o kuripot.",
+     "reference": "Sahih al-Bukhari 5364; Sahih Muslim 1714"
+    },
+    {
+     "no": 4,
+     "right": "Pakainin siya kapag kumakain ka at damitan siya kapag nagdadamit ka.",
+     "reference": "Sunan Abu Dawud 2142"
+    },
+    {
+     "no": 5,
+     "right": "Huwag siyang sampalin sa mukha.",
+     "reference": "Sunan Abu Dawud 2142"
+    },
+    {
+     "no": 6,
+     "right": "Huwag siyang laitin.",
+     "reference": "Sunan Abu Dawud 2142"
+    },
+    {
+     "no": 7,
+     "right": "Huwag siyang layuan maliban sa loob ng bahay.",
+     "reference": "Sunan Abu Dawud 2142"
+    },
+    {
+     "no": 8,
+     "right": "Huwag pabayaan ang kanyang mga karapatan dahil sa labis na dagdag na pagsamba.",
+     "reference": "Sahih al-Bukhari 5199"
+    },
+    {
+     "no": 9,
+     "right": "Huwag siyang saktan.",
+     "reference": "Quran 65:6; Quran 2:231"
+    },
+    {
+     "no": 10,
+     "right": "Tulungan ang iyong pamilya na magtatag ng dasal at matutuhan ang kailangan nilang malaman.",
+     "reference": "Quran 66:6"
+    },
+    {
+     "no": 11,
+     "right": "Kung higit sa isa ang asawa mo, maging makatarungan sa kanila.",
+     "reference": "Sunan Abu Dawud 2133"
+    },
+    {
+     "no": 12,
+     "right": "Makibahagi sa gawaing-bahay.",
+     "reference": "Sahih al-Bukhari 676"
+    },
+    {
+     "no": 13,
+     "right": "Pakitunguhan siya nang patas at mabait, kahit may hindi ka nagugustuhan sa kanya.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 14,
+     "right": "Huwag ibunyag sa iba ang pribadong pagsasama ng mag-asawa.",
+     "reference": "Sahih Muslim 1437"
+    },
+    {
+     "no": 15,
+     "right": "Kapag seryoso na ang alitan, humanap ng mapagkakatiwalaang tagapamagitan; dalawang tagapamagitan, isa mula sa bawat pamilya.",
+     "reference": "Quran 4:35"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "name": "Pangalawa, pangatlo, pang-apat na asawa",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pakitunguhan nang pantay at makatarungan ang lahat ng iyong asawa, o kung hindi ay isa lamang ang pakasalan.",
+     "reference": "Quran 4:3"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang iwan na parang nakabitin kapag hindi ka lubos na makatarungan sa damdamin.",
+     "reference": "Quran 4:129"
+    },
+    {
+     "no": 3,
+     "right": "Huwag pumabor sa isang asawa laban sa isa pa.",
+     "reference": "Sunan Abu Dawud 2133"
+    },
+    {
+     "no": 4,
+     "right": "Bigyan siya ng pantay na bahagi ng mga gabi.",
+     "reference": "Sunan Abu Dawud 2135"
+    },
+    {
+     "no": 5,
+     "right": "Bigyan siya ng pagkain at damit sa nararapat na paraan.",
+     "reference": "Sahih Muslim 1218; Quran 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Makisama sa kanya nang mabait.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 7,
+     "right": "Hayaan siyang makipagkasundo at isuko ang kanyang araw kung nais niya.",
+     "reference": "Sahih al-Bukhari 5212; Quran 4:128"
+    },
+    {
+     "no": 8,
+     "right": "Pakitunguhan siya nang patas sa paglalakbay sa pamamagitan ng palabunutan.",
+     "reference": "Sahih al-Bukhari 2593; Sahih Muslim 2445"
+    },
+    {
+     "no": 9,
+     "right": "Bigyan ang bagong nobya ng karagdagang gabi, pagkatapos ay bumalik sa pantay na pag-ikot.",
+     "reference": "Sahih al-Bukhari 5213; Sahih Muslim 1461"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "name": "Kasintahang may pangakong ikasal",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag manligaw sa ibabaw ng kanilang pagiging engaged hanggang matapos ito o mabigyan ng pahintulot.",
+     "reference": "Sahih al-Bukhari 5142"
+    },
+    {
+     "no": 2,
+     "right": "Huwag magbukas ng ligaw sa panahon ng paghihintay; mga di-tuwirang pahiwatig lamang ang gamitin.",
+     "reference": "Quran 2:235"
+    },
+    {
+     "no": 3,
+     "right": "Maging tapat sa kanila; ang manlilinlang ay hindi kabilang sa atin.",
+     "reference": "Sahih Muslim 101"
+    },
+    {
+     "no": 4,
+     "right": "Magbigay ng tapat na payo tungkol sa nanliligaw.",
+     "reference": "Sahih Muslim 1480"
+    },
+    {
+     "no": 5,
+     "right": "Hayaan silang magkita at magtinginan bago ang kasal, sa loob ng mga hangganan.",
+     "reference": "Sunan Abu Dawud 2082; Jami at-Tirmidhi 1087"
+    },
+    {
+     "no": 6,
+     "right": "Sa ibang pagkakataon, tumingin lamang sa kanila nang nakababa ang paningin.",
+     "reference": "Quran 24:30"
+    },
+    {
+     "no": 7,
+     "right": "Huwag silang masolo bago ang kontrata.",
+     "reference": "Sahih al-Bukhari 5233; Sahih Muslim 1341"
+    },
+    {
+     "no": 8,
+     "right": "Hingin ang kanyang pagsang-ayon; huwag siyang pilitin.",
+     "reference": "Sahih al-Bukhari 5136; Sahih Muslim 1419"
+    },
+    {
+     "no": 9,
+     "right": "Isali ang kanyang wali.",
+     "reference": "Sunan Abu Dawud 2085; Jami at-Tirmidhi 1101; Sunan Ibn Majah 1881"
+    },
+    {
+     "no": 10,
+     "right": "Ibigay ang dote bilang regalo.",
+     "reference": "Quran 4:4"
+    },
+    {
+     "no": 11,
+     "right": "Tuparin ang iyong mga pangako sa kanila.",
+     "reference": "Quran 5:1; Quran 17:34"
+    },
+    {
+     "no": 12,
+     "right": "Payuhan silang magdasal ng istikhara.",
+     "reference": "Sahih al-Bukhari 1166"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Nobya",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hingin ang pagsang-ayon ng babaeng dating may asawa bago ang kasal.",
+     "reference": "Sahih al-Bukhari 5136; Sahih Muslim 1419"
+    },
+    {
+     "no": 2,
+     "right": "Hingin ang pahintulot ng dalaga bago ang kasal.",
+     "reference": "Sahih al-Bukhari 5136; Sahih Muslim 1419"
+    },
+    {
+     "no": 3,
+     "right": "Ituring na pagsang-ayon niya ang katahimikan ng dalaga.",
+     "reference": "Sahih al-Bukhari 5136"
+    },
+    {
+     "no": 4,
+     "right": "Bigyan siya ng wali, dahil kailangan ito ng kasal para maging balido.",
+     "reference": "Sunan Abu Dawud 2085; Jami at-Tirmidhi 1101; Sunan Ibn Majah 1881"
+    },
+    {
+     "no": 5,
+     "right": "Kung walang karapat-dapat na wali, hayaang ang pinuno o hukom ang kumilos bilang wali.",
+     "reference": "Sunan Abu Dawud 2083; Jami at-Tirmidhi 1102; Sunan Ibn Majah 1879"
+    },
+    {
+     "no": 6,
+     "right": "Huwag harangin ang nararapat na lalaking tinatanggap niya nang walang wastong dahilan.",
+     "reference": "Quran 2:232"
+    },
+    {
+     "no": 7,
+     "right": "Ibigay sa kanya ang mahr; ito ay sa kanya lamang at dapat ibigay nang kusang-loob.",
+     "reference": "Quran 4:4"
+    },
+    {
+     "no": 8,
+     "right": "Huwag kumuha ng anumang bahagi ng kanyang mahr nang walang malaya at kusang pagsang-ayon niya.",
+     "reference": "Quran 4:4; Quran 4:20"
+    },
+    {
+     "no": 9,
+     "right": "Kung walang tinukoy na mahr, bigyan siya ng mahr na tulad ng sa mga babae ng kanyang pamilya.",
+     "reference": "Sunan Abu Dawud 2114; Jami at-Tirmidhi 1145; Sunan an-Nasa'i 3354"
+    },
+    {
+     "no": 10,
+     "right": "Kung hiwalayan mo siya bago ang pagsasama bilang mag-asawa at walang tinukoy na mahr, bigyan siya ng makatwirang regalo.",
+     "reference": "Quran 2:236"
+    },
+    {
+     "no": 11,
+     "right": "Kung hiwalayan mo siya bago ang pagsasama bilang mag-asawa at may tinukoy na mahr, ibigay sa kanya ang kalahati nito.",
+     "reference": "Quran 2:237"
+    },
+    {
+     "no": 12,
+     "right": "Tuparin ang mga wastong kondisyong napagkasunduan sa kontrata.",
+     "reference": "Sahih al-Bukhari 2721; Sahih Muslim 1418"
+    },
+    {
+     "no": 13,
+     "right": "Igalang ang kasal bilang matibay na tipan at pakitunguhan siya nang mabait.",
+     "reference": "Quran 4:21; Quran 4:19"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "name": "Babaeng hiwalay sa asawa",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Isagawa ang diborsyo nang may dangal; huwag itong gamitin upang saktan siya.",
+     "reference": "Quran 2:231"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang paalisin sa tahanan ng mag-asawa sa panahon ng iddah na maaaring bawiin.",
+     "reference": "Quran 65:1"
+    },
+    {
+     "no": 3,
+     "right": "Bigyan siya ng tirahan sa panahon ng iddah na maaaring bawiin; suportahan siya kung buntis.",
+     "reference": "Quran 65:6; Quran 2:233"
+    },
+    {
+     "no": 4,
+     "right": "Kung buntis siya, bigyan siya ng suporta at tirahan hanggang sa panganganak.",
+     "reference": "Quran 65:6"
+    },
+    {
+     "no": 5,
+     "right": "Pagkatapos ng pagsasama bilang mag-asawa, bayaran ang buong napagkasunduang mahr.",
+     "reference": "Quran 4:20; Quran 2:229"
+    },
+    {
+     "no": 6,
+     "right": "Kung hiwalayan mo siya bago ang pagsasama bilang mag-asawa at may tinukoy na mahr, bigyan siya ng kalahati.",
+     "reference": "Quran 2:237"
+    },
+    {
+     "no": 7,
+     "right": "Bigyan siya ng regalo sa diborsyo.",
+     "reference": "Quran 2:241; Quran 2:236"
+    },
+    {
+     "no": 8,
+     "right": "Iwanan sa kanya ang sarili niyang pera, sahod at ari-arian.",
+     "reference": "Quran 4:32"
+    },
+    {
+     "no": 9,
+     "right": "Huwag bawiin ang ibinigay mo sa kanya, maliban sa khul' sa pamamagitan ng kanyang pagsang-ayon.",
+     "reference": "Quran 4:20; Quran 2:229"
+    },
+    {
+     "no": 10,
+     "right": "Bawiin lamang siya para sa pagkakasundo, hindi upang saktan siya.",
+     "reference": "Quran 2:228; Quran 2:231"
+    },
+    {
+     "no": 11,
+     "right": "Pagkatapos ng kanyang iddah, huwag siyang pigilan na mag-asawa muli.",
+     "reference": "Quran 2:232"
+    },
+    {
+     "no": 12,
+     "right": "Magbayad ng patas na suporta para sa inang nagpapasuso at sa bata; huwag saktan ang alinman dahil sa bata.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 13,
+     "right": "Maghiwalay nang may kabaitan; huwag siyang saktan o api-apihin.",
+     "reference": "Quran 2:229"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "name": "Lalaking hiwalay sa asawa",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hayaan siyang bawiin ang kanyang asawa sa panahon ng iddah na maaaring bawiin nang walang bagong kontrata.",
+     "reference": "Quran 2:228"
+    },
+    {
+     "no": 2,
+     "right": "Hayaan siyang bawiin siya o pakawalan nang may kabaitan.",
+     "reference": "Quran 65:2; Quran 2:229"
+    },
+    {
+     "no": 3,
+     "right": "Huwag saktan ang ama dahil sa kanyang anak; pagpasyahan ang pag-awat at pag-aalaga sa pamamagitan ng sama-samang pagsangguni.",
+     "reference": "Quran 2:233"
+    },
+    {
+     "no": 4,
+     "right": "Hayaan siyang mag-asawa ng ibang babae (hanggang apat, nang makatarungan), ngunit hindi ang mga babaeng ipinagbabawal sa kanya.",
+     "reference": "Quran 4:3; Quran 4:23"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "name": "Biyuda",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hayaan siyang manatili sa tahanang tinirhan niya nang mamatay ang kanyang asawa hanggang matapos ang iddah.",
+     "reference": "Sunan Abu Dawud 2300; Jami at-Tirmidhi 1204; Sunan an-Nasa'i 3529"
+    },
+    {
+     "no": 2,
+     "right": "Bigyan siya ng ikawalong bahagi kung may iniwang anak, ikaapat na bahagi kung wala.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 3,
+     "right": "Bayaran ang mga utang ng ari-arian, kasama ang anumang hindi pa nababayarang mahr, bago hatiin ang mana.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 4,
+     "right": "Kung namatay siya bago ang pagsasama bilang mag-asawa at walang tinukoy na mahr, bigyan siya ng katumbas na mahr.",
+     "reference": "Sunan Abu Dawud 2114; Jami at-Tirmidhi 1145; Sunan an-Nasa'i 3354"
+    },
+    {
+     "no": 5,
+     "right": "Kung namatay siya bago ang pagsasama bilang mag-asawa at walang tinukoy na mahr, hayaan siyang magmana.",
+     "reference": "Sunan Abu Dawud 2114; Jami at-Tirmidhi 1145; Sunan an-Nasa'i 3354"
+    },
+    {
+     "no": 6,
+     "right": "Huwag siyang pilitin na isauli ang bahagi ng ibinigay mo, tulad ng kanyang mahr.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 7,
+     "right": "Huwag siyang manahin na parang ari-arian o pigilan siyang mag-asawa.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 8,
+     "right": "Pagkatapos ng iddah, hayaan siyang mag-asawa ng sinumang nais niya.",
+     "reference": "Quran 2:234"
+    },
+    {
+     "no": 9,
+     "right": "Magbigay lamang ng di-tuwirang panliligaw sa kanya sa panahon ng iddah, hindi kailanman tahasan.",
+     "reference": "Quran 2:235"
+    },
+    {
+     "no": 10,
+     "right": "Mag-iwan ng habilin na nagbibigay sa kanya ng isang taong suporta at tirahan kung kusa siyang aalis; isang punto ng mansukh/ikhtilaf.",
+     "reference": "Quran 2:240"
+    },
+    {
+     "no": 11,
+     "right": "Magsikap na tustusan ang mga biyuda; ang gumagawa nito ay tulad ng nagsisikap sa landas ni Allah.",
+     "reference": "Sahih al-Bukhari 5353; Sahih Muslim 2982"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Biyudo",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bigyan siya ng kalahati ng mana ng kanyang asawa kung walang naiwang anak, ikaapat na bahagi kung mayroon.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 2,
+     "right": "Tulungan siya; ginagantimpalaan ang mga nag-aalaga sa nangangailangan.",
+     "reference": "Sahih al-Bukhari 6006"
+    },
+    {
+     "no": 3,
+     "right": "Hayaan siyang mag-asawa muli; hindi niya dapat pakasalan ang mga babaeng ipinagbabawal sa kanya.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 4,
+     "right": "Pakitunguhan siya nang may dignidad at huwag siyang saktan sa tsismis.",
+     "reference": "Quran 49:11-12"
+    },
+    {
+     "no": 5,
+     "right": "Pangalagaan ang kanyang karapatan sa ari-arian; huwag itong kunin nang hindi makatarungan.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "name": "Babaeng humihingi ng khul'",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hayaan siyang humingi ng khul' kapag matindi na ang kanyang pagkasuklam at natatakot siyang hindi niya matutupad ang mga karapatan ng kanyang asawa.",
+     "reference": "Sahih al-Bukhari 5273"
+    },
+    {
+     "no": 2,
+     "right": "Payagan siyang magbayad ng kabayaran para sa kanyang paglaya.",
+     "reference": "Quran 2:229"
+    },
+    {
+     "no": 3,
+     "right": "Huwag pilitin ang kabayaran sa pamamagitan ng pagbabanta o pagsasamantala; dapat itong malayang napagkasunduan.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 4,
+     "right": "Huwag tumanggap ng kabayarang higit sa mahr na natanggap niya.",
+     "reference": "Sahih al-Bukhari 5273; Sunan Ibn Majah 2056"
+    },
+    {
+     "no": 5,
+     "right": "Huwag siyang saktan upang pilitin ang bayad; ipinagbabawal ito.",
+     "reference": "Quran 4:19"
+    },
+    {
+     "no": 6,
+     "right": "Kung tumanggi ka, hayaan siyang magdala ng kaso sa hukom.",
+     "reference": "Sahih al-Bukhari 5273"
+    },
+    {
+     "no": 7,
+     "right": "Bigyan siya ng suporta at tirahan habang siya ay buntis.",
+     "reference": "Quran 65:6"
+    },
+    {
+     "no": 8,
+     "right": "Huwag kanselahin ang pangangalaga at suporta sa kanyang mga anak bilang kapalit ng khul'.",
+     "reference": "Quran 2:233"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Biyenang babae",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag pakasalan ang ina ng iyong asawa; siya ay permanenteng ipinagbabawal sa iyo.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Pakitunguhan siya nang may kabaitan at magandang asal, bilang bahagi ng pagpapanatili ng ugnayan ng pamilya.",
+     "reference": "Sahih al-Bukhari 5985; Sahih Muslim 2555"
+    },
+    {
+     "no": 3,
+     "right": "Makisama sa pamilya ng asawa nang may mabuting samahan at magsalita nang maganda tungkol sa kanila.",
+     "reference": "Quran 2:83"
+    },
+    {
+     "no": 4,
+     "right": "Magsalita ng mabuti o manahimik tungkol sa kanya.",
+     "reference": "Sahih al-Bukhari 6018; Sahih Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Batiin, dalawin at tulungan siya nang walang hinala; siya ay mahram.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 6,
+     "right": "Huwag siyang laitin o siraan sa likuran niya.",
+     "reference": "Quran 49:11-12"
+    },
+    {
+     "no": 7,
+     "right": "Makipagtulungan sa kanya sa katuwiran, hindi sa kasalanan.",
+     "reference": "Quran 5:2"
+    },
+    {
+     "no": 8,
+     "right": "Panatilihin ang ugnayan ng pamilya sa kanya; ang pumuputol nito ay hindi papasok sa Paraiso.",
+     "reference": "Sahih al-Bukhari 5984; Sahih Muslim 2556"
+    },
+    {
+     "no": 9,
+     "right": "Kung siya ay mahirap, bigyan siya ng kawanggawa, na bilang kawanggawa at ugnayan ng pamilya.",
+     "reference": "Jami at-Tirmidhi 658; Sunan an-Nasa'i 2582"
+    },
+    {
+     "no": 10,
+     "right": "Huwag siyang saktan sa pamamagitan ng maling paratang.",
+     "reference": "Quran 24:23"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "name": "Biyenang lalaki",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag pakasalan ang ama ng iyong asawa.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Ituring siyang permanenteng ipinagbabawal sa iyo, tulad ng sa asawa ng kanyang anak.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 3,
+     "right": "Pakitunguhan siya nang may kabaitan at panatilihin ang ugnayan ng pamilya.",
+     "reference": "Sahih al-Bukhari 5985; Sahih Muslim 2555"
+    },
+    {
+     "no": 4,
+     "right": "Samahan siya nang walang hinala bilang mahram.",
+     "reference": "Quran 24:31"
+    },
+    {
+     "no": 5,
+     "right": "Huwag siyang laitin o siraan sa likuran niya.",
+     "reference": "Quran 49:11-12"
+    },
+    {
+     "no": 6,
+     "right": "Pakitunguhan siya nang makatarungan sa anumang alitan.",
+     "reference": "Quran 4:58"
+    },
+    {
+     "no": 7,
+     "right": "Huwag siyang saktan; ang Muslim ay isang taong ligtas ang iba sa kanyang mga kamay at dila.",
+     "reference": "Sahih al-Bukhari 10; Sahih Muslim 40"
+    },
+    {
+     "no": 8,
+     "right": "Igalang siya bilang nakatatanda.",
+     "reference": "Jami at-Tirmidhi 1919"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "name": "Manugang",
+   "group": "C",
+   "group_name": "Kasal",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag pakasalan ang asawa ng iyong anak; siya ay permanenteng ipinagbabawal.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Huwag pakasalan ang anak na babae ng iyong asawa kapag naganap na ang pagsasama bilang mag-asawa sa ina.",
+     "reference": "Quran 4:23"
+    },
+    {
+     "no": 3,
+     "right": "Ituring ang iyong manugang na babae bilang mahram.",
+     "reference": "Quran 4:23; Quran 24:31"
+    },
+    {
+     "no": 4,
+     "right": "Magsalita nang mabait sa mga bagong biyenan at pakitunguhan sila nang may samahan.",
+     "reference": "Quran 2:83"
+    },
+    {
+     "no": 5,
+     "right": "Panatilihin ang mabuting ugnayan sa mga kamag-anak at huwag silang itakwil.",
+     "reference": "Sahih al-Bukhari 5985; Sahih Muslim 2555"
+    },
+    {
+     "no": 6,
+     "right": "Huwag silang siraan sa likuran nila o laitin.",
+     "reference": "Quran 49:11-12"
+    },
+    {
+     "no": 7,
+     "right": "Huwag silang saktan; ang Muslim ay isang taong ligtas ang iba sa kanyang mga kamay at dila.",
+     "reference": "Sahih al-Bukhari 10; Sahih Muslim 40"
+    },
+    {
+     "no": 8,
+     "right": "Pakitunguhan sila nang makatarungan at ibigay sa bawat pamilya ang nararapat sa kanila.",
+     "reference": "Quran 4:58"
+    },
+    {
+     "no": 9,
+     "right": "Tulungan sila sa mabubuting gawa.",
+     "reference": "Quran 5:2"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "name": "Kapatid na lalaki",
+   "group": "D",
+   "group_name": "Mga kamag-anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magpagkasundo ang mga mananampalataya, na magkakapatid.",
+     "reference": "Quran 49:10"
+    },
+    {
+     "no": 2,
+     "right": "Huwag apihin o iwan ang iyong kapatid.",
+     "reference": "Sahih al-Bukhari 2442; Sahih Muslim 2580"
+    },
+    {
+     "no": 3,
+     "right": "Tulungan ang iyong kapatid sa kanyang pangangailangan; ang tumutulong sa pangangailangan ng kanyang kapatid, tinutulungan siya ni Allah.",
+     "reference": "Sahih al-Bukhari 2442; Sahih Muslim 2580"
+    },
+    {
+     "no": 4,
+     "right": "Hayaan siyang magmana mula sa iyo kung mamatay ka nang walang anak o magulang.",
+     "reference": "Quran 4:176"
+    },
+    {
+     "no": 5,
+     "right": "Ibigay sa kapatid na lalaki ang kanyang bahagi na dalawa sa isa kumpara sa mga kapatid na babae.",
+     "reference": "Quran 4:176"
+    },
+    {
+     "no": 6,
+     "right": "Panatilihin ang ugnayan sa kanya; huwag putulin ang ugnayan ng pamilya.",
+     "reference": "Sahih al-Bukhari 5984; Sahih Muslim 2556"
+    },
+    {
+     "no": 7,
+     "right": "Huwag siyang layuan nang higit sa tatlong araw.",
+     "reference": "Sahih al-Bukhari 6077; Sahih Muslim 2560"
+    },
+    {
+     "no": 8,
+     "right": "Mahalin para sa kanya ang minamahal mo para sa iyong sarili.",
+     "reference": "Sahih al-Bukhari 13; Sahih Muslim 45"
+    },
+    {
+     "no": 9,
+     "right": "Huwag siyang pagselosan, kamuhian o tiktikan.",
+     "reference": "Sahih al-Bukhari 6064"
+    },
+    {
+     "no": 10,
+     "right": "Huwag siyang siraan sa likuran niya.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 11,
+     "right": "Gastusan ang kapatid na nangangailangan kung kaya mo at siya ay mahirap.",
+     "reference": "Sunan an-Nasa'i 2582"
+    },
+    {
+     "no": 12,
+     "right": "Gumawa ng patas na ayos sa mga alitan ng magkakapatid.",
+     "reference": "Quran 49:9-10"
+    },
+    {
+     "no": 13,
+     "right": "Huwag sirain ang iyong pangako sa kanya.",
+     "reference": "Quran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "name": "Kapatid na babae",
+   "group": "D",
+   "group_name": "Mga kamag-anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Palakihin siya nang mabuti at magtiis sa kanya.",
+     "reference": "Jami at-Tirmidhi 1916"
+    },
+    {
+     "no": 2,
+     "right": "Bigyan siya ng kalahati ng bahagi ng kapatid na lalaki sa mana.",
+     "reference": "Quran 4:176"
+    },
+    {
+     "no": 3,
+     "right": "Huwag putulin ang ugnayan sa kanya.",
+     "reference": "Sahih al-Bukhari 5984; Sahih Muslim 2556"
+    },
+    {
+     "no": 4,
+     "right": "Huwag siyang siraan o paratangan nang mali.",
+     "reference": "Quran 24:4"
+    },
+    {
+     "no": 5,
+     "right": "Gastusan siya kung siya ay mahirap at nangangailangan.",
+     "reference": "Sunan an-Nasa'i 2582"
+    },
+    {
+     "no": 6,
+     "right": "Huwag siyang ipakasal nang walang pagsang-ayon niya.",
+     "reference": "Sahih al-Bukhari 5136; Sahih Muslim 1419"
+    },
+    {
+     "no": 7,
+     "right": "Ibigay sa kanya ang mahr na nararapat sa kanya at huwag itong kunin.",
+     "reference": "Quran 4:4"
+    },
+    {
+     "no": 8,
+     "right": "Maging patas sa mga anak na lalaki at babae sa mga regalo; huwag pumabor sa mga lalaki.",
+     "reference": "Sahih al-Bukhari 2587; Sahih Muslim 1623"
+    },
+    {
+     "no": 9,
+     "right": "Ituring siyang kapantay ng mga lalaki.",
+     "reference": "Sunan Abu Dawud 236; Jami at-Tirmidhi 113"
+    },
+    {
+     "no": 10,
+     "right": "Samahan siya kapag siya ay naglalakbay.",
+     "reference": "Sahih al-Bukhari 1862; Sahih Muslim 1341"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "name": "Kambal / magkakapatid sa pangkalahatan",
+   "group": "D",
+   "group_name": "Mga kamag-anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag siyang pagselosan.",
+     "reference": "Quran 12:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Magpagkasundo ang magkakapatid, sapagkat ang mga mananampalataya ay magkakapatid.",
+     "reference": "Quran 49:10"
+    },
+    {
+     "no": 3,
+     "right": "Huwag putulin ang ugnayan ng pamilya.",
+     "reference": "Sahih al-Bukhari 5984; Sahih Muslim 2556"
+    },
+    {
+     "no": 4,
+     "right": "Huwag siyang kamuhian o pagselosan.",
+     "reference": "Sahih al-Bukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Huwag layuan ang kapatid nang higit sa tatlong gabi.",
+     "reference": "Sahih al-Bukhari 6077; Sahih Muslim 2560"
+    },
+    {
+     "no": 6,
+     "right": "Ibigay sa magkakapatid ang kanilang bahagi sa mana ayon sa itinakda sa Quran.",
+     "reference": "Quran 4:11-12; Quran 4:176"
+    },
+    {
+     "no": 7,
+     "right": "Patawarin ang mga pagkakamali ng kapatid.",
+     "reference": "Quran 12:92"
+    },
+    {
+     "no": 8,
+     "right": "Magtulungan sa kabutihan.",
+     "reference": "Quran 5:2"
+    },
+    {
+     "no": 9,
+     "right": "Huwag magsumbong o magtiktikan sa isa't isa.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 10,
+     "right": "Tuparin ang mga pangako sa pagitan ng magkakapatid.",
+     "reference": "Quran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "name": "Tiyuhin sa ama (amm)",
+   "group": "D",
+   "group_name": "Mga kamag-anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pakitunguhan siya nang may paggalang na nararapat sa isang ama.",
+     "reference": "Sahih Muslim 983"
+    },
+    {
+     "no": 2,
+     "right": "Panatilihin ang ugnayan ng pamilya sa kanya at huwag siyang itakwil.",
+     "reference": "Sahih al-Bukhari 5984; Quran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "name": "Tiyahin sa ama",
+   "group": "D",
+   "group_name": "Mga kamag-anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Panatilihin ang ugnayan ng pamilya sa kanya at huwag siyang itakwil.",
+     "reference": "Sahih al-Bukhari 5984; Quran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "name": "Tiyuhin sa ina (khal)",
+   "group": "D",
+   "group_name": "Mga kamag-anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Panatilihin ang ugnayan ng pamilya sa kanya at huwag siyang itakwil.",
+     "reference": "Sahih al-Bukhari 5984; Quran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "name": "Tiyahin sa ina (khala)",
+   "group": "D",
+   "group_name": "Mga kamag-anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ituring siyang ina, lalo na sa pangangalaga.",
+     "reference": "Sunan Abu Dawud 2278"
+    },
+    {
+     "no": 2,
+     "right": "Pakitunguhan siya nang mabait, lalo na kung wala kang ina; ito ay gawa ng pagsisisi sa isang mabigat na kasalanan.",
+     "reference": "Jami at-Tirmidhi 1904"
+    },
+    {
+     "no": 3,
+     "right": "Panatilihin ang ugnayan sa kanya at huwag siyang itakwil kailanman.",
+     "reference": "Sahih al-Bukhari 5984; Quran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "name": "Pinsan",
+   "group": "D",
+   "group_name": "Mga kamag-anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag putulin ang ugnayan ng pamilya sa kanya.",
+     "reference": "Sahih al-Bukhari 5984"
+    },
+    {
+     "no": 2,
+     "right": "Bigyan siya ng prayoridad bilang kadugo kaysa sa ibang mananampalataya sa mana.",
+     "reference": "Quran 8:75; Quran 33:6"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "name": "Pamangkin",
+   "group": "D",
+   "group_name": "Mga kamag-anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Panatilihin ang ugnayan ng pamilya sa kanila at huwag silang itakwil.",
+     "reference": "Sahih al-Bukhari 5984; Quran 47:22"
+    },
+    {
+     "no": 2,
+     "right": "Bigyan sila ng prayoridad bilang kadugo kaysa sa ibang mananampalataya sa mana.",
+     "reference": "Quran 8:75; Quran 33:6"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "name": "Mga kamag-anak (lahat ng kaanak)",
+   "group": "D",
+   "group_name": "Mga kamag-anak",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Panatilihin ang ugnayan sa mga kamag-anak; ang pagputol nito ay malaking kasalanan.",
+     "reference": "Sahih al-Bukhari 5984; Sahih Muslim 2556; Quran 47:22-23"
+    },
+    {
+     "no": 2,
+     "right": "Igalang ang mga minamahal at kaibigan ng yumao mong ama.",
+     "reference": "Sahih Muslim 2552"
+    },
+    {
+     "no": 3,
+     "right": "Panatilihin ang ugnayan bilang pagsamba alang-alang kay Allah, hindi lamang dahil sa kabutihang natanggap.",
+     "reference": "Quran 4:1; Quran 13:21"
+    },
+    {
+     "no": 4,
+     "right": "Patuloy na panatilihin ang ugnayan kahit putulin ito ng mga kamag-anak.",
+     "reference": "Sahih al-Bukhari 5991"
+    },
+    {
+     "no": 5,
+     "right": "Magbigay ng kawanggawa sa nangangailangang kamag-anak; ito ay bilang kawanggawa at ugnayan ng pamilya.",
+     "reference": "Jami at-Tirmidhi 658; Sunan an-Nasa'i 2582; Sunan Ibn Majah 1844"
+    },
+    {
+     "no": 6,
+     "right": "Magbigay ng kawanggawa sa kamag-anak, na may dobleng gantimpala.",
+     "reference": "Jami at-Tirmidhi 658; Sunan an-Nasa'i 2582; Sunan Ibn Majah 1844"
+    },
+    {
+     "no": 7,
+     "right": "Ipagkasundo ang mga kamag-anak kapag may alitan.",
+     "reference": "Quran 49:10"
+    },
+    {
+     "no": 8,
+     "right": "Batiin muna ang kamag-anak kapag nagkita, kahit pagkatapos ng alitan.",
+     "reference": "Sahih al-Bukhari 6077; Sahih Muslim 2560"
+    },
+    {
+     "no": 9,
+     "right": "Panatilihin ang ugnayan sa kamag-anak na hindi Muslim sa pamamagitan ng pinahihintulutang kabaitan, nang hindi sila sinusunod sa kasalanan.",
+     "reference": "Sahih al-Bukhari 2620; Sahih Muslim 1003; Quran 60:8"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "name": "Kapitbahay sa tabi",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maging mabait sa mga kapitbahay; ipinag-uutos ang kabaitan sa kanila.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Bigyan ng malaking halaga ang mga karapatan ng mga kapitbahay.",
+     "reference": "Sahih al-Bukhari 6014; Sahih Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Pakitunguhan nang mabuti ang iyong kapitbahay, na bahagi ng pananampalataya.",
+     "reference": "Sahih Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Huwag saktan ang iyong kapitbahay.",
+     "reference": "Sahih al-Bukhari 6018; Sahih Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Huwag ilagay sa panganib ang iyong kapitbahay mula sa iyong pinsala.",
+     "reference": "Sahih al-Bukhari 6016; Sahih Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Huwag tiktikan ang kapitbahay o sumilip sa kanyang tahanan.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Huwag i-record ang mga usapan ng kapitbahay.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Huwag siraan sa likuran ang kapitbahay o ilantad ang kanyang mga pribadong gawain.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Dagdagan ang sabaw kapag nagluluto.",
+     "reference": "Sahih Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Alagaan ang iyong mga kapitbahay kapag nagluluto.",
+     "reference": "Sahih Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Huwag maliitin ang regalo sa kapitbahay, kahit maliit.",
+     "reference": "Sahih al-Bukhari 2566; Sahih Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Huwag apihin, saktan o hamakin ang kapitbahay na hindi Muslim.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Magpakita ng nakagawiang kabutihan sa kapitbahay na hindi Muslim at maging makatarungan.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Padalhan din ng pagkain ang kapitbahay na hindi Muslim.",
+     "reference": "Jami at-Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Unahin ang pinakamalapit na kapitbahay, saka ang kasunod na pinakamalapit.",
+     "reference": "Sahih al-Bukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "name": "Kapitbahay na malayo",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maging mabait sa mga kapitbahay; ipinag-uutos ang kabaitan sa kanila.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Bigyan ng malaking halaga ang mga karapatan ng mga kapitbahay.",
+     "reference": "Sahih al-Bukhari 6014; Sahih Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Pakitunguhan nang mabuti ang iyong kapitbahay, na bahagi ng pananampalataya.",
+     "reference": "Sahih Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Huwag saktan ang iyong kapitbahay.",
+     "reference": "Sahih al-Bukhari 6018; Sahih Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Huwag ilagay sa panganib ang iyong kapitbahay mula sa iyong pinsala.",
+     "reference": "Sahih al-Bukhari 6016; Sahih Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Huwag tiktikan ang kapitbahay o sumilip sa kanyang tahanan.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Huwag i-record ang mga usapan ng kapitbahay.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Huwag siraan sa likuran ang kapitbahay o ilantad ang kanyang mga pribadong gawain.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Dagdagan ang sabaw kapag nagluluto.",
+     "reference": "Sahih Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Alagaan ang iyong mga kapitbahay kapag nagluluto.",
+     "reference": "Sahih Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Huwag maliitin ang regalo sa kapitbahay, kahit maliit.",
+     "reference": "Sahih al-Bukhari 2566; Sahih Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Huwag apihin, saktan o hamakin ang kapitbahay na hindi Muslim.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Magpakita ng nakagawiang kabutihan sa kapitbahay na hindi Muslim at maging makatarungan.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Padalhan din ng pagkain ang kapitbahay na hindi Muslim.",
+     "reference": "Jami at-Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Unahin ang pinakamalapit na kapitbahay, saka ang kasunod na pinakamalapit.",
+     "reference": "Sahih al-Bukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "name": "Kapitbahay na hindi Muslim",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maging mabait sa mga kapitbahay; ipinag-uutos ang kabaitan sa kanila.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Bigyan ng malaking halaga ang mga karapatan ng mga kapitbahay.",
+     "reference": "Sahih al-Bukhari 6014; Sahih Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Pakitunguhan nang mabuti ang iyong kapitbahay, na bahagi ng pananampalataya.",
+     "reference": "Sahih Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Huwag saktan ang iyong kapitbahay.",
+     "reference": "Sahih al-Bukhari 6018; Sahih Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Huwag ilagay sa panganib ang iyong kapitbahay mula sa iyong pinsala.",
+     "reference": "Sahih al-Bukhari 6016; Sahih Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Huwag tiktikan ang kapitbahay o sumilip sa kanyang tahanan.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Huwag i-record ang mga usapan ng kapitbahay.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Huwag siraan sa likuran ang kapitbahay o ilantad ang kanyang mga pribadong gawain.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Dagdagan ang sabaw kapag nagluluto.",
+     "reference": "Sahih Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Alagaan ang iyong mga kapitbahay kapag nagluluto.",
+     "reference": "Sahih Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Huwag maliitin ang regalo sa kapitbahay, kahit maliit.",
+     "reference": "Sahih al-Bukhari 2566; Sahih Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Huwag apihin, saktan o hamakin ang kapitbahay na hindi Muslim.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Magpakita ng nakagawiang kabutihan sa kapitbahay na hindi Muslim at maging makatarungan.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Padalhan din ng pagkain ang kapitbahay na hindi Muslim.",
+     "reference": "Jami at-Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Unahin ang pinakamalapit na kapitbahay, saka ang kasunod na pinakamalapit.",
+     "reference": "Sahih al-Bukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "name": "Panauhin",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Parangalan siya nang bukas-palad.",
+     "reference": "Sahih al-Bukhari 6019; Sahih al-Bukhari 6135; Sahih Muslim 48"
+    },
+    {
+     "no": 2,
+     "right": "Ipaghanda siya ng natatangi at mas masarap na pagkain sa loob ng isang araw at isang gabi.",
+     "reference": "Sahih al-Bukhari 6135; Sunan Abu Dawud 3748"
+    },
+    {
+     "no": 3,
+     "right": "Patuluyin siya nang tatlong araw; ang lalampas doon ay ibibilang na sadaqah (kawanggawa).",
+     "reference": "Sahih al-Bukhari 6019; Sahih al-Bukhari 6135; Sunan Abu Dawud 3748"
+    },
+    {
+     "no": 4,
+     "right": "Salubungin at batiin siya.",
+     "reference": "Quran 51:24-27"
+    },
+    {
+     "no": 5,
+     "right": "Sagutin ang kanyang bati.",
+     "reference": "Quran 51:24-27"
+    },
+    {
+     "no": 6,
+     "right": "Ihain sa kanya ang pagkain nang maluwag sa loob at ialok ito nang magalang.",
+     "reference": "Quran 51:26-27"
+    },
+    {
+     "no": 7,
+     "right": "Ibigay sa panauhin ang nararapat sa kanya, kung hindi ay maaari niya itong kunin sa iyo.",
+     "reference": "Sahih al-Bukhari 2461; Sahih al-Bukhari 6137; Sahih Muslim 1727"
+    },
+    {
+     "no": 8,
+     "right": "Magsalita ng mabuti o manahimik sa harap niya.",
+     "reference": "Sahih Muslim 48; Sahih al-Bukhari 6019"
+    },
+    {
+     "no": 9,
+     "right": "Maging mabuti sa panauhin.",
+     "reference": "Sahih Muslim 48; Sahih al-Bukhari 6019"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "name": "Punong-abala",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag manatili nang napakatagal na mapabigatan ang nagpapatuloy.",
+     "reference": "Sahih al-Bukhari 6135; Sunan Abu Dawud 3748"
+    },
+    {
+     "no": 2,
+     "right": "Huwag humingi ng pagkandili nang lampas sa tatlong araw; ito ay kawanggawa, hindi obligasyon.",
+     "reference": "Sahih al-Bukhari 6019; Sahih al-Bukhari 6135"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "name": "Manlalakbay (ibn al-sabil)",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ibigay sa kanya ang kanyang bahagi sa pondo ng zakat.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Ibigay sa kanya ang bahagi ng iyong yaman bilang bahagi ng pagiging matuwid.",
+     "reference": "Quran 2:177"
+    },
+    {
+     "no": 3,
+     "right": "Maging mabait sa manlalakbay na nangangailangan.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 4,
+     "right": "Ibigay sa kanya ang sobrang baon kung wala siya.",
+     "reference": "Sahih Muslim 1728"
+    },
+    {
+     "no": 5,
+     "right": "Patuluyin siya sa loob ng isang araw at gabi na may mas masarap na pagkain, hanggang tatlong araw.",
+     "reference": "Sahih al-Bukhari 6135; Sunan Abu Dawud 3748"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "name": "Estranghero / bagong dating",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Batiin siya at sagutin ang kanyang bati.",
+     "reference": "Quran 51:25"
+    },
+    {
+     "no": 2,
+     "right": "Pakitunguhan siya nang may kabutihan; sakop ng talata ang malapit at malayong kapitbahay at ang mga manlalakbay.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 3,
+     "right": "Parangalan siya bilang panauhin.",
+     "reference": "Sahih al-Bukhari 6019; Sahih Muslim 48"
+    },
+    {
+     "no": 4,
+     "right": "Huwag siyang api-apihin.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Naisin para sa kanya ang gusto mo para sa iyong sarili.",
+     "reference": "Sahih al-Bukhari 13"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "name": "Kapwa Muslim",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Batiin siya kapag nakasalubong mo.",
+     "reference": "Sahih Muslim 2162b"
+    },
+    {
+     "no": 2,
+     "right": "Tanggapin ang kanyang imbitasyon.",
+     "reference": "Sahih Muslim 2162b"
+    },
+    {
+     "no": 3,
+     "right": "Bigyan siya ng taos-pusong payo kapag humingi siya nito.",
+     "reference": "Sahih Muslim 2162b"
+    },
+    {
+     "no": 4,
+     "right": "Sabihin ang 'yarhamukallah' (kaawaan ka nawa ni Allah) kapag bumahing siya at nagpuri kay Allah.",
+     "reference": "Sahih Muslim 2162b"
+    },
+    {
+     "no": 5,
+     "right": "Dalawin siya kapag may sakit.",
+     "reference": "Sahih Muslim 2162b"
+    },
+    {
+     "no": 6,
+     "right": "Samahan ang kanyang libing kapag pumanaw siya.",
+     "reference": "Sahih Muslim 2162b"
+    },
+    {
+     "no": 7,
+     "right": "Magpayapa sa pagitan ng magkakapatid sa pananampalataya.",
+     "reference": "Quran 49:10"
+    },
+    {
+     "no": 8,
+     "right": "Maging kakampi niya sa pag-uutos ng mabuti at pagbabawal ng masama.",
+     "reference": "Quran 9:71"
+    },
+    {
+     "no": 9,
+     "right": "Huwag siyang api-apihin.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 10,
+     "right": "Huwag siyang ipaubaya sa mapang-api.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 11,
+     "right": "Pagaanin ang kanyang paghihirap.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 12,
+     "right": "Tugunan ang kanyang mga pangangailangan.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 13,
+     "right": "Itago ang kanyang mga kapintasan.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 14,
+     "right": "Naisin para sa kanya ang ninanais mo para sa iyong sarili.",
+     "reference": "Sahih al-Bukhari 13"
+    },
+    {
+     "no": 15,
+     "right": "Huwag siyang gawan ng mali, iwanan o hamakin.",
+     "reference": "Sahih Muslim 2564a"
+    },
+    {
+     "no": 16,
+     "right": "Ituring na bawal labagin ang kanyang dugo, yaman at dangal.",
+     "reference": "Sahih Muslim 2564a"
+    },
+    {
+     "no": 17,
+     "right": "Tulungan siya at irekomenda siya kapag humingi siya ng tulong.",
+     "reference": "Sahih al-Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "name": "Kaibigan",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ibatay sa takot kay Allah ang inyong pagkakaibigan, sapagkat ang malalim na pagkakaibigan ay nagiging alitan sa Araw ng Paghuhukom maliban sa mga matuwid.",
+     "reference": "Quran 43:67"
+    },
+    {
+     "no": 2,
+     "right": "Maging kakampi niya sa pag-uutos ng mabuti at pagbabawal ng masama.",
+     "reference": "Quran 9:71"
+    },
+    {
+     "no": 3,
+     "right": "Naisin para sa kanya ang ninanais mo para sa iyong sarili.",
+     "reference": "Sahih al-Bukhari 13"
+    },
+    {
+     "no": 4,
+     "right": "Huwag siyang api-apihin o iwan sa mapang-api.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Tugunan ang kanyang mga pangangailangan.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 6,
+     "right": "Pagaanin ang kanyang paghihirap.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 7,
+     "right": "Itago ang kanyang mga kapintasan.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 8,
+     "right": "Batiin siya.",
+     "reference": "Sahih Muslim 2162b"
+    },
+    {
+     "no": 9,
+     "right": "Tanggapin ang kanyang imbitasyon.",
+     "reference": "Sahih Muslim 2162b"
+    },
+    {
+     "no": 10,
+     "right": "Payuhan siya.",
+     "reference": "Sahih Muslim 2162b"
+    },
+    {
+     "no": 11,
+     "right": "Dalawin siya kapag may sakit.",
+     "reference": "Sahih Muslim 2162b"
+    },
+    {
+     "no": 12,
+     "right": "Tulungan siya kapag humingi siya.",
+     "reference": "Sahih al-Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "name": "Kaaway / kalaban",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maging makatarungan sa kanya kahit hindi mo siya gusto; huwag hayaang itulak ka ng galit sa kawalan ng katarungan.",
+     "reference": "Quran 5:8"
+    },
+    {
+     "no": 2,
+     "right": "Huwag makiisa sa pang-aapi, at huwag hayaang mapalampas mo ang hangganan dahil sa poot sa isang pangkat.",
+     "reference": "Quran 5:2"
+    },
+    {
+     "no": 3,
+     "right": "Magpakita ng kabutihan at pagkamakatarungan sa mga hindi lumaban sa inyo dahil sa relihiyon o nagpalayas sa inyo.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 4,
+     "right": "Bigyan ng proteksyon ang humihingi ng kanlungan, hayaan siyang marinig ang mensahe, pagkatapos ihatid siya sa kaligtasan.",
+     "reference": "Quran 9:6"
+    },
+    {
+     "no": 5,
+     "right": "Huwag pumatay ng mga babae at bata sa digmaan.",
+     "reference": "Sahih al-Bukhari 3015"
+    },
+    {
+     "no": 6,
+     "right": "Huwag siyang api-apihin; ang pang-aapi ay magiging mga kadiliman sa Araw ng Pagkabuhay.",
+     "reference": "Sahih al-Bukhari 2447"
+    },
+    {
+     "no": 7,
+     "right": "Pakainin ang bilanggo dahil sa kabutihan, nang walang inaasahang gantimpala o pasasalamat.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 8,
+     "right": "Palayain ang bilanggo.",
+     "reference": "Sahih al-Bukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "name": "Minoryang Muslim sa isang lupain",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Tulungan sila sa mga bagay ng relihiyon kung hihingi sila, maliban laban sa isang bayang may kasunduan.",
+     "reference": "Quran 8:72"
+    },
+    {
+     "no": 2,
+     "right": "Magkapitbisig kasama nila at huwag maghiwa-hiwalay; magbigay ng pagkakaisa at suporta sa isa't isa.",
+     "reference": "Quran 3:103"
+    },
+    {
+     "no": 3,
+     "right": "Suportahan sila gaya ng mga bahagi ng gusali na nagpapatibay sa isa't isa.",
+     "reference": "Sahih al-Bukhari 6026"
+    },
+    {
+     "no": 4,
+     "right": "Huwag gawan ng mali ang kapatid na Muslim o iwan siya sa gumagawa ng mali.",
+     "reference": "Sahih al-Bukhari 2442; Sahih Muslim 2580"
+    },
+    {
+     "no": 5,
+     "right": "Ituring na sagrado ang kanilang buhay, ari-arian at dangal.",
+     "reference": "Sahih al-Bukhari 1739"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "name": "Mga mananampalataya bilang isang komunidad",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ayusin ang alitan ng mga mananampalataya, na magkakapatid.",
+     "reference": "Quran 49:10"
+    },
+    {
+     "no": 2,
+     "right": "Huwag silang kutyain, ni insultuhin ng mga mapang-abusong palayaw.",
+     "reference": "Quran 49:11"
+    },
+    {
+     "no": 3,
+     "right": "Iwasan ang labis na hinala, paniniktik at paninirang-puri.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 4,
+     "right": "Huwag gawan ng mali ang kapwa Muslim o iwan siya sa gumagawa ng mali.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Tugunan ang mga pangangailangan ng iyong kapatid.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 6,
+     "right": "Pagaanin ang paghihirap ng isang Muslim.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 7,
+     "right": "Itago ang mga kapintasan ng isang Muslim.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 8,
+     "right": "Huwag mainggit, magtanim ng galit, o magtalikuran sa isa't isa.",
+     "reference": "Sahih Muslim 2564a"
+    },
+    {
+     "no": 9,
+     "right": "Huwag hamakin ang isang Muslim.",
+     "reference": "Sahih Muslim 2564a"
+    },
+    {
+     "no": 10,
+     "right": "Ituring na bawal labagin ang dugo, yaman at dangal ng isang Muslim.",
+     "reference": "Sahih Muslim 2564a"
+    },
+    {
+     "no": 11,
+     "right": "Iwasan ang hinala, paniniktik, inggit at pagputol ng ugnayan.",
+     "reference": "Sahih al-Bukhari 6064"
+    },
+    {
+     "no": 12,
+     "right": "Ituring na sagrado ang kanilang buhay, ari-arian at dangal.",
+     "reference": "Sahih al-Bukhari 1739"
+    },
+    {
+     "no": 13,
+     "right": "Tulungan ang isa't isa gaya ng mga bahagi ng isang gusali.",
+     "reference": "Sahih al-Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "name": "Kasabay sa paglalakbay",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ibaba ang iyong paningin sa daan o sa lugar ng tipunan.",
+     "reference": "Sahih al-Bukhari 2465; Sahih Muslim 2121a"
+    },
+    {
+     "no": 2,
+     "right": "Iwasang manakit ng iba.",
+     "reference": "Sahih al-Bukhari 2465; Sahih Muslim 2121a"
+    },
+    {
+     "no": 3,
+     "right": "Sagutin ang mga bati.",
+     "reference": "Sahih al-Bukhari 2465; Sahih Muslim 2121a"
+    },
+    {
+     "no": 4,
+     "right": "Mag-utos ng mabuti at magbawal ng masama.",
+     "reference": "Sahih al-Bukhari 2465; Sahih Muslim 2121a"
+    },
+    {
+     "no": 5,
+     "right": "Tulungan siya sa kanyang sasakyang hayop o dalahin; ito ay kawanggawa.",
+     "reference": "Sahih al-Bukhari 2989"
+    },
+    {
+     "no": 6,
+     "right": "Huwag pabangunin ang iba sa kanyang upuan para umupo roon.",
+     "reference": "Sahih al-Bukhari 6269"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "name": "Mga tao sa pila / pampublikong lugar",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magtulungan sa kabutihan at huwag magtulungan sa kasamaan.",
+     "reference": "Quran 5:2"
+    },
+    {
+     "no": 2,
+     "right": "Huwag pabangunin ang iba sa kanyang upuan para ikaw ang umupo rito.",
+     "reference": "Sahih al-Bukhari 6269"
+    },
+    {
+     "no": 3,
+     "right": "Iwasang manakit ng iba sa mga pampublikong daan.",
+     "reference": "Sahih al-Bukhari 2465; Sahih Muslim 2121a"
+    },
+    {
+     "no": 4,
+     "right": "Sagutin ang mga bati sa mga pampublikong lugar.",
+     "reference": "Sahih al-Bukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Iwasang manakit ng iba sa daan.",
+     "reference": "Sahih al-Bukhari 2465; Sahih Muslim 2121a"
+    },
+    {
+     "no": 6,
+     "right": "Humatol nang makatarungan sa pagitan ng mga tao sa publiko.",
+     "reference": "Sahih al-Bukhari 2989"
+    },
+    {
+     "no": 7,
+     "right": "Tulungan ang iba sa publiko.",
+     "reference": "Sahih al-Bukhari 2989"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "name": "Mga residente ng isang kalye/lungsod",
+   "group": "E",
+   "group_name": "Mga kapitbahay at komunidad",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Alisin ang mga nakasasamang bagay sa mga daanan ng mga Muslim.",
+     "reference": "Sahih Muslim 2618a"
+    },
+    {
+     "no": 2,
+     "right": "Alisin ang matinik na sanga sa daan; ito ay may pasasalamat at kapatawaran mula kay Allah.",
+     "reference": "Sahih Muslim 1914"
+    },
+    {
+     "no": 3,
+     "right": "Alisin ang nakasasamang bagay sa daan; ito ay kawanggawa.",
+     "reference": "Sahih al-Bukhari 2989"
+    },
+    {
+     "no": 4,
+     "right": "Huwag dumumi sa daanan ng mga tao o sa kanilang lilim.",
+     "reference": "Sahih Muslim 269"
+    },
+    {
+     "no": 5,
+     "right": "Ibigay sa kalye ang mga karapatan nito: ibaba ang paningin.",
+     "reference": "Sahih al-Bukhari 2465; Sahih Muslim 2121a"
+    },
+    {
+     "no": 6,
+     "right": "Ibigay sa kalye ang mga karapatan nito: huwag manakit.",
+     "reference": "Sahih al-Bukhari 2465; Sahih Muslim 2121a"
+    },
+    {
+     "no": 7,
+     "right": "Ibigay sa kalye ang mga karapatan nito: sagutin ang mga bati.",
+     "reference": "Sahih al-Bukhari 2465; Sahih Muslim 2121a"
+    },
+    {
+     "no": 8,
+     "right": "Ibigay sa kalye ang mga karapatan nito: mag-utos ng mabuti.",
+     "reference": "Sahih al-Bukhari 2465; Sahih Muslim 2121a"
+    },
+    {
+     "no": 9,
+     "right": "Huwag saktan ang iyong kapitbahay; ilayo siya sa iyong kasamaan, sapagkat ang taong hindi ligtas ang kapitbahay sa kanya ay hindi tunay na mananampalataya.",
+     "reference": "Sahih al-Bukhari 6016"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "name": "Mahirap (faqir)",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magbigay ng zakat sa mga mahihirap, na siyang unang pangkat na may karapatan dito.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Maglaan ng takdang bahagi ng iyong yaman para sa pulubi at sa mga salat.",
+     "reference": "Quran 51:19"
+    },
+    {
+     "no": 3,
+     "right": "Kunin ang zakat mula sa mayayaman at ibalik ito sa kanilang mga mahihirap.",
+     "reference": "Sahih al-Bukhari 1496"
+    },
+    {
+     "no": 4,
+     "right": "Alagaan at tustusan ang mga mahihirap.",
+     "reference": "Sahih al-Bukhari 5353"
+    },
+    {
+     "no": 5,
+     "right": "Huwag tanggihan ang humihingi.",
+     "reference": "Quran 93:10"
+    },
+    {
+     "no": 6,
+     "right": "Pakainin ang nagugutom.",
+     "reference": "Sahih al-Bukhari 5373"
+    },
+    {
+     "no": 7,
+     "right": "Ibigay ang sobra mong baon sa taong wala nito.",
+     "reference": "Sahih Muslim 1728"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "name": "Nangangailangan (miskin)",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magbigay ng zakat sa mga nangangailangan, na mga pinangalanang tatanggap.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Ibigay sa mga nangangailangan ang kanilang bahagi sa iyong yaman.",
+     "reference": "Quran 51:19; Quran 70:24-25"
+    },
+    {
+     "no": 3,
+     "right": "Himukin ang pagpapakain sa mga nangangailangan; ang pagpapabaya rito ay tanda ng pagtanggi sa Paghuhukom.",
+     "reference": "Quran 107:1-3"
+    },
+    {
+     "no": 4,
+     "right": "Alagaan at tustusan ang mga nangangailangan.",
+     "reference": "Sahih al-Bukhari 6007"
+    },
+    {
+     "no": 5,
+     "right": "Pakainin ang bilanggo, ang ulila at ang nangangailangan alang-alang kay Allah.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 6,
+     "right": "Hanapin at tulungan ang mga may dangal na hindi humihingi; hindi sila namamalimos.",
+     "reference": "Quran 2:273"
+    },
+    {
+     "no": 7,
+     "right": "Pakainin ang nagugutom.",
+     "reference": "Sahih al-Bukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "name": "Pulubing humihingi",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag itaboy ang humihingi.",
+     "reference": "Quran 93:10"
+    },
+    {
+     "no": 2,
+     "right": "Ibigay sa humihingi ang takdang bahagi ng iyong yaman.",
+     "reference": "Quran 51:19"
+    },
+    {
+     "no": 3,
+     "right": "Ibigay sa humihingi at sa mga salat ang takdang bahagi.",
+     "reference": "Quran 70:24-25"
+    },
+    {
+     "no": 4,
+     "right": "Pakainin ang nagugutom.",
+     "reference": "Sahih al-Bukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "name": "Taong pinagkaitan (mahrum)",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ibigay sa salat na hindi humihingi ang takdang bahagi sa iyong yaman.",
+     "reference": "Quran 51:19"
+    },
+    {
+     "no": 2,
+     "right": "Ibigay sa humihingi at sa mga salat ang takdang bahagi.",
+     "reference": "Quran 70:24-25"
+    },
+    {
+     "no": 3,
+     "right": "Alamin at tulungan ang mga umiiwas sa pamamalimos.",
+     "reference": "Quran 2:273"
+    },
+    {
+     "no": 4,
+     "right": "Ibigay ang sobra mong gamit sa mga walang-wala.",
+     "reference": "Sahih Muslim 1728"
+    },
+    {
+     "no": 5,
+     "right": "Mamagitan para sa humihingi ng tulong.",
+     "reference": "Sahih al-Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "name": "Taong walang tirahan",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magbigay ng zakat sa mahirap, nangangailangan at naiwang manlalakbay.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Ibigay ang sobrang baon o sasakyang hayop sa taong wala nito.",
+     "reference": "Sahih Muslim 1728"
+    },
+    {
+     "no": 3,
+     "right": "Pakainin ang nagugutom.",
+     "reference": "Sahih al-Bukhari 5373"
+    },
+    {
+     "no": 4,
+     "right": "Magbayad ng zakat mula sa yaman para sa mga mahihirap.",
+     "reference": "Sahih al-Bukhari 1496"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "name": "Refugee / lumikas",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bigyan ng proteksyon ang humihingi ng kanlungan, pagkatapos ihatid siya sa ligtas na lugar.",
+     "reference": "Quran 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Salubungin ang mga lumilikas patungo sa inyo at unahin sila kaysa sa inyong sarili kahit nangangailangan kayo.",
+     "reference": "Quran 59:9"
+    },
+    {
+     "no": 3,
+     "right": "Tulungan ang mga mananampalatayang humihingi ng tulong sa relihiyon, maliban laban sa isang bayang may kasunduan.",
+     "reference": "Quran 8:72"
+    },
+    {
+     "no": 4,
+     "right": "Maging mabait at makatarungan sa mga hindi lumaban sa inyo o nagpalayas sa inyo.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Pakainin ang bilanggo at ang nangangailangan alang-alang kay Allah.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 6,
+     "right": "Pakainin ang nagugutom.",
+     "reference": "Sahih al-Bukhari 5373"
+    },
+    {
+     "no": 7,
+     "right": "Huwag mang-api; ang pang-aapi ay kadiliman sa Araw ng Pagkabuhay.",
+     "reference": "Sahih al-Bukhari 2447"
+    },
+    {
+     "no": 8,
+     "right": "Huwag iwan ang isang Muslim sa gumagawa ng mali; tugunan ang kanyang mga pangangailangan.",
+     "reference": "Sahih al-Bukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "name": "Humihingi ng asylum",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bigyan ng proteksyon ang humihingi nito upang marinig niya ang salita ng Diyos.",
+     "reference": "Quran 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Ihatid siya sa ligtas na lugar pagkatapos; mananatili siyang ligtas hanggang makauwi.",
+     "reference": "Quran 9:6"
+    },
+    {
+     "no": 3,
+     "right": "Igalang ang proteksyong ibinigay ng kahit pinakamababang Muslim; ito ay nagbibigkis sa lahat ng Muslim.",
+     "reference": "Sahih Muslim 1370"
+    },
+    {
+     "no": 4,
+     "right": "Salubungin ang mga pumapasok sa pamayanang Muslim at unahin sila kaysa sa sarili mong pangangailangan.",
+     "reference": "Quran 59:9"
+    },
+    {
+     "no": 5,
+     "right": "Igalang ang proteksyong ibinigay ng isang Muslim; huwag itong ipagkanulo.",
+     "reference": "Sahih Muslim 1370"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "name": "Taong nagugutom",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magbigay ng pagkain sa nagugutom.",
+     "reference": "Sahih al-Bukhari 5373"
+    },
+    {
+     "no": 2,
+     "right": "Himukin ang pagpapakain sa mga mahihirap.",
+     "reference": "Quran 107:3"
+    },
+    {
+     "no": 3,
+     "right": "Pakainin ang mahirap, ulila at bilanggo alang-alang sa Diyos, nang walang inaasahang pasasalamat.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 4,
+     "right": "Pakainin ang tao sa araw ng taggutom.",
+     "reference": "Quran 90:14-16"
+    },
+    {
+     "no": 5,
+     "right": "Huwag mabusog habang nagugutom ang iyong kapitbahay.",
+     "reference": "Al-Adab al-Mufrad 112"
+    },
+    {
+     "no": 6,
+     "right": "Pakainin ang nagugutom alang-alang sa Diyos; sasabihin ng Diyos sa Araw ng Paghuhukom na Siya ay nagutom at hindi pinakain.",
+     "reference": "Sahih Muslim 2569"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "name": "Taong may sakit",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Dalawin ang maysakit; ito ay karapatan ng isang Muslim.",
+     "reference": "Sahih al-Bukhari 1240; Sahih Muslim 2162"
+    },
+    {
+     "no": 2,
+     "right": "Sabihin ang \"Walang masama; nawa'y maging paglilinis ito, kung loloobin ni Allah\", bilang pag-asa, hindi garantiya.",
+     "reference": "Sahih al-Bukhari 7470"
+    },
+    {
+     "no": 3,
+     "right": "Manalangin nang pitong beses para sa kanyang paggaling.",
+     "reference": "Sunan Abu Dawud 3106"
+    },
+    {
+     "no": 4,
+     "right": "Bigkasin ang dua na itinuro para sa maysakit.",
+     "reference": "Sahih al-Bukhari 5743; Sahih Muslim 2191"
+    },
+    {
+     "no": 5,
+     "right": "Dahan-dahang ipaalala sa pasyente ang gantimpala ng pagtitiis, kung makapagpapaginhawa ito sa kanya.",
+     "reference": "Sahih al-Bukhari 5641,5642; Sahih Muslim 2573"
+    },
+    {
+     "no": 6,
+     "right": "Dalawin din ang maysakit na hindi Muslim.",
+     "reference": "Sahih al-Bukhari 1356"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "name": "Taong may kapansanan",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag sisihin o higpitan ang bulag, may kapansanan o maysakit, kasama sa pagkain kasabay ng iba sa mga tahanan.",
+     "reference": "Quran 24:61"
+    },
+    {
+     "no": 2,
+     "right": "Huwag silang sisihin sa pagpapaiwan sa pakikipaglaban.",
+     "reference": "Quran 48:17"
+    },
+    {
+     "no": 3,
+     "right": "Huwag silang hamakin: ang tulong at panustos ay dumarating sa pamamagitan ng mahihina sa pamayanan.",
+     "reference": "Sahih al-Bukhari 2896"
+    },
+    {
+     "no": 4,
+     "right": "Huwag pabigatan ang mga may kapansanan nang higit sa kanilang kakayahan; sila ay may pananagutan lamang ayon sa kaya nila.",
+     "reference": "Quran 64:16"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "name": "Taong bulag",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag siyang itaboy o balewalain pabor sa isang mayaman.",
+     "reference": "Quran 80:1-10"
+    },
+    {
+     "no": 2,
+     "right": "Huwag sisihin o higpitan ang bulag sa pagkain kasabay ng iba.",
+     "reference": "Quran 24:61"
+    },
+    {
+     "no": 3,
+     "right": "Huwag sisihin ang bulag sa pagpapaiwan sa pakikipaglaban.",
+     "reference": "Quran 48:17"
+    },
+    {
+     "no": 4,
+     "right": "Igalang ang bulag sa kanyang pagsubok; ang pagtitiis sa pagkabulag ay ginagantimpalaan ng Paraiso.",
+     "reference": "Sahih al-Bukhari 5653"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "name": "Taong bingi / pipi",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Tanggapin ang kanyang senyas ng pagsang-ayon bilang sagot.",
+     "reference": "Sahih al-Bukhari 2746"
+    },
+    {
+     "no": 2,
+     "right": "Huwag sisihin o higpitan ang mga may kapansanan.",
+     "reference": "Quran 24:61"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "name": "Taong may sakit sa pag-iisip",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag ipagkatiwala ang kanyang ari-arian sa taong hindi marunong mangasiwa nito.",
+     "reference": "Quran 4:5"
+    },
+    {
+     "no": 2,
+     "right": "Pakainin at bihisan siya mula sa kanyang ari-arian.",
+     "reference": "Quran 4:5"
+    },
+    {
+     "no": 3,
+     "right": "Kausapin siya nang magiliw at nararapat.",
+     "reference": "Quran 4:5"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "name": "Matanda",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Igalang ang mga nakatatanda.",
+     "reference": "Jami at-Tirmidhi 1919"
+    },
+    {
+     "no": 2,
+     "right": "Parangalan ang matatandang magulang.",
+     "reference": "Quran 17:23-24"
+    },
+    {
+     "no": 3,
+     "right": "Huwag silang sabihan ng malupit na salita; magsalita nang may paggalang, magpakumbaba at ipanalangin ang awa para sa kanila.",
+     "reference": "Quran 17:23-24"
+    },
+    {
+     "no": 4,
+     "right": "Huwag maliitin ang mahihina: ang panustos at tulong ay dumarating sa pamamagitan nila.",
+     "reference": "Sahih al-Bukhari 2896"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "name": "Taong naghihingalo",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magsabi lamang ng mabuti sa harap niya, sapagkat nagsasabi ng amin ang mga anghel.",
+     "reference": "Sahih Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "name": "Yumao",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sumama sa prusisyon ng libing; ito ay karapatan ng isang Muslim sa kapwa.",
+     "reference": "Sahih al-Bukhari 1240"
+    },
+    {
+     "no": 2,
+     "right": "Magsabi lamang ng mabuti at magdua sa harap ng yumao.",
+     "reference": "Sahih Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "name": "Pamilyang nagluluksa",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magsabi lamang ng mabubuting salita sa harap ng nagdadalamhati.",
+     "reference": "Sahih Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "name": "Taong may utang (may-utang)",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bigyan ng panahon ang may utang na walang maibayad hanggang gumaan ang kanyang kalagayan.",
+     "reference": "Quran 2:280"
+    },
+    {
+     "no": 2,
+     "right": "Patawarin ang utang, na higit pang mabuti.",
+     "reference": "Quran 2:280"
+    },
+    {
+     "no": 3,
+     "right": "Magbigay ng zakat sa may utang na hindi makabayad.",
+     "reference": "Quran 9:60"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "name": "Bilanggo",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pakainin ang mga bilanggo, kahit mahalaga sa iyo ang pagkain.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Palayain ang bilanggo bilang pabor o kapalit ng pantubos kapag natapos ang digmaan.",
+     "reference": "Quran 47:4"
+    },
+    {
+     "no": 3,
+     "right": "Tumulong sa pagpapalaya ng bilanggo: gamitin ang zakat sa pantubos o pagpapalaya.",
+     "reference": "Quran 9:60"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "name": "Nagbalik-loob sa Islam",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magbigay ng bahagi ng zakat upang makuha ang kanyang puso.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang pabigatan nang higit sa kanyang kaya; hindi inaatangan ni Allah ang isang kaluluwa nang higit sa kakayahan nito.",
+     "reference": "Quran 2:286"
+    },
+    {
+     "no": 3,
+     "right": "Atasan lamang siya ng Hajj kung kaya niya.",
+     "reference": "Quran 3:97"
+    },
+    {
+     "no": 4,
+     "right": "Bigyan siya ng pag-asa sa pagsisisi; huwag siyang hayaang mawalan ng pag-asa sa awa ni Allah dahil sa nakaraang kasalanan.",
+     "reference": "Quran 39:53"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "name": "Biktima ng kawalang-katarungan",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Tulungan at ipagtanggol siya.",
+     "reference": "Quran 4:75"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang gawan ng mali o ipaubaya sa gumagawa ng mali.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 3,
+     "right": "Tugunan ang kanyang mga pangangailangan at pagaanin ang kanyang paghihirap.",
+     "reference": "Sahih al-Bukhari 2442"
+    },
+    {
+     "no": 4,
+     "right": "Itago ang kanyang mga kapintasan.",
+     "reference": "Sahih al-Bukhari 2442; Sahih Muslim 2590"
+    },
+    {
+     "no": 5,
+     "right": "Panindigan ang katarungan kahit laban sa iyong sarili o mga kamag-anak, upang mapakinggan nang patas ang kanyang usapin.",
+     "reference": "Quran 4:135"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "name": "Biktima ng krimen",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hayaan siyang pumili ng paghihiganti sa pagpatay, o ng pagpapatawad kapalit ng makatarungang dugong-bayad.",
+     "reference": "Quran 2:178"
+    },
+    {
+     "no": 2,
+     "right": "Bigyan ang mga tagapagmana ng taong pinatay nang di-makatarungan ng karapatang humingi ng katarungan, sa loob ng mga hangganan.",
+     "reference": "Quran 17:33"
+    },
+    {
+     "no": 3,
+     "right": "Maging makatarungan sa kanyang usapin, bilang hukom o saksi.",
+     "reference": "Quran 4:135; Quran 5:8"
+    },
+    {
+     "no": 4,
+     "right": "Huwag siyang iwan sa gumagawa ng mali; tumulong na matugunan ang kanyang pangangailangan.",
+     "reference": "Sahih al-Bukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "name": "Gumawa ng mali / inaakusahan",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hatulan siya nang makatarungan, kahit hindi mo siya gusto.",
+     "reference": "Quran 5:8"
+    },
+    {
+     "no": 2,
+     "right": "Hatulan siya nang makatarungan kahit laban sa sarili mong kapakanan o kamag-anak.",
+     "reference": "Quran 4:135"
+    },
+    {
+     "no": 3,
+     "right": "Ibatay ang hatol sa tiyak na kaalaman, hindi sa haka-haka.",
+     "reference": "Quran 17:36"
+    },
+    {
+     "no": 4,
+     "right": "Itago ang kanyang mga kapintasan.",
+     "reference": "Sahih al-Bukhari 2442; Sahih Muslim 2590"
+    },
+    {
+     "no": 5,
+     "right": "Tanungin ang umaamin tungkol sa kanyang katinuan bago ang parusa; suriin ang pag-amin.",
+     "reference": "Sahih al-Bukhari 6815"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "name": "Makasalanang nagsisisi",
+   "group": "F",
+   "group_name": "Mga nangangailangan, mahihirap, at madaling masaktan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag siyang hayaang mawalan ng pag-asa: pinatatawad ni Allah ang lahat ng kasalanan.",
+     "reference": "Quran 39:53"
+    },
+    {
+     "no": 2,
+     "right": "Itago ang kanyang mga kasalanan at huwag ilantad; itinatago ni Allah ang mga kapintasan ng taong itinatago ang kapintasan ng iba.",
+     "reference": "Sahih Muslim 2590"
+    },
+    {
+     "no": 3,
+     "right": "Huwag siyang ilantad o ipagkalat; ang paglalantad ng mga kasalanan ay mali.",
+     "reference": "Sahih al-Bukhari 6069"
+    },
+    {
+     "no": 4,
+     "right": "Takpan ang kanyang mga kapintasan, gaya ng pagtatakip ni Allah sa iyo.",
+     "reference": "Sahih al-Bukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "name": "Empleyado",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bayaran ang kanyang sahod bago matuyo ang kanyang pawis.",
+     "reference": "Sunan Ibn Majah 2443"
+    },
+    {
+     "no": 2,
+     "right": "Bayaran nang buo ang sahod; kaaway ni Allah ang kumukuha ng buong trabaho ngunit ipinagkakait ang bayad.",
+     "reference": "Sahih al-Bukhari 2227"
+    },
+    {
+     "no": 3,
+     "right": "Ibahagi ang iyong pagkain at damit sa kanya.",
+     "reference": "Sahih al-Bukhari 30; Sahih Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Huwag siyang bigyan ng trabahong higit sa kanyang kakayahan.",
+     "reference": "Sahih al-Bukhari 30; Sahih Muslim 1661; Quran 2:286"
+    },
+    {
+     "no": 5,
+     "right": "Tulungan siya kung binigyan siya ng mabigat na gawain.",
+     "reference": "Sahih al-Bukhari 30; Sahih Muslim 1661"
+    },
+    {
+     "no": 6,
+     "right": "Huwag siyang api-apihin.",
+     "reference": "Sahih Muslim 2564"
+    },
+    {
+     "no": 7,
+     "right": "Pakitunguhan siya nang mahinahon.",
+     "reference": "Sahih al-Bukhari 6038; Sahih Muslim 2328"
+    },
+    {
+     "no": 8,
+     "right": "Huwag siyang sampalin o paluin; itinuturing itong malubhang pagkakamali sa Islam.",
+     "reference": "Sahih Muslim 1657"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "name": "Employer",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maging malakas at mapagkakatiwalaan sa iyong trabaho.",
+     "reference": "Quran 28:26"
+    },
+    {
+     "no": 2,
+     "right": "Tuparin ang kontratang napagkasunduan ninyo.",
+     "reference": "Quran 5:1"
+    },
+    {
+     "no": 3,
+     "right": "Hawakan nang tapat at mapagkakatiwalaan ang mga ipinagkatiwala.",
+     "reference": "Sahih al-Bukhari 33; Quran 4:58"
+    },
+    {
+     "no": 4,
+     "right": "Gawin nang mahusay ang itinakdang trabaho at tuparin ang napagkasunduang kondisyon.",
+     "reference": "Quran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "name": "Kasambahay",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pakainin at bihisan siya gaya ng sa iyong sarili.",
+     "reference": "Sahih al-Bukhari 30; Sahih Muslim 1661"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang bigyan ng mga gawaing higit sa kanyang lakas.",
+     "reference": "Sahih al-Bukhari 30; Sahih Muslim 1661"
+    },
+    {
+     "no": 3,
+     "right": "Tumulong kung mabigat ang trabaho.",
+     "reference": "Sahih al-Bukhari 30; Sahih Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Ituring siyang kapatid sa pananampalataya.",
+     "reference": "Sahih al-Bukhari 30"
+    },
+    {
+     "no": 5,
+     "right": "Kung siya ang naghain ng pagkain, paupuin siya o bigyan ng bahagi nito.",
+     "reference": "Sahih al-Bukhari 5460; Sahih Muslim 1663"
+    },
+    {
+     "no": 6,
+     "right": "Patawarin ang mga pagkakamali nang maraming ulit.",
+     "reference": "Sunan Abu Dawud 5164"
+    },
+    {
+     "no": 7,
+     "right": "Magpakita ng kabutihan, pati sa mga nasa ilalim ng iyong pangangalaga.",
+     "reference": "Quran 4:36; Quran 2:195"
+    },
+    {
+     "no": 8,
+     "right": "Bayaran nang buo at nasa oras ang sahod.",
+     "reference": "Sunan Ibn Majah 2443; Sahih al-Bukhari 2227"
+    },
+    {
+     "no": 9,
+     "right": "Huwag siyang paluin; ang kabayaran nito ay ang pagpapalaya ng alipin.",
+     "reference": "Sahih Muslim 1657"
+    },
+    {
+     "no": 10,
+     "right": "Huwag siyang paratangan nang walang batayan.",
+     "reference": "Sahih al-Bukhari 6858"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "name": "Tagapaglingkod / alipin",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pakainin siya ng kinakain mo at bihisan gaya ng iyong pananamit.",
+     "reference": "Sahih al-Bukhari 30; Sahih Muslim 1661"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang pabigatan nang higit sa kanyang kaya.",
+     "reference": "Sahih al-Bukhari 30; Sahih Muslim 1661"
+    },
+    {
+     "no": 3,
+     "right": "Tulungan siya kung mabigat ang ibinigay na gawain.",
+     "reference": "Sahih al-Bukhari 30; Sahih Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Ituring siyang kapatid na nasa ilalim ng iyong kapangyarihan.",
+     "reference": "Sahih al-Bukhari 30"
+    },
+    {
+     "no": 5,
+     "right": "Maging mabait sa mga nasa ilalim ng iyong pangangalaga.",
+     "reference": "Quran 4:36"
+    },
+    {
+     "no": 6,
+     "right": "Bigyan ng nakasulat na kasunduan ng kalayaan ang aliping humihingi nito at may kabutihan sa kanya.",
+     "reference": "Quran 24:33"
+    },
+    {
+     "no": 7,
+     "right": "Bigyan siya ng bahagi ng yaman kapag ibinibigay ang kasunduan ng kalayaan.",
+     "reference": "Quran 24:33"
+    },
+    {
+     "no": 8,
+     "right": "Palayain ang alipin bilang kabayaran sa pagsampal o pagpalo sa kanya.",
+     "reference": "Sahih Muslim 1657"
+    },
+    {
+     "no": 9,
+     "right": "Huwag siyang paratangan nang walang batayan; ang nagparatang ay hahagupitin sa Araw ng Pagkabuhay.",
+     "reference": "Sahih al-Bukhari 6858"
+    },
+    {
+     "no": 10,
+     "right": "Patawarin ang kanyang mga pagkakamali nang maraming ulit.",
+     "reference": "Sunan Abu Dawud 5164"
+    },
+    {
+     "no": 11,
+     "right": "Maglaan ng bahagi ng zakat sa pagpapalaya ng mga alipin.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 12,
+     "right": "Palayain ang mga bilanggo.",
+     "reference": "Sahih al-Bukhari 3046"
+    },
+    {
+     "no": 13,
+     "right": "Huwag magbenta ng taong malaya bilang alipin; kinokondena ito ni Allah.",
+     "reference": "Sahih al-Bukhari 2227"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "name": "Tsuper (taxi, bus)",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Igalang ang mga kasunduan, kabilang ang mga kasunduan sa pamasahe.",
+     "reference": "Quran 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Bayaran nang buo ang sahod ng upahang manggagawa.",
+     "reference": "Sahih al-Bukhari 2227"
+    },
+    {
+     "no": 3,
+     "right": "Bayaran bago matuyo ang kanyang pawis.",
+     "reference": "Sunan Ibn Majah 2443"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "name": "Magsasaka",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Igalang ang inyong mga kasunduan sa kanya.",
+     "reference": "Quran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "name": "Manggagawa / artesano",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bayaran nang buo ang kanyang sahod; kaaway ni Allah ang umuupa ng manggagawa, kinukuha ang buong trabaho at hindi siya binabayaran.",
+     "reference": "Sahih al-Bukhari 2227"
+    },
+    {
+     "no": 2,
+     "right": "Bayaran siya agad, bago matuyo ang kanyang pawis.",
+     "reference": "Sunan Ibn Majah 2443"
+    },
+    {
+     "no": 3,
+     "right": "Huwag siyang pabigatan ng trabahong higit sa kanyang kakayahan.",
+     "reference": "Quran 2:286"
+    },
+    {
+     "no": 4,
+     "right": "Parangalan ang kanyang tapat na pagsisikap ng kamay: ang pinakamabuting pagkain ay ang kinita ng sariling mga kamay.",
+     "reference": "Sahih al-Bukhari 2072"
+    },
+    {
+     "no": 5,
+     "right": "Kilalanin ang kanyang husay at katapatan: ang malakas at mapagkakatiwalaang manggagawa ang pinakamainam na upahan.",
+     "reference": "Quran 28:26"
+    },
+    {
+     "no": 6,
+     "right": "Upahan ang bihasang manggagawa at pagkatiwalaan siya sa gawain.",
+     "reference": "Sahih al-Bukhari 2263"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "name": "Nagtitinda",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Makipagkalakalan sa kanya sa pamamagitan lamang ng magkasamang pagpayag, nang hindi kinukuha nang mali ang kanyang yaman.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "name": "Mamimili",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hayaan siyang panatilihin o ibalik ang paninda hangga't hindi pa naghihiwalay ang dalawang panig.",
+     "reference": "Sahih al-Bukhari 2079; Sahih al-Bukhari 2113"
+    },
+    {
+     "no": 2,
+     "right": "Maging tapat sa kanya tungkol sa mga depekto at katangian; inaalis ng pagsisinungaling ang pagpapala sa bentahan.",
+     "reference": "Sahih al-Bukhari 2079"
+    },
+    {
+     "no": 3,
+     "right": "Sabihin sa kanya ang anumang depekto; huwag magbenta ng may sirang bagay nang hindi ipinaaalam.",
+     "reference": "Sunan Ibn Majah 2246"
+    },
+    {
+     "no": 4,
+     "right": "Huwag siyang dayain tungkol sa paninda.",
+     "reference": "Sahih Muslim 102; Sunan Abu Dawud 3452"
+    },
+    {
+     "no": 5,
+     "right": "Kunin ang kanyang yaman sa pamamagitan lamang ng kalakalan na may sarili niyang pagpayag.",
+     "reference": "Quran 4:29"
+    },
+    {
+     "no": 6,
+     "right": "Ingatan siya mula sa mga transaksyong may riba: pinahihintulutan ang kalakalan at ipinagbabawal ang riba.",
+     "reference": "Quran 2:275"
+    },
+    {
+     "no": 7,
+     "right": "Magbigay ng tapat na timbang; kinokondena ang daya sa sukat.",
+     "reference": "Quran 83:1-3"
+    },
+    {
+     "no": 8,
+     "right": "Pakitunguhan siya nang maluwag sa kasunduan.",
+     "reference": "Sahih al-Bukhari 2076"
+    },
+    {
+     "no": 9,
+     "right": "Panatilihin ang napagkasunduang kondisyon ng bentahan.",
+     "reference": "Jami at-Tirmidhi 1352"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "name": "Kasosyo sa negosyo",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Panatilihin ang napagkasunduang mga tuntunin sa pagitan ninyo.",
+     "reference": "Jami at-Tirmidhi 1352; Quran 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang gawan ng mali; marami sa magkakasosyo ang gumagawa nito.",
+     "reference": "Quran 38:24"
+    },
+    {
+     "no": 3,
+     "right": "Huwag kunin nang mali ang kanyang yaman.",
+     "reference": "Quran 4:29"
+    },
+    {
+     "no": 4,
+     "right": "Maging tapat sa kanya at iwasan ang pandaraya, sapagkat kapwa Muslim mo siya.",
+     "reference": "Sahih Muslim 102"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "name": "Pinagkakatiwalaan / tagapag-ingat",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Igalang ang napagkasunduang mga obligasyon sa kanya.",
+     "reference": "Quran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "name": "Nagpapautang / pinagkakautangan",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Isulat ang utang na may takdang panahon, sa tulong ng isang makatarungang manunulat.",
+     "reference": "Quran 2:282"
+    },
+    {
+     "no": 2,
+     "right": "Magpatunay ng mga saksi sa utang, o magbigay ng sangla kapag walang manunulat.",
+     "reference": "Quran 2:282; Quran 2:283"
+    },
+    {
+     "no": 3,
+     "right": "Pakitunguhan siya nang patas kapag hinihingi niya ang kanyang pera.",
+     "reference": "Sahih al-Bukhari 2306; Sahih al-Bukhari 2390; Sahih Muslim 1601"
+    },
+    {
+     "no": 4,
+     "right": "Huwag ipagpaliban ang pagbabayad sa kanya kung may kakayahan kang magbayad; ang pagpapaliban ng may kakayahang magbayad ay kawalan ng katarungan.",
+     "reference": "Sahih al-Bukhari 2287"
+    },
+    {
+     "no": 5,
+     "right": "Bayaran siya nang maayos at bukas-palad; ang pinakamabuti ay ang pinakamahusay magbayad.",
+     "reference": "Sahih al-Bukhari 2306; Sahih Muslim 1601"
+    },
+    {
+     "no": 6,
+     "right": "Hayaan siyang kumuha ng sangla bilang seguridad kapag kinakailangan.",
+     "reference": "Quran 2:283"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "name": "Umuutang",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bigyan siya ng mas mahabang panahon kung nahihirapan siya, at patawarin siya.",
+     "reference": "Quran 2:280"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang singilin ng dagdag sa pangungutang.",
+     "reference": "Quran 2:275"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "name": "Nangungupahan",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Panatilihin ang napagkasunduang mga tuntunin ng kontrata sa kanya.",
+     "reference": "Jami at-Tirmidhi 1352; Quran 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang gawan ng mali o kunin nang hindi makatarungan ang kanyang yaman.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "name": "Kontratista / tagapagtayo",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bayaran nang buo ang napagkasunduang sahod; kaaway ni Allah ang kumukuha ng buong trabaho ngunit ipinagkakait ang sahod.",
+     "reference": "Sahih al-Bukhari 2227"
+    },
+    {
+     "no": 2,
+     "right": "Bayaran siya agad, bago matuyo ang kanyang pawis.",
+     "reference": "Sunan Ibn Majah 2443"
+    },
+    {
+     "no": 3,
+     "right": "Panatilihin ang napagkasunduang mga tuntunin ng kontrata; nagbibigkis ito sa magkabilang panig.",
+     "reference": "Jami at-Tirmidhi 1352; Quran 5:1"
+    },
+    {
+     "no": 4,
+     "right": "Upahan siya dahil sa kanyang husay at pagiging mapagkakatiwalaan.",
+     "reference": "Sahih al-Bukhari 2263; Quran 28:26"
+    },
+    {
+     "no": 5,
+     "right": "Parangalan ang kanyang tapat na kita mula sa sariling kamay, na siyang pinakamabuting pagkain.",
+     "reference": "Sahih al-Bukhari 2072"
+    },
+    {
+     "no": 6,
+     "right": "Huwag kunin nang hindi makatarungan ang bayad sa kanya; makitungo sa kanya sa pamamagitan ng magkasamang pagpayag.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "name": "Parokyano ng tindahan",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magbigay ng tapat na sukat at timbang; kinokondena ang mga nagbabawas.",
+     "reference": "Quran 83:1-3"
+    },
+    {
+     "no": 2,
+     "right": "Huwag siyang dayain sa ibinentang paninda.",
+     "reference": "Sahih Muslim 102; Sunan Abu Dawud 3452"
+    },
+    {
+     "no": 3,
+     "right": "Ipaalam sa kanya ang mga depekto.",
+     "reference": "Sunan Ibn Majah 2246"
+    },
+    {
+     "no": 4,
+     "right": "Hayaan siyang panatilihin o ibalik ang paninda hangga't hindi pa kayo nagkakahiwalay.",
+     "reference": "Sahih al-Bukhari 2079; Sahih al-Bukhari 2113"
+    },
+    {
+     "no": 5,
+     "right": "Maging tapat sa kanya tungkol sa mga katangian at depekto; pinagpapala lamang ang bentahan kapag tapat ang dalawa.",
+     "reference": "Sahih al-Bukhari 2079"
+    },
+    {
+     "no": 6,
+     "right": "Maging maluwag sa kanya.",
+     "reference": "Sahih al-Bukhari 2076"
+    },
+    {
+     "no": 7,
+     "right": "Panatilihin ang mga tuntunin ng bentahan.",
+     "reference": "Jami at-Tirmidhi 1352; Quran 5:1"
+    },
+    {
+     "no": 8,
+     "right": "Kunin ang kanyang pera sa pamamagitan lamang ng kalakalan na may kanyang pagpayag.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "name": "Nakakita ng nawalang gamit",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hayaan siyang panatilihin ang nawawalang tupang kanyang natagpuan.",
+     "reference": "Sahih al-Bukhari 2436; Sahih Muslim 1722a"
+    },
+    {
+     "no": 2,
+     "right": "Hayaang maging kanya ang bagay pagkatapos ng isang taon na walang umaangkin, bagaman nananatili ang iyong karapatan dito kung lilitaw ka pagkatapos.",
+     "reference": "Sahih Muslim 1722a; Sahih Muslim 1722b"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "name": "Tagakolekta ng zakat",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ibigay sa kolektor ang kanyang pinangalanang bahagi ng pondo ng zakat bilang isa sa walong pangkat.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Ibigay sa kanya ang bahagi niya ng pondo ng zakat para sa kanyang gawain bilang kolektor.",
+     "reference": "Quran 9:60"
+    },
+    {
+     "no": 3,
+     "right": "Suriin nang patas ang kanyang mga talaan ng pera.",
+     "reference": "Sahih al-Bukhari 1500; Sahih al-Bukhari 6979"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "name": "Makikinabang sa waqf",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ibigay ang kita sa mga pangkat na pinangalanan ng nagtatag.",
+     "reference": "Sahih al-Bukhari 2737"
+    },
+    {
+     "no": 2,
+     "right": "Huwag ibenta, ipamigay o manahin ang ari-ariang waqf, upang manatiling permanente ang pakinabang ng mga makikinabang.",
+     "reference": "Sahih al-Bukhari 2737"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "name": "Tagapagmana",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magbigay sa anak na lalaki ng dalawang beses ng bahagi ng anak na babae.",
+     "reference": "Quran 4:11"
+    },
+    {
+     "no": 2,
+     "right": "Magbigay sa nag-iisang anak na babae ng kalahati; magbigay sa dalawa o higit pang anak na babae ng dalawang-katlo na paghahatian.",
+     "reference": "Quran 4:11"
+    },
+    {
+     "no": 3,
+     "right": "Magbigay sa bawat magulang ng ikaanim kung may iniwang anak ang yumao.",
+     "reference": "Quran 4:11"
+    },
+    {
+     "no": 4,
+     "right": "Magbigay sa ina ng ikatlo kung walang anak at walang kapatid; ikaanim kung may mga kapatid.",
+     "reference": "Quran 4:11"
+    },
+    {
+     "no": 5,
+     "right": "Magbigay sa asawang lalaki ng kalahati o ikaapat.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 6,
+     "right": "Magbigay sa asawang babae ng ikaapat o ikawalo.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 7,
+     "right": "Magbigay sa nag-iisang kapatid sa kalalah ng ikaanim; sa dalawa o higit pa, ng ikatlo na paghahatian.",
+     "reference": "Quran 4:12"
+    },
+    {
+     "no": 8,
+     "right": "Magbigay sa kapatid na babae ng yumaong walang anak at walang magulang ng kalahati; sa dalawang kapatid na babae, dalawang-katlo; kinukuha ng kapatid na lalaki ang lahat mula sa kapatid na babae.",
+     "reference": "Quran 4:176"
+    },
+    {
+     "no": 9,
+     "right": "Ibigay muna ang takdang bahagi sa mga karapat-dapat na tagapagmana; ibigay ang natira sa pinakamalapit na kamag-anak na lalaki.",
+     "reference": "Sahih al-Bukhari 6746"
+    },
+    {
+     "no": 10,
+     "right": "Huwag magtakda ng habilin para sa isang tagapagmana, upang mapanatili ng mga tagapagmana ang kanilang takdang bahagi.",
+     "reference": "Sunan Abu Dawud 2870; Jami at-Tirmidhi 2120; Sunan Ibn Majah 2713"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "name": "Gumagawa ng habilin",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Payagan siyang mag-iwan ng habilin hanggang isang-katlo; ang isang-katlo ay marami na.",
+     "reference": "Sahih al-Bukhari 2742; Sahih Muslim 1628"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "name": "Aliping humihingi ng kalayaan (mukatab)",
+   "group": "G",
+   "group_name": "Pera, trabaho at kalakalan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sumang-ayon sa kanyang kontrata na bilhin ang kanyang kalayaan kapag nakita mong may kabutihan sa kanya.",
+     "reference": "Quran 24:33"
+    },
+    {
+     "no": 2,
+     "right": "Bigyan siya ng bahagi ng yaman ni Allah upang makatulong sa pagbabayad.",
+     "reference": "Quran 24:33"
+    },
+    {
+     "no": 3,
+     "right": "Bigyan siya ng bahagi ng zakat, sapagkat ang pagpapalaya ng mga alipin ay isa sa mga pangkat.",
+     "reference": "Quran 9:60"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "name": "Pinuno / lider",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sundin siya sa mabuti, kasama ang pagsunod kay Allah at sa Sugo.",
+     "reference": "Quran 4:59"
+    },
+    {
+     "no": 2,
+     "right": "Sundin siya sa gusto man o ayaw mo, ngunit hindi sa pagsuway kay Allah.",
+     "reference": "Sahih al-Bukhari 7144"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "name": "Mamamayan / pinamumunuan",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ibalik ang mga ipinagkatiwala sa kanilang may-ari.",
+     "reference": "Quran 4:58"
+    },
+    {
+     "no": 2,
+     "right": "Humatol nang makatarungan sa pagitan ng mga tao.",
+     "reference": "Quran 4:58"
+    },
+    {
+     "no": 3,
+     "right": "Alagaan ang mga nasa ilalim mo bilang kanilang tagapangalaga, at alamin na ikaw ay mananagot para sa kanila.",
+     "reference": "Sahih al-Bukhari 893; Sahih Muslim 1829"
+    },
+    {
+     "no": 4,
+     "right": "Huwag dayain ang iyong nasasakupan; mamahala nang tapat.",
+     "reference": "Sahih al-Bukhari 7151"
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "name": "Partido sa kaso",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Mamahala nang patas para sa kanya.",
+     "reference": "Quran 4:58"
+    },
+    {
+     "no": 2,
+     "right": "Hatulan siya nang hindi hinahayaang makaapekto sa hatol ang galit o pagpapabor.",
+     "reference": "Quran 5:8"
+    },
+    {
+     "no": 3,
+     "right": "Huwag ibigay sa iba ang karapatan niya dahil sa mahusay na pananalita.",
+     "reference": "Sahih al-Bukhari 2680"
+    },
+    {
+     "no": 4,
+     "right": "Magbigay ng makatarungang patotoo sa kanyang usapin, kahit laban sa mga kamag-anak, mayaman man o mahirap.",
+     "reference": "Quran 4:135"
+    },
+    {
+     "no": 5,
+     "right": "Huwag bumili ng hatol, at ingatan siya laban sa hatol na nabili.",
+     "reference": "Sunan Abu Dawud 3580"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "name": "Saksi",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag saktan ang manunulat o ang mga saksi.",
+     "reference": "Quran 2:282"
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "name": "Sundalo",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Himukin ang mga sundalo na matakot kay Allah at pakitunguhan nang mabuti ang mga Muslim na kasama nila.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 2,
+     "right": "Alagaan nang mabuti ang mga umaasa sa isang mandirigma, upang may mag-alaga sa kanyang pamilya.",
+     "reference": "Sahih al-Bukhari 2843"
+    },
+    {
+     "no": 3,
+     "right": "Kapag humingi ang mga kinukubkob na kaaway ng hatol ni Allah, huwag itong ipangako; magpasya ayon sa sarili mong paghuhusga.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Ihanda at palakasin ang mga sundalo para sa pagtatanggol, na may mga kagamitan at pagsasanay.",
+     "reference": "Quran 8:60"
+    },
+    {
+     "no": 5,
+     "right": "Tanggapin ang kapayapaan kung ito ay nais ng kaaway, at iligtas ang mga sundalo sa di-kinakailangang labanan.",
+     "reference": "Quran 8:61"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "name": "Mandirigmang kaaway",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Labanan lamang ang lumalaban sa inyo at huwag lumampas sa mga hangganan.",
+     "reference": "Quran 2:190"
+    },
+    {
+     "no": 2,
+     "right": "Huwag magkanulo o sumira ng pangako sa kaaway.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 3,
+     "right": "Huwag pinsalain ang mga bangkay ng mga napatay na kaaway.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Huwag magnakaw sa mga nasamsam; kunin lamang ang nararapat.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 5,
+     "right": "Huwag patayin ang kanilang mga anak.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Huwag magparusang kamatayan sa pamamagitan ng pagsunog; si Allah lamang ang nagpaparusa sa pamamagitan ng apoy.",
+     "reference": "Sahih al-Bukhari 3016; Sahih al-Bukhari 3017"
+    },
+    {
+     "no": 7,
+     "right": "Tanggapin ang kapayapaan kung ito ay nais ng kaaway.",
+     "reference": "Quran 8:61"
+    },
+    {
+     "no": 8,
+     "right": "Magpakita ng kabutihan at pagkamakatarungan sa mga hindi lumalaban sa inyo dahil sa pananampalataya.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 9,
+     "right": "Huwag sabihin sa nag-aalok ng kapayapaan o bumabati sa iyo na hindi siya mananampalataya para lamang sa makamundong pakinabang; suriin muna.",
+     "reference": "Quran 4:94"
+    },
+    {
+     "no": 10,
+     "right": "Magbigay ng pangakong kayang tuparin ng pinuno sa mga kinukubkob na kaaway na humihingi nito, at tuparin ito.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 11,
+     "right": "Huwag putulin ang mga punong namumunga o sirain ang mga tinitirhang lugar.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "name": "Bihag sa digmaan",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pakainin ang mga bilanggo, kahit mula sa sarili mong pangangailangan; ito ay pinupuri bilang kabutihan.",
+     "reference": "Quran 76:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Palayain ang mga bilanggo bilang pabor o kapalit ng pantubos kapag natapos ang digmaan.",
+     "reference": "Quran 47:4"
+    },
+    {
+     "no": 3,
+     "right": "Palayain ang bilanggo, pakainin ang nagugutom, dalawin ang maysakit.",
+     "reference": "Sahih al-Bukhari 3046"
+    },
+    {
+     "no": 4,
+     "right": "Huwag parusahan ang mga bilanggo sa pamamagitan ng pagsunog sa kanila.",
+     "reference": "Sahih al-Bukhari 3016; Sahih al-Bukhari 3017"
+    },
+    {
+     "no": 5,
+     "right": "Huwag pumatay ng mga babae at bata sa digmaan.",
+     "reference": "Sahih al-Bukhari 3014; Sahih al-Bukhari 3015"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "name": "Mga hindi mandirigma (kababaihan, bata, matatanda)",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Labanan lamang ang lumalaban sa inyo; huwag lumampas.",
+     "reference": "Quran 2:190"
+    },
+    {
+     "no": 2,
+     "right": "Huwag pumatay ng mga babae at bata.",
+     "reference": "Sahih al-Bukhari 3014"
+    },
+    {
+     "no": 3,
+     "right": "Huwag pumatay ng mga babae at bata.",
+     "reference": "Sahih al-Bukhari 3015"
+    },
+    {
+     "no": 4,
+     "right": "Huwag pumatay ng mga bata.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 5,
+     "right": "Huwag magpinsala ng bangkay.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Huwag silang ipagkanulo.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 7,
+     "right": "Huwag patayin ang matanda at mahina.",
+     "reference": "Muwatta Malik 21.3.10"
+    },
+    {
+     "no": 8,
+     "right": "Huwag putulin ang mga punong namumunga o sirain ang mga tinitirhang lugar, na nagpoprotekta sa kabuhayan ng mga sibilyan.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "name": "Monghe / sumasamba ng ibang pananampalataya",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protektahan ang mga monasteryo, simbahan, sinagoga at moske, kung saan binabanggit ang pangalan ni Allah at pinipigilan ni Allah ang ilang tao sa pamamagitan ng iba.",
+     "reference": "Quran 22:40"
+    },
+    {
+     "no": 2,
+     "right": "Huwag makipagtalo sa iba tungkol sa kanilang pananampalataya maliban sa pinakamabuting paraan.",
+     "reference": "Quran 29:46"
+    },
+    {
+     "no": 3,
+     "right": "Huwag pilitin ang sinuman sa relihiyon.",
+     "reference": "Quran 2:256"
+    },
+    {
+     "no": 4,
+     "right": "Magpakita ng kabutihan at pagkamakatarungan sa mga hindi nakikipaglaban na may ibang pananampalataya.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Huwag magkanulo.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Huwag magpinsala ng bangkay.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 7,
+     "right": "Iwanang mag-isa sa digmaan ang mga monghe at ang mga naglalaan ng sarili sa pagsamba nang nag-iisa.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "name": "Mamamayang hindi Muslim (dhimmi)",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag silang pilitin sa relihiyon.",
+     "reference": "Quran 2:256"
+    },
+    {
+     "no": 2,
+     "right": "Huwag gawan ng mali ang may kasunduan, pabigatan nang higit sa kaya o kunin ang kanyang ari-arian nang walang pagpayag.",
+     "reference": "Sunan Abu Dawud 3052"
+    },
+    {
+     "no": 3,
+     "right": "Igalang ang kanilang mga kasunduan.",
+     "reference": "Sahih al-Bukhari 3052"
+    },
+    {
+     "no": 4,
+     "right": "Ipagtanggol sila.",
+     "reference": "Sahih al-Bukhari 3052"
+    },
+    {
+     "no": 5,
+     "right": "Huwag silang buwisan nang higit sa kanilang kaya.",
+     "reference": "Sahih al-Bukhari 3052"
+    },
+    {
+     "no": 6,
+     "right": "Magpakita sa kanila ng kabutihan at katarungan.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 7,
+     "right": "Huwag patayin ang taong may kasunduan; ang gumagawa nito ay hindi makaaamoy ng Paraiso.",
+     "reference": "Sahih al-Bukhari 3166"
+    },
+    {
+     "no": 8,
+     "right": "Protektahan ang kanilang mga sambahan, na kabilang sa mga pinoprotektahan ni Allah.",
+     "reference": "Quran 22:40"
+    },
+    {
+     "no": 9,
+     "right": "Igalang ang mga pangako at kasunduan.",
+     "reference": "Sahih al-Bukhari 3174"
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "name": "Kasosyo sa kasunduan (mu'ahid)",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag patayin ang taong may kasunduan sa mga Muslim; ang gumagawa nito ay hindi makaaamoy ng Paraiso, na ang bango ay nararamdaman mula sa layong apatnapung taon.",
+     "reference": "Sahih al-Bukhari 3166"
+    },
+    {
+     "no": 2,
+     "right": "Magpakita ng kabutihan at pagkamakatarungan sa mga hindi lumalaban sa inyo dahil sa pananampalataya.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 3,
+     "right": "Huwag magkanulo o sumira ng pangako.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Huwag bawasan o kunin ang mga karapatan sa kasunduan nang walang pagpayag.",
+     "reference": "Sunan Abu Dawud 3052"
+    },
+    {
+     "no": 5,
+     "right": "Igalang ang kasunduan.",
+     "reference": "Sahih al-Bukhari 3174; Sahih al-Bukhari 3052"
+    },
+    {
+     "no": 6,
+     "right": "Tanggapin ang kapayapaan kung ito ay nais ng kabilang panig.",
+     "reference": "Quran 8:61"
+    },
+    {
+     "no": 7,
+     "right": "Igalang ang mga pangako kahit sa kabilang panig sa panahon ng tigil-putukan.",
+     "reference": "Sahih al-Bukhari 3174"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "name": "Protektadong bisita (musta'min)",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bigyan ng proteksyon ang tao mula sa kabilang panig na humihingi nito, upang marinig niya ang salita ni Allah, pagkatapos ihatid siya sa kanyang ligtas na lugar.",
+     "reference": "Quran 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Huwag ipagkanulo ang pangako ng kaligtasan.",
+     "reference": "Sahih Muslim 1731"
+    },
+    {
+     "no": 3,
+     "right": "Huwag patayin ang taong may kasunduan; ang gumagawa nito ay hindi makaaamoy ng Paraiso.",
+     "reference": "Sahih al-Bukhari 3166"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "name": "Mga May Aklat (People of the Book)",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag makipagtalo sa kanila maliban sa pinakamabuting paraan, maliban sa mga gumagawa ng mali.",
+     "reference": "Quran 29:46"
+    },
+    {
+     "no": 2,
+     "right": "Ituring na halal para sa inyo ang kanilang pagkain, at hayaan silang kumain ng inyong halal na pagkain.",
+     "reference": "Quran 5:5"
+    },
+    {
+     "no": 3,
+     "right": "Magbayad ng mahr kung pakakasalan ang kanilang mga babaeng malinis.",
+     "reference": "Quran 5:5"
+    },
+    {
+     "no": 4,
+     "right": "Magpakita sa kanila ng kabutihan at pagkamakatarungan maliban kung lumaban sila sa inyo dahil sa pananampalataya.",
+     "reference": "Quran 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Protektahan ang kanilang mga sambahan.",
+     "reference": "Quran 22:40"
+    },
+    {
+     "no": 6,
+     "right": "Huwag silang pilitin sa relihiyon.",
+     "reference": "Quran 2:256"
+    },
+    {
+     "no": 7,
+     "right": "Huwag silang gawan ng mali sa ilalim ng kasunduan.",
+     "reference": "Sunan Abu Dawud 3052"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "name": "Espiya o tagapagbigay ng impormasyon",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Iwasan ang hinala at huwag maniktik sa isa't isa.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Mag-ingat sa hinala, huwag hanapin ang mga kapintasan o maniktik.",
+     "reference": "Sahih al-Bukhari 6064"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "name": "Mapagkunwari",
+   "group": "H",
+   "group_name": "Batas, pamahalaan at digmaan",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pakitunguhan ang mapagkunwari ayon sa sinasabi niya sa panlabas, kahit sinungaling ang kanyang panunumpa, hanggang ipaliwanag ng pahayag.",
+     "reference": "Sahih al-Bukhari 4900; Sahih Muslim 2772"
+    },
+    {
+     "no": 2,
+     "right": "Huwag ipapatay ang mapagkunwari, upang hindi sabihin ng mga tao na pinapatay ni Muhammad ang kanyang mga kasamahan.",
+     "reference": "Sahih al-Bukhari 4905"
+    },
+    {
+     "no": 3,
+     "right": "Huwag sabihin sa bumabati ng kapayapaan na hindi siya mananampalataya; suriin muna.",
+     "reference": "Quran 4:94"
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "name": "Guro",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Parangalan ang mga pinagkalooban ng kaalaman, na itinataas ni Allah ang antas.",
+     "reference": "Quran 58:11"
+    },
+    {
+     "no": 2,
+     "right": "Parangalan ang bilog ng pagtuturo, na ang mga kasapi ay ginagantimpalaan ng katahimikan, awa at pinadaling landas patungong Paraiso.",
+     "reference": "Sahih Muslim 2699a"
+    },
+    {
+     "no": 3,
+     "right": "Bilang mag-aaral, hilingin kay Allah na dagdagan ang iyong kaalaman.",
+     "reference": "Quran 20:114"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "name": "Estudyante",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Turuan ang mag-aaral na humihingi, mula sa patnubay na ibinigay sa iyo.",
+     "reference": "Quran 18:66"
+    },
+    {
+     "no": 2,
+     "right": "Ipaliwanag ang mga bagay sa mag-aaral sa takdang panahon, kahit nagtakda ka muna ng kondisyon ng pasensya.",
+     "reference": "Quran 18:67-70"
+    },
+    {
+     "no": 3,
+     "right": "Magturo nang may kaluwagan at mabuting balita, at huwag itaboy ang mga nag-aaral.",
+     "reference": "Sahih al-Bukhari 69"
+    },
+    {
+     "no": 4,
+     "right": "Isulat ang kaalaman para sa mag-aaral na humihingi.",
+     "reference": "Sahih al-Bukhari 112"
+    },
+    {
+     "no": 5,
+     "right": "Itama nang mahinahon ang pagkakamali ng mag-aaral, nang walang pagsaway, pagpalo o pang-aalipusta.",
+     "reference": "Sahih Muslim 537a"
+    },
+    {
+     "no": 6,
+     "right": "Sagutin ang mga mag-aaral kapag nagtatanong sila.",
+     "reference": "Sahih Muslim 537a"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "name": "Doktor / nars",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Parangalan ang gawain ng doktor, sapagkat lumikha si Allah ng lunas sa bawat sakit at hinihikayat ang gawain ng doktor.",
+     "reference": "Sahih al-Bukhari 5678"
+    },
+    {
+     "no": 2,
+     "right": "Panagutin lamang ang nagpapraktis ng medisina nang hindi kilala bilang manggagamot, hindi ang kinikilalang doktor.",
+     "reference": "Sunan Abu Dawud 4586"
+    },
+    {
+     "no": 3,
+     "right": "Igalang ang doktor o nars at huwag silang saktan, sapagkat bawal labagin ang dugo, yaman at dangal ng isang Muslim.",
+     "reference": "Sahih Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "name": "Pasyente",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Payagan ang pasyenteng humanap ng lunas, sapagkat may lunas ang bawat sakit.",
+     "reference": "Sahih al-Bukhari 5678"
+    },
+    {
+     "no": 2,
+     "right": "Payagan ang maysakit na humanap ng lunas; walang sakit na nilikha si Allah nang walang gamot maliban sa katandaan.",
+     "reference": "Sunan Abu Dawud 3855"
+    },
+    {
+     "no": 3,
+     "right": "Dalawin ang maysakit, na isa sa limang karapatan ng isang Muslim sa kapwa.",
+     "reference": "Sahih al-Bukhari 1240"
+    },
+    {
+     "no": 4,
+     "right": "Dalawin ang maysakit.",
+     "reference": "Sahih al-Bukhari 5649"
+    },
+    {
+     "no": 5,
+     "right": "Ipatong ang kamay sa pasyente at bigkasin ang isinalaysay na dua kapag dumadalaw.",
+     "reference": "Sahih Muslim 2191"
+    },
+    {
+     "no": 6,
+     "right": "Huwag hayaang gamutin ang pasyente ng hindi kilala bilang manggagamot.",
+     "reference": "Sunan Abu Dawud 4586"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "name": "Parmasyutiko",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kilalanin ang gawain ng parmasyutiko bilang lehitimong paglilingkod, sapagkat may nilikhang lunas ang bawat sakit.",
+     "reference": "Sahih al-Bukhari 5678"
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "name": "Manunulat / eskriba",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag saktan ang manunulat o ang mga saksi.",
+     "reference": "Quran 2:282"
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "name": "Mamamahayag / taong media",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Igalang ang dugo, yaman at dangal ng mamamahayag, na bawal labagin.",
+     "reference": "Sahih Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "name": "Gumagamit ng social media",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag siyang siniktikan o siraan; ang paninirang-puri ay inihahambing sa pagkain ng laman ng patay na kapatid.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Suriin ang balita bago ibahagi.",
+     "reference": "Quran 49:6"
+    },
+    {
+     "no": 3,
+     "right": "Magsalita ng mabuti tungkol sa kanya o manahimik.",
+     "reference": "Sahih al-Bukhari 6018; Sahih al-Bukhari 6475"
+    },
+    {
+     "no": 4,
+     "right": "Mag-ingat sa hinala; huwag hanapin ang kanyang mga kapintasan o siyang siniktikan.",
+     "reference": "Sahih al-Bukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Huwag siyang siraan o hanapan ng kapintasan.",
+     "reference": "Sunan Abu Dawud 4880"
+    },
+    {
+     "no": 6,
+     "right": "Huwag labagin ang kanyang dugo, yaman o dangal, na bawal labagin.",
+     "reference": "Sahih Muslim 2564a"
+    },
+    {
+     "no": 7,
+     "right": "Huwag siyang saktan sa pamamagitan ng dila o kamay.",
+     "reference": "Sahih al-Bukhari 10"
+    },
+    {
+     "no": 8,
+     "right": "Huwag isalaysay ang lahat ng naririnig mo.",
+     "reference": "Sahih Muslim 5"
+    },
+    {
+     "no": 9,
+     "right": "Huwag siyang pagsinungalingan kahit sa maliit na bagay.",
+     "reference": "Sunan Abu Dawud 4991"
+    },
+    {
+     "no": 10,
+     "right": "Huwag siyang banggitin sa kanyang kawalan sa paraang hindi niya magugustuhan, kahit totoong kapintasan ito.",
+     "reference": "Sahih Muslim 2589"
+    },
+    {
+     "no": 11,
+     "right": "Huwag makisali sa tsismis na naninira, na mahigpit na binabalaan.",
+     "reference": "Sahih Muslim 105"
+    },
+    {
+     "no": 12,
+     "right": "Hayaang humingi ng kabayaran ang biktima at ibunyag lamang ang kailangan sa taong makatutulong.",
+     "reference": "Sahih al-Bukhari 5364"
+    },
+    {
+     "no": 13,
+     "right": "Itama ang anumang mali na nagawa sa kanya sa kanyang dangal o iba pa, at humingi ng kanyang kapatawaran.",
+     "reference": "Sahih al-Bukhari 2449"
+    },
+    {
+     "no": 14,
+     "right": "Huwag umasa sa pagsamba lamang upang burahin ang mga maling nagawa sa kanya; itama ang mga ito.",
+     "reference": "Sahih Muslim 2581"
+    },
+    {
+     "no": 15,
+     "right": "Huwag magpadala sa galit sa mga pagtatalo sa kanya.",
+     "reference": "Sahih al-Bukhari 6116"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "name": "Estranghero sa online",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Iwasan ang hinala, paniniktik at paninirang-puri, kahit sa taong hindi mo pa nakikilala.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Suriin ang balita bago kumilos batay rito o ipagkalat ito.",
+     "reference": "Quran 49:6"
+    },
+    {
+     "no": 3,
+     "right": "Magsalita ng mabuti tungkol sa kanya o manahimik.",
+     "reference": "Sahih al-Bukhari 6018; Sahih al-Bukhari 6475"
+    },
+    {
+     "no": 4,
+     "right": "Huwag hanapin ang kanyang mga kapintasan.",
+     "reference": "Sahih al-Bukhari 6064; Sunan Abu Dawud 4880"
+    },
+    {
+     "no": 5,
+     "right": "Huwag labagin ang kanyang dugo, yaman o dangal, na bawal labagin.",
+     "reference": "Sahih Muslim 2564a"
+    },
+    {
+     "no": 6,
+     "right": "Huwag siyang saktan sa pamamagitan ng dila o kamay.",
+     "reference": "Sahih al-Bukhari 10"
+    },
+    {
+     "no": 7,
+     "right": "Huwag ipagkalat ang lahat ng naririnig mo.",
+     "reference": "Sahih Muslim 5"
+    },
+    {
+     "no": 8,
+     "right": "Huwag siyang pagsinungalingan kahit sa maliit na bagay.",
+     "reference": "Sunan Abu Dawud 4991"
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "name": "Tagapagsalita sa publiko / imam",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ipanalangin na gabayan ni Allah ang mga imam, sapagkat may pananagutan ang imam.",
+     "reference": "Sunan Abu Dawud 517"
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "name": "Muezzin",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Pagkatiwalaan ang muezzin at hilingin kay Allah na patawarin ang mga muezzin.",
+     "reference": "Sunan Abu Dawud 517"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "name": "Bisita ng moske",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Turuan nang mahinahon ang bisita kung nagkamali siya; ang mga moske ay para sa pag-alaala, dasal at Quran.",
+     "reference": "Sahih Muslim 285"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "name": "Peregrino (hajji)",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Panatilihing ligtas ang peregrino sa Banal na Bahay; ang pumapasok dito ay ligtas.",
+     "reference": "Quran 3:97"
+    },
+    {
+     "no": 2,
+     "right": "Huwag galitin o awayin ang peregrino, upang manatiling malaya ang kanyang hajj sa malalaswang salita, paggawa ng masama at pag-aaway.",
+     "reference": "Quran 2:197"
+    },
+    {
+     "no": 3,
+     "right": "Igalang ang peregrinong nagsasagawa ng Hajj nang taos-puso, walang kalaswaan o kasalanan, sapagkat bumabalik siyang kasinlinis ng bagong silang na sanggol.",
+     "reference": "Sahih al-Bukhari 1521"
+    },
+    {
+     "no": 4,
+     "right": "Huwag harangin o pigilan ang peregrino, sapagkat ang tinanggap na Hajj ay walang gantimpalang mas mababa sa Paraiso.",
+     "reference": "Sahih al-Bukhari 1773"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "name": "Nagbibigay ng payo",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Tanggapin ang taos-pusong payo ng tagapayo, sapagkat ang relihiyon ay taos-pusong payo.",
+     "reference": "Sahih Muslim 55"
+    },
+    {
+     "no": 2,
+     "right": "Sagutin ang bati ng tagapayo.",
+     "reference": "Sahih al-Bukhari 1240"
+    },
+    {
+     "no": 3,
+     "right": "Dalawin ang tagapayo kapag siya ay may sakit.",
+     "reference": "Sahih al-Bukhari 1240"
+    },
+    {
+     "no": 4,
+     "right": "Samahan ang libing ng tagapayo.",
+     "reference": "Sahih al-Bukhari 1240"
+    },
+    {
+     "no": 5,
+     "right": "Tanggapin ang mga imbitasyon ng tagapayo.",
+     "reference": "Sahih al-Bukhari 1240"
+    },
+    {
+     "no": 6,
+     "right": "Basbasan ang tagapayo kapag bumahing siya.",
+     "reference": "Sahih al-Bukhari 1240"
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "name": "Gumagawa ng mabuti (muhsin)",
+   "group": "I",
+   "group_name": "Edukasyon, kalusugan, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag sisihin o ireklamo ang mga gumagawa ng mabuti.",
+     "reference": "Quran 9:91"
+    },
+    {
+     "no": 2,
+     "right": "Suklian ng mabuti ang mabuti, sapagkat ang gantimpala ng kabutihan ay kabutihan.",
+     "reference": "Quran 55:60"
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "name": "Kamelyo / kabayo / asno (hayop na sinasakyan)",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Matakot kay Allah tungkol sa mga hayop na ito na hindi makapagsalita, at sakyan sila kapag angkop.",
+     "reference": "Sunan Abu Dawud 2548"
+    },
+    {
+     "no": 2,
+     "right": "Pakainin sila nang maayos.",
+     "reference": "Sunan Abu Dawud 2548"
+    },
+    {
+     "no": 3,
+     "right": "Magpakita ng kabutihan sa bawat nabubuhay na nilalang, hal. painumin ang nauuhaw.",
+     "reference": "Sunan Abu Dawud 2550"
+    },
+    {
+     "no": 4,
+     "right": "Huwag gamitin ang mga hayop bilang target sa laro.",
+     "reference": "Sahih Muslim 1957"
+    },
+    {
+     "no": 5,
+     "right": "Huwag barilin o malupit na tratuhin ang nakatali na hayop; isinusumpa ang gumagawa nito.",
+     "reference": "Sahih Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "name": "Baka, tupa, kambing (alagang hayop)",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Alagaan ang mga alagang hayop, na nagbibigay sa iyo ng malinis na inumin sa kanilang gatas.",
+     "reference": "Quran 16:66"
+    },
+    {
+     "no": 2,
+     "right": "Huwag kulungin ang hayop nang walang pagkain o tubig; pinaparusahan ang tao dahil dito.",
+     "reference": "Sahih al-Bukhari 2365"
+    },
+    {
+     "no": 3,
+     "right": "Maging mabait sa bawat nabubuhay na nilalang, kasama ang pagpapainom.",
+     "reference": "Sunan Abu Dawud 2550"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "name": "Mga hayop na kakatayin",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gawin nang mahusay ang lahat ng bagay; kapag nagkakatay, gawin ito nang maayos.",
+     "reference": "Sahih Muslim 1955"
+    },
+    {
+     "no": 2,
+     "right": "Patalasin ang kutsilyo upang mamatay nang maginhawa ang hayop.",
+     "reference": "Sahih Muslim 1955"
+    },
+    {
+     "no": 3,
+     "right": "Huwag gamitin ang mga nabubuhay na nilalang bilang target o ipitin sila bilang libangan.",
+     "reference": "Sahih Muslim 1957"
+    },
+    {
+     "no": 4,
+     "right": "Huwag gamitin ang mga nabubuhay na nilalang bilang target; isinusumpa ang gumagawa nito.",
+     "reference": "Sahih Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "name": "Aso",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maging mabait sa nauuhaw na aso at painumin ito; pinatawad ang isang lalaki dahil dito.",
+     "reference": "Sahih al-Bukhari 2363"
+    },
+    {
+     "no": 2,
+     "right": "Painumin ang nauuhaw na aso.",
+     "reference": "Sahih al-Bukhari 3467"
+    },
+    {
+     "no": 3,
+     "right": "Painumin ang nauuhaw na aso.",
+     "reference": "Sahih Muslim 2245a"
+    },
+    {
+     "no": 4,
+     "right": "Maging mabait sa bawat nabubuhay na nilalang; may gantimpala rito.",
+     "reference": "Sahih al-Bukhari 2363"
+    },
+    {
+     "no": 5,
+     "right": "Huwag gamitin ang inahing manok o hayop bilang target.",
+     "reference": "Sahih Muslim 1957; Sahih Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "name": "Pusa",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag itali ang pusa, na hindi pinapakain ni pinababayaang humanap ng pagkain.",
+     "reference": "Sahih al-Bukhari 3318"
+    },
+    {
+     "no": 2,
+     "right": "Huwag gutumin ang pusa o ipagkait ang tubig.",
+     "reference": "Sahih al-Bukhari 2365"
+    },
+    {
+     "no": 3,
+     "right": "Maging mabait sa bawat nabubuhay na nilalang; may gantimpala rito.",
+     "reference": "Sahih al-Bukhari 2363"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "name": "Mga ibon",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag pahirapan ang inang ibon sa pagkuha ng kanyang mga sisiw.",
+     "reference": "Sunan Abu Dawud 5268"
+    },
+    {
+     "no": 2,
+     "right": "Ibalik ang mga sisiw sa inang ibon.",
+     "reference": "Sunan Abu Dawud 5268"
+    },
+    {
+     "no": 3,
+     "right": "Huwag gamitin ang mga ibon bilang target sa pamamana.",
+     "reference": "Sahih Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "name": "Mga langgam at insekto",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag sunugin ang kolonya ng mga langgam.",
+     "reference": "Sahih Muslim 2241"
+    },
+    {
+     "no": 2,
+     "right": "Huwag parusahan ng apoy ang mga langgam; iyon ay para lamang sa Panginoon ng Apoy.",
+     "reference": "Sunan Abu Dawud 5268"
+    },
+    {
+     "no": 3,
+     "right": "Iwasang saktan ang mga langgam.",
+     "reference": "Quran 27:18"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "name": "Isda at mga nilalang sa dagat",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag gawing target ang mga nabubuhay na nilalang.",
+     "reference": "Sahih Muslim 1957"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "name": "Mababangis na hayop",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag manghuli o pumatay ng hayop sa lupa habang nasa ihram.",
+     "reference": "Quran 5:95"
+    },
+    {
+     "no": 2,
+     "right": "Magbayad ng kabayaran kung sadyang pumatay ng hayop habang nasa ihram.",
+     "reference": "Quran 5:95"
+    },
+    {
+     "no": 3,
+     "right": "Huwag manghuli ng hayop sa lupa sa panahon ng peregrinasyon.",
+     "reference": "Quran 5:96"
+    },
+    {
+     "no": 4,
+     "right": "Huwag habulin ang mga hayop sa santuwaryo ng Makkah.",
+     "reference": "Sahih al-Bukhari 1587; Sahih al-Bukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Huwag putulin ang mga matinik na halaman at mga tanim sa santuwaryo ng Makkah.",
+     "reference": "Sahih al-Bukhari 1587; Sahih al-Bukhari 1834"
+    },
+    {
+     "no": 6,
+     "right": "Huwag gamitin ang buhay na hayop bilang target sa laro.",
+     "reference": "Sahih al-Bukhari 5515; Sahih Muslim 1958"
+    },
+    {
+     "no": 7,
+     "right": "Huwag pinsalain ang buhay na hayop.",
+     "reference": "Sahih al-Bukhari 5515"
+    },
+    {
+     "no": 8,
+     "right": "Huwag sunugin ang kolonya ng mga langgam; ang parusang apoy ay para lamang sa Panginoon ng apoy.",
+     "reference": "Sunan Abu Dawud 5268; Sahih al-Bukhari 3019"
+    },
+    {
+     "no": 9,
+     "right": "Ibalik ang mga sisiw na kinuha sa nagdadalamhating inang ibon.",
+     "reference": "Sunan Abu Dawud 5268"
+    },
+    {
+     "no": 10,
+     "right": "Kapag pinahihintulutan ang pagpatay, gawin ito sa pinakamabuting paraan at iligtas ang hayop sa pagdurusa.",
+     "reference": "Sahih Muslim 1955"
+    },
+    {
+     "no": 11,
+     "right": "Huwag gawan ng mali ang mga hayop; ibibigay sa kanila ang kanilang mga karapatan sa Araw ng Pagkabuhay.",
+     "reference": "Sahih Muslim 2582"
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "name": "Mga hayop na pinag-aaway",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag hampasin ang mga hayop sa mukha.",
+     "reference": "Sahih Muslim 2116"
+    },
+    {
+     "no": 2,
+     "right": "Huwag markahan ng init ang mga hayop sa mukha.",
+     "reference": "Sahih Muslim 2116"
+    },
+    {
+     "no": 3,
+     "right": "Huwag gamitin ang buhay na hayop bilang target sa pagbaril.",
+     "reference": "Sahih al-Bukhari 5515; Sahih Muslim 1958"
+    },
+    {
+     "no": 4,
+     "right": "Huwag pinsalain ang buhay na hayop.",
+     "reference": "Sahih al-Bukhari 5515"
+    },
+    {
+     "no": 5,
+     "right": "Huwag parusahan ang hayop sa pamamagitan ng pagsunog.",
+     "reference": "Sunan Abu Dawud 5268"
+    },
+    {
+     "no": 6,
+     "right": "Panatilihing kaunti ang paghihirap ng hayop kahit sa pagkakatay.",
+     "reference": "Sahih Muslim 1955"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "name": "Mga hayop sa pangkalahatan (lahat ng nilalang)",
+   "group": "J",
+   "group_name": "Mga hayop",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magpakita ng kabutihan, hal. magbigay ng tubig, sa anumang nabubuhay na nilalang; may gantimpala ito.",
+     "reference": "Sahih al-Bukhari 2363; Sahih Muslim 2244"
+    },
+    {
+     "no": 2,
+     "right": "Huwag kulungin ang hayop nang hindi pinapakain o hinahayaang kumain.",
+     "reference": "Sahih al-Bukhari 3318; Sahih Muslim 2242"
+    },
+    {
+     "no": 3,
+     "right": "Gawin nang mahusay ang lahat, kasama ang pagkakatay; patalasin ang kutsilyo at iligtas ang hayop sa hirap.",
+     "reference": "Sahih Muslim 1955"
+    },
+    {
+     "no": 4,
+     "right": "Huwag gamitin ang buhay na hayop bilang target.",
+     "reference": "Sahih al-Bukhari 5515; Sahih Muslim 1958"
+    },
+    {
+     "no": 5,
+     "right": "Huwag pinsalain ang mga hayop.",
+     "reference": "Sahih al-Bukhari 5515"
+    },
+    {
+     "no": 6,
+     "right": "Huwag sunugin ang mga hayop.",
+     "reference": "Sunan Abu Dawud 5268"
+    },
+    {
+     "no": 7,
+     "right": "Huwag hampasin ang hayop sa mukha.",
+     "reference": "Sahih Muslim 2116"
+    },
+    {
+     "no": 8,
+     "right": "Huwag markahan ng init ang hayop sa mukha.",
+     "reference": "Sahih Muslim 2116"
+    },
+    {
+     "no": 9,
+     "right": "Ibalik ang mga anak na kinuha sa nagdadalamhating ina.",
+     "reference": "Sunan Abu Dawud 5268"
+    },
+    {
+     "no": 10,
+     "right": "Huwag gawan ng mali ang mga hayop; ang kanilang mga karapatan ay aayusin sa pagitan nila sa Araw ng Pagkabuhay.",
+     "reference": "Sahih Muslim 2582"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "name": "Lupa",
+   "group": "K",
+   "group_name": "Kapaligiran at mga bagay",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag magkalat ng kasamaan sa lupa matapos itong maayos.",
+     "reference": "Quran 7:56"
+    },
+    {
+     "no": 2,
+     "right": "Huwag magsikap na magkalat ng kaguluhan o sirain ang mga pananim at hayop; ayaw ni Allah sa kaguluhan.",
+     "reference": "Quran 2:205"
+    },
+    {
+     "no": 3,
+     "right": "Huwag gumawa ng mga gawaing nagkakalat ng kasamaan sa lupa at dagat.",
+     "reference": "Quran 30:41"
+    },
+    {
+     "no": 4,
+     "right": "Huwag aksayahin ang mga likas na yaman.",
+     "reference": "Quran 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Magtanim ng mga puno o pananim; ito ay patuloy na kawanggawa.",
+     "reference": "Sahih Muslim 1552; Sahih al-Bukhari 2320"
+    },
+    {
+     "no": 6,
+     "right": "Magtanim kahit dumating na ang Oras at may hawak kang punla.",
+     "reference": "Musnad Ahmad 12902"
+    },
+    {
+     "no": 7,
+     "right": "Huwag dumihan ang mga daan o malilim na pahingahan.",
+     "reference": "Sahih Muslim 269"
+    },
+    {
+     "no": 8,
+     "right": "Alisin ang mga nakasasamang bagay sa mga daan.",
+     "reference": "Sahih Muslim 2618; Sahih Muslim 553"
+    },
+    {
+     "no": 9,
+     "right": "Panatilihin ang balanse ng nilikha at huwag itong guluhin.",
+     "reference": "Quran 55:7-9"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "name": "Mga puno at halaman",
+   "group": "K",
+   "group_name": "Kapaligiran at mga bagay",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magtanim ng puno o magsabog ng binhi; ang anumang kinakain mula rito ng tao, ibon o hayop ay kawanggawa.",
+     "reference": "Sahih al-Bukhari 2320"
+    },
+    {
+     "no": 2,
+     "right": "Magtanim ng punla kahit malapit nang dumating ang Oras.",
+     "reference": "Musnad Ahmad 12902"
+    },
+    {
+     "no": 3,
+     "right": "Huwag sirain ang mga pananim; ayaw ni Allah sa pagkakalat ng kaguluhan.",
+     "reference": "Quran 2:205"
+    },
+    {
+     "no": 4,
+     "right": "Huwag putulin ang matinik na halaman o mga tanim sa santuwaryo ng Makkah.",
+     "reference": "Sahih al-Bukhari 1587; Sahih al-Bukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Huwag putulin ang mga puno sa santuwaryo ng Madinah.",
+     "reference": "Sahih al-Bukhari 1867"
+    },
+    {
+     "no": 6,
+     "right": "Huwag magkalat ng kasamaan sa lupa.",
+     "reference": "Quran 7:56"
+    },
+    {
+     "no": 7,
+     "right": "Huwag aksayahin ang mga likas na yaman.",
+     "reference": "Quran 7:31"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "name": "Tubig (ilog, balon)",
+   "group": "K",
+   "group_name": "Kapaligiran at mga bagay",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ibahagi sa mga Muslim ang pastulan, tubig at apoy.",
+     "reference": "Sunan Abu Dawud 3477"
+    },
+    {
+     "no": 2,
+     "right": "Huwag ipagkait ang sobrang tubig, na pumipigil sa iba na mapastulan ang kanilang mga hayop.",
+     "reference": "Sahih al-Bukhari 2353"
+    },
+    {
+     "no": 3,
+     "right": "Painumin ang nauuhaw na nilalang; may gantimpala ito.",
+     "reference": "Sahih al-Bukhari 2363; Sahih Muslim 2244"
+    },
+    {
+     "no": 4,
+     "right": "Kumain at uminom ngunit huwag mag-aksaya.",
+     "reference": "Quran 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Huwag umihi sa tubig na hindi umaagos at pagkatapos ay maligo rito.",
+     "reference": "Sahih al-Bukhari 239"
+    },
+    {
+     "no": 6,
+     "right": "Huwag dumumi sa mga daan o malilim na pahingahan.",
+     "reference": "Sahih Muslim 269"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "name": "Hangin at polusyon",
+   "group": "K",
+   "group_name": "Kapaligiran at mga bagay",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag magkalat ng kasamaan sa lupa.",
+     "reference": "Quran 7:56"
+    },
+    {
+     "no": 2,
+     "right": "Huwag dumihan ang mga daan o lilim na ginagamit ng mga tao.",
+     "reference": "Sahih Muslim 269"
+    },
+    {
+     "no": 3,
+     "right": "Alisin ang mga nakasasamang bagay sa daanan ng mga Muslim.",
+     "reference": "Sahih Muslim 2618"
+    },
+    {
+     "no": 4,
+     "right": "Huwag aksayahin ang mga likas na yaman.",
+     "reference": "Quran 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Huwag itutok ang sandata sa iyong kapatid.",
+     "reference": "Sahih Muslim 2617"
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "name": "Mga daan",
+   "group": "K",
+   "group_name": "Kapaligiran at mga bagay",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kung uupo ka sa mga daan, ibigay sa daan ang karapatan nito.",
+     "reference": "Sahih al-Bukhari 2465"
+    },
+    {
+     "no": 2,
+     "right": "Ibaba ang paningin sa daan.",
+     "reference": "Sahih al-Bukhari 2465"
+    },
+    {
+     "no": 3,
+     "right": "Huwag manakit ng iba sa daan.",
+     "reference": "Sahih al-Bukhari 2465"
+    },
+    {
+     "no": 4,
+     "right": "Sagutin ang bati sa daan.",
+     "reference": "Sahih al-Bukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Mag-utos ng mabuti at magbawal ng masama sa daan.",
+     "reference": "Sahih al-Bukhari 2465"
+    },
+    {
+     "no": 6,
+     "right": "Alisin ang mga nakasasagabal na bagay sa daan.",
+     "reference": "Sahih Muslim 2618; Sahih Muslim 553"
+    },
+    {
+     "no": 7,
+     "right": "Huwag dumumi sa mga daanan o lilim kung saan nagpapahinga ang mga tao.",
+     "reference": "Sahih Muslim 269"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "name": "Mga pampublikong lugar at parke",
+   "group": "K",
+   "group_name": "Kapaligiran at mga bagay",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Alisin ang mga nakasasagabal na bagay sa mga daanan ng mga Muslim.",
+     "reference": "Sahih Muslim 2618"
+    },
+    {
+     "no": 2,
+     "right": "Alisin ang nakasasama sa daan.",
+     "reference": "Sahih Muslim 553"
+    },
+    {
+     "no": 3,
+     "right": "Huwag dumumi sa mga pampublikong daan o lilim.",
+     "reference": "Sahih Muslim 269"
+    },
+    {
+     "no": 4,
+     "right": "Huwag manakit ng iba sa mga pampublikong lugar.",
+     "reference": "Sahih al-Bukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Huwag magkalat ng kasamaan.",
+     "reference": "Quran 7:56"
+    },
+    {
+     "no": 6,
+     "right": "Huwag mag-aksaya.",
+     "reference": "Quran 7:31"
+    },
+    {
+     "no": 7,
+     "right": "Huwag sirain ang mga pananim o alagang hayop upang magkalat ng kasamaan.",
+     "reference": "Quran 2:205"
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "name": "Moske (gusali)",
+   "group": "K",
+   "group_name": "Kapaligiran at mga bagay",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag manawagan sa sinuman maliban kay Allah sa mga moske, na pag-aari Niya.",
+     "reference": "Quran 72:18"
+    },
+    {
+     "no": 2,
+     "right": "Hayaan lamang ang mga mananampalataya kay Allah at sa Huling Araw na mangalaga ng mga moske.",
+     "reference": "Quran 9:18"
+    },
+    {
+     "no": 3,
+     "right": "Huwag dumura sa moske; ito ay kasalanan, at ang kabayaran nito ay ibaon ito.",
+     "reference": "Sahih al-Bukhari 415; Sahih Muslim 553"
+    },
+    {
+     "no": 4,
+     "right": "Huwag gamitin ang mga moske para sa ihi o dumi; ilaan ang mga ito para sa dhikr, dasal at Quran, at hugasan ang anumang karumihan.",
+     "reference": "Sahih Muslim 285"
+    },
+    {
+     "no": 5,
+     "right": "Magtayo ng mga moske sa mga pamayanan at panatilihin itong malinis at mabango.",
+     "reference": "Sunan Abu Dawud 455"
+    },
+    {
+     "no": 6,
+     "right": "Walisan ang moske.",
+     "reference": "Sahih al-Bukhari 458"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "name": "Ang Haram at ang santuwaryo ng Madinah",
+   "group": "K",
+   "group_name": "Kapaligiran at mga bagay",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag labagin ang mga ritwal, ang mga sagradong buwan o ang mga handog.",
+     "reference": "Quran 5:2"
+    },
+    {
+     "no": 2,
+     "right": "Ituring ang Makkah bilang ligtas na kanlungan.",
+     "reference": "Quran 29:67"
+    },
+    {
+     "no": 3,
+     "right": "Huwag habulin ang mga hayop ng Makkah, na isang santuwaryo.",
+     "reference": "Sahih al-Bukhari 1587; Sahih al-Bukhari 1834"
+    },
+    {
+     "no": 4,
+     "right": "Huwag putulin ang mga tinik at damo ng Makkah.",
+     "reference": "Sahih al-Bukhari 1587; Sahih al-Bukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Kunin ang nawawalang gamit sa Makkah para lamang ipahayag ito.",
+     "reference": "Sahih al-Bukhari 1587; Sahih al-Bukhari 1834"
+    },
+    {
+     "no": 6,
+     "right": "Huwag makipaglaban sa Makkah.",
+     "reference": "Sahih al-Bukhari 1834"
+    },
+    {
+     "no": 7,
+     "right": "Huwag putulin ang mga puno ng Madinah, na isang santuwaryo.",
+     "reference": "Sahih al-Bukhari 1867"
+    },
+    {
+     "no": 8,
+     "right": "Huwag mag-imbento ng bagong gawain sa Madinah; ang nag-imbento ay may sumpa ni Allah, ng mga anghel at ng lahat ng tao.",
+     "reference": "Sahih Muslim 1370; Sahih Muslim 1366; Sahih al-Bukhari 1867"
+    },
+    {
+     "no": 9,
+     "right": "Huwag kanlungin ang nag-imbento sa Madinah.",
+     "reference": "Sahih Muslim 1370; Sahih Muslim 1366"
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "name": "Langit, bundok at dagat (nilikha)",
+   "group": "K",
+   "group_name": "Kapaligiran at mga bagay",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag lumampas sa timbangan; magtimbang nang makatarungan.",
+     "reference": "Quran 55:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Huwag magkalat ng kasamaan sa lupa matapos itong maayos.",
+     "reference": "Quran 7:56"
+    },
+    {
+     "no": 3,
+     "right": "Kunin ang hayop sa dagat bilang halal na panustos, na may mga hangganan habang nasa ihram.",
+     "reference": "Quran 5:96"
+    },
+    {
+     "no": 4,
+     "right": "Huwag parusahan ng apoy ang isang nilalang; maging ang mga langgam ay nagpupuri kay Allah.",
+     "reference": "Sahih al-Bukhari 3019; Sunan Abu Dawud 5268"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "name": "Pagkain at yaman",
+   "group": "K",
+   "group_name": "Kapaligiran at mga bagay",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag mag-aksaya ng pagkain at yaman; kumain at uminom ngunit huwag maging aksaya.",
+     "reference": "Quran 7:31"
+    },
+    {
+     "no": 2,
+     "right": "Huwag gumastos nang aksaya; ang mga aksaya ay kapatid ng mga demonyo.",
+     "reference": "Quran 17:26-27"
+    },
+    {
+     "no": 3,
+     "right": "Huwag aksayahin ang yaman sa labis na paggastos, na ayaw ni Allah.",
+     "reference": "Sahih al-Bukhari 1477"
+    },
+    {
+     "no": 4,
+     "right": "Ibahagi ang pagkain; ang pagkain ng dalawa ay sapat para sa tatlo, at ang sa tatlo ay sapat para sa apat.",
+     "reference": "Sahih al-Bukhari 5392"
+    },
+    {
+     "no": 5,
+     "right": "Gamitin nang lubos ang pagkain: dilaan ang mga daliri at pinggan, sapagkat hindi mo alam kung nasaan ang pagpapala.",
+     "reference": "Sahih Muslim 2033a"
+    },
+    {
+     "no": 6,
+     "right": "Huwag kunin o gamitin ang yaman nang hindi makatarungan; makipagkalakalan lamang sa pamamagitan ng magkasamang pagpayag.",
+     "reference": "Quran 4:29"
+    },
+    {
+     "no": 7,
+     "right": "Gastusin nang wasto ang yaman at huwag ipagkait sa mga kamag-anak, mahihirap at manlalakbay.",
+     "reference": "Quran 17:26"
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "name": "Sarili (kaluluwa)",
+   "group": "L",
+   "group_name": "Ang sarili",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag ninyong patayin ang inyong mga sarili.",
+     "reference": "Quran 4:29"
+    },
+    {
+     "no": 2,
+     "right": "Huwag ninyong ihagis ang inyong mga sarili sa kapahamakan.",
+     "reference": "Quran 2:195"
+    },
+    {
+     "no": 3,
+     "right": "Huwag magpakamatay sa anumang paraan; ito ay ipinagbabawal at mahigpit na binabalaan.",
+     "reference": "Sahih al-Bukhari 5778"
+    },
+    {
+     "no": 4,
+     "right": "Huwag patayin nang di-makatarungan ang isang mananampalataya; ito ay mabigat na kasalanan.",
+     "reference": "Quran 4:93"
+    },
+    {
+     "no": 5,
+     "right": "Ibigay sa sarili ang karapatan nito: panatilihin ang balanse ng pagsamba at pahinga.",
+     "reference": "Sunan Abu Dawud 1369"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "name": "Katawan",
+   "group": "L",
+   "group_name": "Ang sarili",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ibigay sa katawan ang karapatan nito: huwag mag-ayuno at magdasal sa gabi nang walang pahinga.",
+     "reference": "Sahih al-Bukhari 1975"
+    },
+    {
+     "no": 2,
+     "right": "Ibigay sa sarili ang karapatan nito: mag-ayuno at magpahinga sa pag-aayuno, magdasal at matulog.",
+     "reference": "Sunan Abu Dawud 1369"
+    },
+    {
+     "no": 3,
+     "right": "Huwag ihagis ang sarili sa kapahamakan.",
+     "reference": "Quran 2:195"
+    },
+    {
+     "no": 4,
+     "right": "Iwasan ang mga nakalalasing, na karumihang gawa ni Satanas.",
+     "reference": "Quran 5:90"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "name": "Mga mata",
+   "group": "L",
+   "group_name": "Ang sarili",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ibaba ang paningin at ingatan ang kalinisang-puri.",
+     "reference": "Quran 24:30"
+    },
+    {
+     "no": 2,
+     "right": "Huwag tumingin sa ipinagbabawal; ang mga mata ay gumagawa ng zina sa pamamagitan nito.",
+     "reference": "Sahih al-Bukhari 6243"
+    },
+    {
+     "no": 3,
+     "right": "Huwag sundin ang hindi mo alam; ang paningin ay tatanungin.",
+     "reference": "Quran 17:36"
+    },
+    {
+     "no": 4,
+     "right": "Ibigay sa mga mata ang karapatan nila: huwag magpuyat buong gabi sa pagsamba nang walang pahinga sa kanila.",
+     "reference": "Sahih al-Bukhari 1975"
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "name": "Mga tainga at dila",
+   "group": "L",
+   "group_name": "Ang sarili",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag sumunod nang walang kaalaman; ang pandinig, paningin at puso ay tatanungin.",
+     "reference": "Quran 17:36"
+    },
+    {
+     "no": 2,
+     "right": "Magsalita ng mabuti o manahimik.",
+     "reference": "Sahih al-Bukhari 6475; Sahih al-Bukhari 6018"
+    },
+    {
+     "no": 3,
+     "right": "Ingatan ang nasa pagitan ng iyong mga panga at mga binti, upang makamit ang Paraiso.",
+     "reference": "Sahih al-Bukhari 6474"
+    },
+    {
+     "no": 4,
+     "right": "Huwag magsalita tungkol sa ipinagbabawal; iyon ang zina ng dila.",
+     "reference": "Sahih al-Bukhari 6243"
+    },
+    {
+     "no": 5,
+     "right": "Panatilihing ligtas ang iba mula sa iyong dila at mga kamay.",
+     "reference": "Sahih al-Bukhari 10"
+    },
+    {
+     "no": 6,
+     "right": "Huwag manira ng kapwa.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Huwag maniktik.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Huwag manlibak.",
+     "reference": "Quran 49:11"
+    },
+    {
+     "no": 9,
+     "right": "Huwag manlait ng mga palayaw.",
+     "reference": "Quran 49:11"
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "name": "Mga kamay at paa",
+   "group": "L",
+   "group_name": "Ang sarili",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag manakit ng iba sa pamamagitan ng iyong dila o mga kamay.",
+     "reference": "Sahih al-Bukhari 10"
+    },
+    {
+     "no": 2,
+     "right": "Huwag ninyong ihagis ang inyong mga sarili sa kapahamakan sa pamamagitan ng sarili ninyong mga kamay.",
+     "reference": "Quran 2:195"
+    },
+    {
+     "no": 3,
+     "right": "Huwag kumitil ng buhay nang hindi makatarungan.",
+     "reference": "Quran 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Huwag kunin nang hindi makatarungan ang yaman ng iba.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "name": "Puso",
+   "group": "L",
+   "group_name": "Ang sarili",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Magdala ng malinis na puso kay Allah, sapagkat ang gumagawa lamang nito ang maliligtas.",
+     "reference": "Quran 26:88-89"
+    },
+    {
+     "no": 2,
+     "right": "Panatilihing malinis ang iyong puso, sapagkat ang kalinisan nito ang nagpapasya sa kalinisan ng buong katawan.",
+     "reference": "Sahih al-Bukhari 52"
+    },
+    {
+     "no": 3,
+     "right": "Huwag mainggit, magtanim ng galit o magtalikuran sa isa't isa; narito ang takot kay Allah.",
+     "reference": "Sahih Muslim 2564a"
+    },
+    {
+     "no": 4,
+     "right": "Mag-ingat sa hinala, inggit at poot.",
+     "reference": "Sahih al-Bukhari 6064"
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "name": "Isip",
+   "group": "L",
+   "group_name": "Ang sarili",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Iwasan ang mga nakalalasing, na karumihang gawa ni Satanas.",
+     "reference": "Quran 5:90"
+    },
+    {
+     "no": 2,
+     "right": "Huwag uminom ng anumang nakalalasing; ang bawat nakalalasing ay khamr at ipinagbabawal.",
+     "reference": "Sahih Muslim 2003a"
+    },
+    {
+     "no": 3,
+     "right": "Huwag uminom ng khamr sa mundong ito nang hindi nagsisisi, o ipagkakait ito sa iyo sa Kabilang Buhay.",
+     "reference": "Sahih al-Bukhari 5575"
+    },
+    {
+     "no": 4,
+     "right": "Huwag sundin ang hindi mo alam; ang pandinig, paningin at isip ay tatanungin.",
+     "reference": "Quran 17:36"
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "name": "Panahon at kalusugan",
+   "group": "L",
+   "group_name": "Ang sarili",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gugulin ang iyong oras sa pananampalataya, mabubuting gawa, at paghimok sa katotohanan at pagtitiis.",
+     "reference": "Quran 103:1-3"
+    },
+    {
+     "no": 2,
+     "right": "Huwag aksayahin ang kalusugan at libreng oras, dalawang biyayang nawawala sa maraming tao.",
+     "reference": "Sahih al-Bukhari 6412"
+    },
+    {
+     "no": 3,
+     "right": "Ibigay sa iyong katawan at sarili ang karapatan nilang magpahinga; huwag silang pabigatan.",
+     "reference": "Sahih al-Bukhari 1975; Sunan Abu Dawud 1369"
+    },
+    {
+     "no": 4,
+     "right": "Huwag ninyong wasakin ang inyong mga sarili.",
+     "reference": "Quran 2:195"
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "name": "Privacy at dangal ng tao",
+   "group": "L",
+   "group_name": "Ang sarili",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag maniktik, maghanap ng kapintasan o manira.",
+     "reference": "Quran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Huwag manlibak o manira ng puri ng iba o gumamit ng mapanlait na palayaw.",
+     "reference": "Quran 49:11"
+    },
+    {
+     "no": 3,
+     "right": "Huwag pumasok sa mga tahanan nang walang pahintulot at bati.",
+     "reference": "Quran 24:27"
+    },
+    {
+     "no": 4,
+     "right": "Mag-ingat sa hinala; huwag maniktik, mainggit o magtanim ng galit.",
+     "reference": "Sahih al-Bukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Ituring na bawal labagin ang dugo, yaman at dangal ng isang Muslim.",
+     "reference": "Sahih Muslim 2564a"
+    },
+    {
+     "no": 6,
+     "right": "Ituring na sagrado ang buhay, yaman at dangal, gaya ng araw na ito.",
+     "reference": "Sahih al-Bukhari 1739"
+    },
+    {
+     "no": 7,
+     "right": "Huwag ikalat ang kalaswaan sa mga mananampalataya; ito ay may kaparusahan.",
+     "reference": "Quran 24:19"
+    },
+    {
+     "no": 8,
+     "right": "Huwag gawan ng mali, talikuran o hamakin ang kapwa Muslim.",
+     "reference": "Sahih Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "name": "Buhay ng tao",
+   "group": "L",
+   "group_name": "Ang sarili",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Huwag patayin nang di-makatarungan ang isang tao; ito ay gaya ng pagpatay sa buong sangkatauhan, at ang pagligtas sa isa ay gaya ng pagligtas sa lahat.",
+     "reference": "Quran 5:32"
+    },
+    {
+     "no": 2,
+     "right": "Huwag patayin ang buhay na ginawang sagrado ni Allah maliban sa makatarungang dahilan.",
+     "reference": "Quran 6:151"
+    },
+    {
+     "no": 3,
+     "right": "Huwag kumitil ng sagradong buhay maliban sa legal na karapatan; kung ikaw ay tagapagmanang may kapangyarihan, huwag lumampas sa hangganan.",
+     "reference": "Quran 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Huwag sadyang patayin ang isang mananampalataya; ito ay may parusang Impiyerno.",
+     "reference": "Quran 4:93"
+    },
+    {
+     "no": 5,
+     "right": "Ituring na sagrado ang buhay, yaman at dangal.",
+     "reference": "Sahih al-Bukhari 1739"
+    },
+    {
+     "no": 6,
+     "right": "Ituring na bawal labagin ang dugo ng isang Muslim.",
+     "reference": "Sahih Muslim 2564a"
+    },
+    {
+     "no": 7,
+     "right": "Huwag ninyong patayin ang inyong mga sarili.",
+     "reference": "Quran 4:29"
+    }
+   ]
+  }
+ ]
+}

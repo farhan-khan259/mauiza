@@ -1,0 +1,6773 @@
+{
+ "language": "fr",
+ "language_name": "French",
+ "title": "Droits que je dois accorder au personnage choisi",
+ "note": "Choisissez un personnage ; rights_to_give énumère ce qu'une personne lui doit, numéroté à partir de 1, chaque droit se terminant par sa référence coranique ou de hadith.",
+ "characters": [
+  {
+   "id": 1,
+   "name": "Allah (Son droit sur les gens)",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Adorez-Le Lui seul.",
+     "reference": "Boukhari 2856; Coran 51:56"
+    },
+    {
+     "no": 2,
+     "right": "N'adorez rien en dehors de Lui.",
+     "reference": "Boukhari 2856"
+    },
+    {
+     "no": 3,
+     "right": "Croyez en Lui, ainsi qu'en Ses anges, Ses livres et Ses messagers.",
+     "reference": "Coran 2:285"
+    },
+    {
+     "no": 4,
+     "right": "Obéissez et soumettez-vous : dites « nous avons entendu et nous obéissons » et demandez Son pardon.",
+     "reference": "Coran 2:285"
+    },
+    {
+     "no": 5,
+     "right": "Protégez-vous et protégez votre famille du Feu.",
+     "reference": "Coran 66:6"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Le prophète Muhammad (paix sur lui)",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Aimez-le plus que vos enfants, vos parents et tous les gens.",
+     "reference": "Boukhari 15"
+    },
+    {
+     "no": 2,
+     "right": "Priez sur lui et adressez-lui des salutations de paix.",
+     "reference": "Coran 33:56"
+    },
+    {
+     "no": 3,
+     "right": "Obéissez-lui ; lui obéir, c'est obéir à Allah.",
+     "reference": "Coran 4:80"
+    },
+    {
+     "no": 4,
+     "right": "Suivez-le si vous aimez Allah.",
+     "reference": "Coran 3:31"
+    },
+    {
+     "no": 5,
+     "right": "Acceptez son jugement dans les litiges et soumettez-vous pleinement, sans résistance.",
+     "reference": "Coran 4:65"
+    },
+    {
+     "no": 6,
+     "right": "Ne vous placez pas avant Allah et Son Messager.",
+     "reference": "Coran 49:1"
+    },
+    {
+     "no": 7,
+     "right": "N'élevez pas la voix au-dessus de la sienne.",
+     "reference": "Coran 49:2"
+    },
+    {
+     "no": 8,
+     "right": "Ne l'offensez pas et ne lui nuisez pas.",
+     "reference": "Coran 33:57; Coran 33:53"
+    },
+    {
+     "no": 9,
+     "right": "Donnez-lui la priorité sur vous-même ; il a plus de droit sur les croyants qu'ils n'en ont sur eux-mêmes.",
+     "reference": "Coran 33:6"
+    },
+    {
+     "no": 10,
+     "right": "Croyez en lui et en ce qui lui a été révélé.",
+     "reference": "Coran 2:285"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Les autres prophètes et messagers",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Croyez en tous les messagers.",
+     "reference": "Coran 2:285"
+    },
+    {
+     "no": 2,
+     "right": "Ne faites aucune distinction entre eux dans la foi.",
+     "reference": "Coran 2:285; Coran 4:152"
+    },
+    {
+     "no": 3,
+     "right": "Ne préférez pas un prophète à un autre d'une manière qui rabaisse les autres.",
+     "reference": "Boukhari 3414"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Le Coran",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Écoutez-le attentivement et restez silencieux lorsqu'il est récité.",
+     "reference": "Coran 7:204"
+    },
+    {
+     "no": 2,
+     "right": "Récitez-le de façon posée et claire.",
+     "reference": "Coran 73:4"
+    },
+    {
+     "no": 3,
+     "right": "Ne le touchez qu'en état de pureté.",
+     "reference": "Coran 56:77-79"
+    },
+    {
+     "no": 4,
+     "right": "Méditez sur ses versets.",
+     "reference": "Coran 38:29"
+    },
+    {
+     "no": 5,
+     "right": "Mettez-le en pratique ; ne le négligez pas.",
+     "reference": "Coran 25:30"
+    },
+    {
+     "no": 6,
+     "right": "Attachez-vous à lui ; Allah élève certaines personnes et en abaisse d'autres par lui.",
+     "reference": "Muslim 817"
+    },
+    {
+     "no": 7,
+     "right": "Suivez le Coran.",
+     "reference": "Coran 6:155"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Les épouses du Prophète",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Traitez-les comme les mères des croyants.",
+     "reference": "Coran 33:6"
+    },
+    {
+     "no": 2,
+     "right": "Ne les épousez pas après le Prophète.",
+     "reference": "Coran 33:53"
+    },
+    {
+     "no": 3,
+     "right": "Ne dérangez pas le Prophète ni sa maisonnée.",
+     "reference": "Coran 33:53"
+    },
+    {
+     "no": 4,
+     "right": "Ne leur demandez quelque chose que de derrière un rideau.",
+     "reference": "Coran 33:53"
+    },
+    {
+     "no": 5,
+     "right": "N'offensez pas le Prophète ni ses épouses.",
+     "reference": "Coran 33:57; Coran 9:61"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Ahl al-Bayt (la famille du Prophète)",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Craignez Allah à leur sujet.",
+     "reference": "Muslim 2408"
+    },
+    {
+     "no": 2,
+     "right": "Attachez-vous au Livre d'Allah et à la famille du Prophète.",
+     "reference": "Muslim 2408"
+    },
+    {
+     "no": 3,
+     "right": "Témoignez-leur de la bienveillance liée à la parenté.",
+     "reference": "Coran 42:23"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Les Compagnons",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne les insultez pas et ne les injuriez pas.",
+     "reference": "Boukhari 3673; Muslim 2540"
+    },
+    {
+     "no": 2,
+     "right": "Aimez les Ansar ; les aimer est un signe de foi et les haïr un signe d'hypocrisie.",
+     "reference": "Boukhari 3783; Muslim 75"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Les savants (oulémas)",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Interrogez-les lorsque vous ne savez pas.",
+     "reference": "Coran 16:43"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Les anges (en général)",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Croyez en eux comme l'un des piliers de la foi.",
+     "reference": "Coran 2:285"
+    },
+    {
+     "no": 2,
+     "right": "N'apportez pas de mauvaises odeurs dans la mosquée, car les anges sont gênés par ce qui gêne les gens.",
+     "reference": "Muslim 564"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Les djinns (croyants)",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "N'utilisez ni os ni crottin pour l'istinja, car ils sont la nourriture et le fourrage des djinns croyants.",
+     "reference": "Muslim 450"
+    },
+    {
+     "no": 2,
+     "right": "Laissez les os pour leur nourriture ; tout os sur lequel le nom d'Allah a été prononcé devient de la viande pour eux.",
+     "reference": "Muslim 450"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Les djinns (incroyants) et les démons",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Méfiez-vous d'Iblis et de ses partisans, qui voient les humains alors que les humains ne les voient pas.",
+     "reference": "Coran 7:27"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Les défunts croyants (âmes)",
+   "group": "A",
+   "group_name": "Allah, le Prophète, le Livre et l'invisible",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Priez pour leur pardon et leur miséricorde.",
+     "reference": "Abou Daoud 3221; Coran 59:10"
+    },
+    {
+     "no": 2,
+     "right": "Accomplissez pour eux la prière funéraire.",
+     "reference": "Muslim 948"
+    },
+    {
+     "no": 3,
+     "right": "Demandez à Allah de les raffermir après l'enterrement.",
+     "reference": "Abou Daoud 3221"
+    },
+    {
+     "no": 4,
+     "right": "Faites une aumône continue dont la récompense leur parvient.",
+     "reference": "Muslim 1631"
+    },
+    {
+     "no": 5,
+     "right": "Diffusez en leur nom un savoir utile.",
+     "reference": "Muslim 1631"
+    },
+    {
+     "no": 6,
+     "right": "Élevez des enfants vertueux qui prient pour eux.",
+     "reference": "Muslim 1631"
+    },
+    {
+     "no": 7,
+     "right": "Faites l'aumône en leur nom.",
+     "reference": "Boukhari 1388; Muslim 1004"
+    },
+    {
+     "no": 8,
+     "right": "Remboursez leurs dettes, car l'âme reste retenue par la dette jusqu'à son paiement.",
+     "reference": "Tirmidhi 1078"
+    },
+    {
+     "no": 9,
+     "right": "Jeûnez pour eux les jours de jeûne qu'ils devaient.",
+     "reference": "Boukhari 1952; Muslim 1147"
+    },
+    {
+     "no": 10,
+     "right": "Accomplissez à leur place un Hajj obligatoire ou promis par vœu.",
+     "reference": "Boukhari 1852"
+    },
+    {
+     "no": 11,
+     "right": "Accomplissez leurs vœux d'obéissance valides.",
+     "reference": "Boukhari 6698; Muslim 1638"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Père",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fais-lui du bien.",
+     "reference": "Coran 4:36; Coran 17:23"
+    },
+    {
+     "no": 2,
+     "right": "Abaisse l'aile de l'humilité devant lui par miséricorde.",
+     "reference": "Coran 17:24"
+    },
+    {
+     "no": 3,
+     "right": "Fais des invocations (dua) pour lui.",
+     "reference": "Coran 17:24"
+    },
+    {
+     "no": 4,
+     "right": "Rends-le heureux et recherche son agrément.",
+     "reference": "Tirmidhi 1899,1900"
+    },
+    {
+     "no": 5,
+     "right": "Dépense pour lui s'il est dans le besoin et que tu en as les moyens.",
+     "reference": "Ibn Majah 2291"
+    },
+    {
+     "no": 6,
+     "right": "Dans sa vieillesse, sois patient avec sa faiblesse.",
+     "reference": "Muslim 2551a; Coran 17:23"
+    },
+    {
+     "no": 7,
+     "right": "Dans sa vieillesse, aide-le dans ses affaires.",
+     "reference": "Muslim 2551a"
+    },
+    {
+     "no": 8,
+     "right": "Dans sa vieillesse, sers-le et prends soin de lui.",
+     "reference": "Muslim 2551a"
+    },
+    {
+     "no": 9,
+     "right": "Obéis-lui dans ce qui est juste.",
+     "reference": "Boukhari 7257; Muslim 1840"
+    },
+    {
+     "no": 10,
+     "right": "Ne lui obéis pas s'il t'ordonne d'associer des partenaires à Allah.",
+     "reference": "Coran 31:15"
+    },
+    {
+     "no": 11,
+     "right": "Continue de l'accompagner avec bonté en ce monde, même dans ce cas.",
+     "reference": "Coran 31:15"
+    },
+    {
+     "no": 12,
+     "right": "Ne lui désobéis pas, car c'est un grand péché.",
+     "reference": "Boukhari 2654; Muslim 87"
+    },
+    {
+     "no": 13,
+     "right": "Après sa mort, fais des invocations (dua) pour lui.",
+     "reference": "Coran 17:24"
+    },
+    {
+     "no": 14,
+     "right": "Après sa mort, demande pardon pour lui.",
+     "reference": "Coran 17:24"
+    },
+    {
+     "no": 15,
+     "right": "Après sa mort, honore ses amis.",
+     "reference": "Muslim 2552b"
+    },
+    {
+     "no": 16,
+     "right": "S'il est non musulman, honore-le et traite-le avec bonté, mais ne lui obéis pas dans la mécréance ou le péché.",
+     "reference": "Coran 31:15"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Mère",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fais-lui du bien et sois-lui reconnaissant(e).",
+     "reference": "Coran 46:15; Coran 31:14"
+    },
+    {
+     "no": 2,
+     "right": "Fais des invocations (dua) pour elle, de son vivant et après sa mort.",
+     "reference": "Coran 17:24"
+    },
+    {
+     "no": 3,
+     "right": "Dans sa vieillesse, sers-la et ne la néglige pas.",
+     "reference": "Muslim 2551"
+    },
+    {
+     "no": 4,
+     "right": "Dans sa vieillesse, sers-la et prends soin d'elle.",
+     "reference": "Muslim 2551"
+    },
+    {
+     "no": 5,
+     "right": "Obéis-lui dans ce qui est juste, mais pas dans le péché.",
+     "reference": "Boukhari 7257; Muslim 1840; Coran 31:15"
+    },
+    {
+     "no": 6,
+     "right": "Même lorsqu'elle ordonne le péché, continue de la traiter avec bonté et douceur dans tes paroles.",
+     "reference": "Coran 31:15"
+    },
+    {
+     "no": 7,
+     "right": "Refuse les demandes pécheresses tout en la traitant bien.",
+     "reference": "Coran 31:15"
+    },
+    {
+     "no": 8,
+     "right": "Si elle est non musulmane, maintiens avec elle la bonté et les liens familiaux.",
+     "reference": "Boukhari 2620; Muslim 1003"
+    },
+    {
+     "no": 9,
+     "right": "Ne lui désobéis pas, car c'est un grand péché.",
+     "reference": "Boukhari 2654; Muslim 87; Boukhari 2408"
+    },
+    {
+     "no": 10,
+     "right": "Donne-lui la priorité dans la bonne compagnie : elle est nommée trois fois avant le père.",
+     "reference": "Boukhari 5971; Muslim 2548"
+    },
+    {
+     "no": 11,
+     "right": "Après sa mort, fais l'aumône en son nom.",
+     "reference": "Boukhari 2756; Muslim 1004"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Grand-père",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Respecte-le comme un aîné ; celui qui n'honore pas les aînés n'est pas des nôtres.",
+     "reference": "Abou Daoud 4943"
+    },
+    {
+     "no": 2,
+     "right": "Maintiens les liens avec lui comme avec un parent.",
+     "reference": "Coran 4:1"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Grand-mère",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maintiens les liens avec elle comme avec une parente.",
+     "reference": "Coran 4:1"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Belle-mère (épouse du père)",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "N'épouse pas les épouses de ton père ; elles te sont interdites.",
+     "reference": "Coran 4:22"
+    },
+    {
+     "no": 2,
+     "right": "Ne dis pas de mal d'elle en son absence.",
+     "reference": "Coran 49:12"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Père de lait (père nourricier)",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "N'épouse pas ses filles ; le mariage avec elles est interdit par l'allaitement.",
+     "reference": "Boukhari 2645; Muslim 1444; Coran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Il est ton mahram par l'allaitement ; ne l'épouse pas.",
+     "reference": "Muslim 1445"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Parents non musulmans",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Garde avec eux une compagnie bienveillante en ce monde.",
+     "reference": "Coran 31:15"
+    },
+    {
+     "no": 2,
+     "right": "Ne leur obéis pas s'ils ordonnent le shirk ou le péché.",
+     "reference": "Coran 29:8; Coran 31:15"
+    },
+    {
+     "no": 3,
+     "right": "Rends-leur visite et maintiens les liens avec eux.",
+     "reference": "Boukhari 2620; Muslim 1003"
+    },
+    {
+     "no": 4,
+     "right": "Obéis-leur seulement dans ce qui est juste.",
+     "reference": "Boukhari 7257; Muslim 1840"
+    },
+    {
+     "no": 5,
+     "right": "Ne demande pas pardon pour eux après leur mort s'ils sont morts dans la mécréance.",
+     "reference": "Coran 9:113"
+    },
+    {
+     "no": 6,
+     "right": "Invite-les à l'islam avec douceur.",
+     "reference": "Boukhari 2937; Coran 16:125"
+    },
+    {
+     "no": 7,
+     "right": "Prie pour leur guidance.",
+     "reference": "Boukhari 2937; Coran 16:125"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Parent âgé pris en charge",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne leur dis pas un mot d'impatience et ne les gronde pas.",
+     "reference": "Coran 17:23"
+    },
+    {
+     "no": 2,
+     "right": "Parle-leur avec des paroles respectueuses.",
+     "reference": "Coran 17:23"
+    },
+    {
+     "no": 3,
+     "right": "Abaisse devant eux l'aile de l'humilité avec miséricorde.",
+     "reference": "Coran 17:24"
+    },
+    {
+     "no": 4,
+     "right": "Prie pour qu'ils reçoivent la miséricorde.",
+     "reference": "Coran 17:24"
+    },
+    {
+     "no": 5,
+     "right": "Donne à la mère le premier droit à une bonne compagnie, puis encore la mère, puis encore la mère, puis le père.",
+     "reference": "Boukhari 5971; Muslim 2548"
+    },
+    {
+     "no": 6,
+     "right": "Sers-les et efforce-toi de répondre à leurs besoins ; cela passe avant le jihad surérogatoire.",
+     "reference": "Boukhari 3004; Muslim 2549"
+    },
+    {
+     "no": 7,
+     "right": "Honore-les ; honorer ses parents compte parmi les actes les plus aimés après la prière à son heure.",
+     "reference": "Boukhari 527; Muslim 85"
+    },
+    {
+     "no": 8,
+     "right": "Sois reconnaissant envers eux.",
+     "reference": "Coran 31:14"
+    },
+    {
+     "no": 9,
+     "right": "Subviens à leurs besoins quand ils en ont besoin et que tu en as les moyens.",
+     "reference": "Coran 2:215"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Fils",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protège-les du Feu et réponds d'eux comme un berger de son troupeau.",
+     "reference": "Boukhari 7138; Muslim 1829; Coran 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Choisis un conjoint vertueux, afin de protéger tes futurs enfants.",
+     "reference": "Boukhari 5090; Muslim 1466"
+    },
+    {
+     "no": 3,
+     "right": "Attribue correctement l'enfant à son père.",
+     "reference": "Coran 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Donne-lui un beau nom permis.",
+     "reference": "Muslim 2132"
+    },
+    {
+     "no": 5,
+     "right": "Allaite l'enfant jusqu'à deux ans.",
+     "reference": "Coran 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Assure une nourriture saine, des soins et l'allaitement.",
+     "reference": "Coran 2:233"
+    },
+    {
+     "no": 7,
+     "right": "Assure une pension raisonnable.",
+     "reference": "Boukhari 5364; Muslim 1714"
+    },
+    {
+     "no": 8,
+     "right": "Montre de la miséricorde et de l'affection envers les enfants, par exemple en les embrassant.",
+     "reference": "Boukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 9,
+     "right": "Sois miséricordieux et doux avec les enfants, pas dur.",
+     "reference": "Boukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 10,
+     "right": "Élève-les sur le Tawhid et apprends-leur à prier.",
+     "reference": "Boukhari 1358; Abou Daoud 495; Coran 31:13"
+    },
+    {
+     "no": 11,
+     "right": "Sois juste entre les enfants dans les cadeaux et le traitement.",
+     "reference": "Boukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 12,
+     "right": "Fais des invocations (dua) pour leur guidance.",
+     "reference": "Coran 25:74"
+    },
+    {
+     "no": 13,
+     "right": "Ne les maudis jamais dans la colère.",
+     "reference": "Muslim 3009"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Fille",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protège-les du Feu et réponds d'eux comme un berger de son troupeau.",
+     "reference": "Boukhari 7138; Muslim 1829; Coran 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Choisis un conjoint vertueux, afin de protéger tes futurs enfants.",
+     "reference": "Boukhari 5090; Muslim 1466"
+    },
+    {
+     "no": 3,
+     "right": "Attribue correctement l'enfant à son père.",
+     "reference": "Coran 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Donne-lui un beau nom permis.",
+     "reference": "Muslim 2132"
+    },
+    {
+     "no": 5,
+     "right": "Allaite l'enfant jusqu'à deux ans.",
+     "reference": "Coran 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Assure une nourriture saine, des soins et l'allaitement.",
+     "reference": "Coran 2:233"
+    },
+    {
+     "no": 7,
+     "right": "Assure une pension raisonnable.",
+     "reference": "Boukhari 5364; Muslim 1714"
+    },
+    {
+     "no": 8,
+     "right": "Montre de la miséricorde et de l'affection envers les enfants, par exemple en les embrassant.",
+     "reference": "Boukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 9,
+     "right": "Sois miséricordieux et doux avec les enfants, pas dur.",
+     "reference": "Boukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 10,
+     "right": "Élève-les sur le Tawhid et apprends-leur à prier.",
+     "reference": "Boukhari 1358; Abou Daoud 495; Coran 31:13"
+    },
+    {
+     "no": 11,
+     "right": "Sois juste entre les enfants dans les cadeaux et le traitement.",
+     "reference": "Boukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 12,
+     "right": "Fais des invocations (dua) pour leur guidance.",
+     "reference": "Coran 25:74"
+    },
+    {
+     "no": 13,
+     "right": "Ne les maudis jamais dans la colère.",
+     "reference": "Muslim 3009"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Enfant à naître",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne tue pas les enfants par crainte de la pauvreté.",
+     "reference": "Coran 6:151; Coran 17:31"
+    },
+    {
+     "no": 2,
+     "right": "Reporte la peine d'une femme enceinte jusqu'à ce qu'elle accouche et sèvre l'enfant.",
+     "reference": "Muslim 1695"
+    },
+    {
+     "no": 3,
+     "right": "Assure l'entretien d'une femme divorcée enceinte jusqu'à l'accouchement.",
+     "reference": "Coran 65:6"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Nouveau-né",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fais le tahnik : frotte-lui la bouche avec une datte mâchée.",
+     "reference": "Boukhari 5467; Muslim 2145"
+    },
+    {
+     "no": 2,
+     "right": "Donne-lui son nom le septième jour.",
+     "reference": "Abou Daoud 2838; Tirmidhi 1522; Nasa'i 4220"
+    },
+    {
+     "no": 3,
+     "right": "Accomplis son aqiqah, car chaque enfant en est le gage.",
+     "reference": "Abou Daoud 2838; Tirmidhi 1522; Nasa'i 4220"
+    },
+    {
+     "no": 4,
+     "right": "Circoncis l'enfant de sexe masculin ; cela fait partie des pratiques de la fitra.",
+     "reference": "Boukhari 5889; Muslim 257"
+    },
+    {
+     "no": 5,
+     "right": "Assume la responsabilité de son éducation, comme un berger de son troupeau.",
+     "reference": "Boukhari 893; Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Place-le sous la protection d'Allah.",
+     "reference": "Boukhari 3371"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Nourrisson allaité",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Laisse-le être allaité pendant deux années complètes si l'allaitement doit être mené à terme.",
+     "reference": "Coran 2:233"
+    },
+    {
+     "no": 2,
+     "right": "Fournis à la mère allaitante sa nourriture et ses vêtements de façon équitable.",
+     "reference": "Coran 2:233"
+    },
+    {
+     "no": 3,
+     "right": "Si la mère est divorcée, donne-lui un salaire pour l'allaitement.",
+     "reference": "Coran 65:6"
+    },
+    {
+     "no": 4,
+     "right": "Consultez-vous mutuellement et mettez-vous d'accord sur le sevrage.",
+     "reference": "Coran 2:233"
+    },
+    {
+     "no": 5,
+     "right": "Engage une autre nourrice si la mère ne peut pas allaiter.",
+     "reference": "Coran 65:6"
+    },
+    {
+     "no": 6,
+     "right": "Ne sois pas avare : assure une pension raisonnable lorsque la mère la demande.",
+     "reference": "Boukhari 5364; Muslim 1714"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Tout-petit / jeune enfant",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Montre-lui de la miséricorde, de l'affection et embrasse-le.",
+     "reference": "Boukhari 5997"
+    },
+    {
+     "no": 2,
+     "right": "Traite-le avec la tendresse qu'une mère montre à son enfant.",
+     "reference": "Boukhari 5999"
+    },
+    {
+     "no": 3,
+     "right": "Allaite-le jusqu'à deux années complètes lorsque tu souhaites mener l'allaitement à terme.",
+     "reference": "Coran 2:233; Coran 46:15"
+    },
+    {
+     "no": 4,
+     "right": "Fournis sa nourriture et ses vêtements dans une juste mesure.",
+     "reference": "Coran 2:233; Coran 65:7"
+    },
+    {
+     "no": 5,
+     "right": "Élève-le dans la religion naturelle et ne l'en détourne pas.",
+     "reference": "Boukhari 1385; Boukhari 1358"
+    },
+    {
+     "no": 6,
+     "right": "Protège-le du Feu par l'éducation et la guidance.",
+     "reference": "Coran 66:6"
+    },
+    {
+     "no": 7,
+     "right": "Fais-lui l'aqiqah le septième jour.",
+     "reference": "Boukhari 5472; Abou Daoud 2838"
+    },
+    {
+     "no": 8,
+     "right": "Donne-lui un beau nom le septième jour.",
+     "reference": "Abou Daoud 2838"
+    },
+    {
+     "no": 9,
+     "right": "Traite-le à égalité avec ses frères et sœurs dans les cadeaux et l'affection.",
+     "reference": "Boukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 10,
+     "right": "Sois patient lorsqu'il te mouille et nettoie calmement.",
+     "reference": "Boukhari 6002"
+    },
+    {
+     "no": 11,
+     "right": "Porte-le.",
+     "reference": "Boukhari 516; Muslim 543"
+    },
+    {
+     "no": 12,
+     "right": "Ne le maudis pas.",
+     "reference": "Muslim 3009"
+    },
+    {
+     "no": 13,
+     "right": "Permets-lui de jouer.",
+     "reference": "Boukhari 6130"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Enfant d'âge scolaire",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ordonne-lui de prier à l'âge de sept ans.",
+     "reference": "Abou Daoud 495"
+    },
+    {
+     "no": 2,
+     "right": "Sépare son lit de ceux de ses frères et sœurs à l'âge de dix ans.",
+     "reference": "Abou Daoud 495"
+    },
+    {
+     "no": 3,
+     "right": "Corrige-le s'il néglige la prière à l'âge de dix ans.",
+     "reference": "Abou Daoud 495"
+    },
+    {
+     "no": 4,
+     "right": "Protège-le du Feu par l'enseignement et l'éducation.",
+     "reference": "Coran 66:6"
+    },
+    {
+     "no": 5,
+     "right": "Guide-le, car un berger est responsable de son troupeau.",
+     "reference": "Boukhari 893; Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Ordonne à ta famille de prier et reste toi-même constant dans la prière.",
+     "reference": "Coran 20:132"
+    },
+    {
+     "no": 7,
+     "right": "Enseigne-lui le tawhid.",
+     "reference": "Coran 31:13-19"
+    },
+    {
+     "no": 8,
+     "right": "Enseigne-lui la bonne conduite et le respect.",
+     "reference": "Coran 31:13-19"
+    },
+    {
+     "no": 9,
+     "right": "Enseigne-lui le savoir, car le rechercher est un devoir.",
+     "reference": "Ibn Majah 224"
+    },
+    {
+     "no": 10,
+     "right": "Enseigne-lui avec bienveillance les bonnes manières à table, par exemple manger de la main droite et ce qui est près de soi.",
+     "reference": "Boukhari 5376; Muslim 2022"
+    },
+    {
+     "no": 11,
+     "right": "Traite-le avec bonté et patience.",
+     "reference": "Boukhari 6038; Muslim 2309"
+    },
+    {
+     "no": 12,
+     "right": "Salue-le par le salam.",
+     "reference": "Boukhari 6247; Muslim 2168"
+    },
+    {
+     "no": 13,
+     "right": "Ne le frappe pas au visage.",
+     "reference": "Muslim 2612"
+    },
+    {
+     "no": 14,
+     "right": "Habitue-le progressivement au jeûne à un niveau qu'il peut supporter.",
+     "reference": "Boukhari 1960; Muslim 1136"
+    },
+    {
+     "no": 15,
+     "right": "Traite-le à égalité avec ses frères et sœurs.",
+     "reference": "Boukhari 2587; Muslim 1623"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Adolescent / jeune",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Guide-le dans la foi et protège-le du Feu.",
+     "reference": "Coran 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Enseigne-lui le tawhid et la bonne conduite avec douceur.",
+     "reference": "Coran 31:13; Coran 31:17-19"
+    },
+    {
+     "no": 3,
+     "right": "Ordonne-lui de prier et aide-le à y persévérer.",
+     "reference": "Coran 20:132"
+    },
+    {
+     "no": 4,
+     "right": "Agis avec lui en douceur.",
+     "reference": "Coran 3:159"
+    },
+    {
+     "no": 5,
+     "right": "Consulte-le.",
+     "reference": "Coran 3:159"
+    },
+    {
+     "no": 6,
+     "right": "Écoute son avis.",
+     "reference": "Coran 37:102"
+    },
+    {
+     "no": 7,
+     "right": "Mets-le en garde contre des rêves ou des risques nuisibles, sans soupçon.",
+     "reference": "Coran 12:5"
+    },
+    {
+     "no": 8,
+     "right": "Reconnais-le et respecte-le comme un jeune croyant.",
+     "reference": "Coran 18:13"
+    },
+    {
+     "no": 9,
+     "right": "Encourage son adoration dans la jeunesse, qui vaut l'ombre au Jour du Jugement.",
+     "reference": "Boukhari 660"
+    },
+    {
+     "no": 10,
+     "right": "Apprends-lui à préserver les limites d'Allah afin qu'Allah le préserve.",
+     "reference": "Tirmidhi 2516"
+    },
+    {
+     "no": 11,
+     "right": "Respecte son intimité ; demande la permission d'entrer.",
+     "reference": "Coran 24:58-59"
+    },
+    {
+     "no": 12,
+     "right": "Ne l'espionne pas et ne le soupçonne pas sans raison.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 13,
+     "right": "Fais attention à ses amis, car un homme suit la religion de son ami.",
+     "reference": "Abou Daoud 4833; Tirmidhi 2378"
+    },
+    {
+     "no": 14,
+     "right": "Traite-le avec justice parmi ses frères et sœurs.",
+     "reference": "Boukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 15,
+     "right": "Ne le maudis pas dans la colère.",
+     "reference": "Muslim 3009"
+    },
+    {
+     "no": 16,
+     "right": "Conseille-le et aide-le à se marier lorsqu'il en a les moyens.",
+     "reference": "Boukhari 5066; Muslim 1400"
+    },
+    {
+     "no": 17,
+     "right": "Ne les force pas au mariage ; recherche leur consentement.",
+     "reference": "Boukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 18,
+     "right": "Donne-lui une vraie responsabilité.",
+     "reference": "Boukhari 4469"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Enfant adopté",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Laisse-le garder le nom et la lignée de son vrai père ; appelle-le par le nom de son père.",
+     "reference": "Boukhari 4782; Coran 33:5"
+    },
+    {
+     "no": 2,
+     "right": "Ne le traite pas, aux yeux de la loi, comme un vrai fils ; l'adoption ne crée pas de filiation.",
+     "reference": "Coran 33:4"
+    },
+    {
+     "no": 3,
+     "right": "Si son père est inconnu, traite-le comme un frère en religion et un protégé.",
+     "reference": "Coran 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Ne l'attribue pas faussement à quelqu'un qui n'est pas son père.",
+     "reference": "Boukhari 6766; Muslim 63"
+    },
+    {
+     "no": 5,
+     "right": "Montre-lui de la bonté et de l'attention.",
+     "reference": "Boukhari 5304"
+    },
+    {
+     "no": 6,
+     "right": "Donne-lui un don volontaire ou un legs à la place d'un héritage.",
+     "reference": "Coran 33:6"
+    },
+    {
+     "no": 7,
+     "right": "Observe le hijab avec lui comme avec les autres personnes, car l'adoption ne le rend pas mahram.",
+     "reference": "Boukhari 5088; Muslim 1453"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "name": "Enfant abandonné (trouvé)",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sauve sa vie ; sauver une vie, c'est comme sauver toute l'humanité.",
+     "reference": "Coran 5:32"
+    },
+    {
+     "no": 2,
+     "right": "Aide-le de ton mieux, car s'entraider dans le bien est un devoir.",
+     "reference": "Coran 5:2"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Enfant né hors mariage",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne lui fais pas porter le péché de ses parents.",
+     "reference": "Coran 6:164; Coran 17:15"
+    },
+    {
+     "no": 2,
+     "right": "Ne lui reproche pas l'acte d'un autre.",
+     "reference": "Coran 35:18; Coran 53:38"
+    },
+    {
+     "no": 3,
+     "right": "Traite-le comme né sur la religion naturelle.",
+     "reference": "Boukhari 1385; Muslim 2658"
+    },
+    {
+     "no": 4,
+     "right": "Ne te moque pas de lui et ne l'insulte pas par des surnoms.",
+     "reference": "Coran 49:11"
+    },
+    {
+     "no": 5,
+     "right": "Préserve son droit à la vie et à l'allaitement.",
+     "reference": "Muslim 1695"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Orphelin (de père)",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protège ses biens et ne les consomme pas injustement.",
+     "reference": "Coran 4:10; Coran 4:2; Coran 6:152; Coran 17:34"
+    },
+    {
+     "no": 2,
+     "right": "Ne l'opprime pas et ne le chasse pas.",
+     "reference": "Coran 93:9; Coran 107:1-2"
+    },
+    {
+     "no": 3,
+     "right": "Parle-lui avec bonté.",
+     "reference": "Coran 4:8"
+    },
+    {
+     "no": 4,
+     "right": "Honore l'orphelin et sois bienveillant envers lui.",
+     "reference": "Coran 89:17"
+    },
+    {
+     "no": 5,
+     "right": "Gère ses affaires pour son bien.",
+     "reference": "Coran 2:220"
+    },
+    {
+     "no": 6,
+     "right": "Montre-lui de la bonté, avec les parents et les proches.",
+     "reference": "Coran 2:83; Coran 4:36"
+    },
+    {
+     "no": 7,
+     "right": "Nourris-le même quand la nourriture est chère.",
+     "reference": "Coran 76:8"
+    },
+    {
+     "no": 8,
+     "right": "Prends-le en charge.",
+     "reference": "Boukhari 5304; Boukhari 6005"
+    },
+    {
+     "no": 9,
+     "right": "Ne consomme pas ses biens ; c'est l'un des péchés destructeurs.",
+     "reference": "Boukhari 2766; Muslim 89"
+    },
+    {
+     "no": 10,
+     "right": "Ne laisse pas ses biens à un tuteur faible ou inapte.",
+     "reference": "Muslim 1826"
+    },
+    {
+     "no": 11,
+     "right": "Cesse de le traiter comme un orphelin après la puberté.",
+     "reference": "Abou Daoud 2873"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Tuteur de l'orphelin",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Permets à un tuteur pauvre de prélever un montant raisonnable.",
+     "reference": "Coran 4:6"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "name": "Enfant en situation de handicap",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne le blâme pas et ne lui impose pas un fardeau qu'il ne peut porter ; il n'y a pas de blâme sur l'aveugle, le boiteux ou le malade.",
+     "reference": "Coran 24:61; Coran 48:17"
+    },
+    {
+     "no": 2,
+     "right": "Ne fronce pas les sourcils devant lui et ne le repousse pas.",
+     "reference": "Coran 80:1-10"
+    },
+    {
+     "no": 3,
+     "right": "Considère-le comme égal en valeur ; Allah regarde les cœurs et les actes, non les corps.",
+     "reference": "Muslim 2564"
+    },
+    {
+     "no": 4,
+     "right": "Sois miséricordieux envers lui, car celui qui n'est pas miséricordieux ne recevra pas de miséricorde.",
+     "reference": "Boukhari 5997"
+    },
+    {
+     "no": 5,
+     "right": "Traite-le avec bonté et ne te moque pas de lui, car la moquerie est interdite.",
+     "reference": "Coran 49:11"
+    },
+    {
+     "no": 6,
+     "right": "Dispense-le des obligations qu'il ne peut pas accomplir.",
+     "reference": "Coran 9:91"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "name": "Enfant en zone de guerre",
+   "group": "B",
+   "group_name": "Parents, grands-parents, enfants",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne le tue pas.",
+     "reference": "Boukhari 3014; Muslim 1744"
+    },
+    {
+     "no": 2,
+     "right": "Ne le tue pas au combat ; respecte les limites du combat.",
+     "reference": "Coran 2:190"
+    },
+    {
+     "no": 3,
+     "right": "Protège-le, car ôter une vie injustement est interdit.",
+     "reference": "Coran 6:151; Coran 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Ne le sépare pas de sa mère s'il est capturé.",
+     "reference": "Tirmidhi 1566"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Mari",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne refuse pas l'intimité sans excuse légale, de santé ou liée à un préjudice.",
+     "reference": "Boukhari 5193"
+    },
+    {
+     "no": 2,
+     "right": "Ne fais pas de jeûne surérogatoire en sa présence sans sa permission.",
+     "reference": "Boukhari 5195; Muslim 1026"
+    },
+    {
+     "no": 3,
+     "right": "Ne fais entrer chez lui personne qu'il refuse raisonnablement sans sa permission.",
+     "reference": "Boukhari 5195; Muslim 1026"
+    },
+    {
+     "no": 4,
+     "right": "Garde sa maison et ses biens, car tu en es responsable.",
+     "reference": "Boukhari 5200; Muslim 1829"
+    },
+    {
+     "no": 5,
+     "right": "Préserve la maison et les biens du mari comme un dépôt de confiance.",
+     "reference": "Boukhari 5200; Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Prends soin des enfants avec honneur.",
+     "reference": "Boukhari 5200; Muslim 1829"
+    },
+    {
+     "no": 7,
+     "right": "Traite ton conjoint avec bonté, même lorsque quelque chose en lui te déplaît.",
+     "reference": "Coran 4:19"
+    },
+    {
+     "no": 8,
+     "right": "Ne divulgue pas à autrui les intimités privées du mariage.",
+     "reference": "Muslim 1437"
+    },
+    {
+     "no": 9,
+     "right": "Lorsqu'un différend devient grave, cherche un conciliateur digne de confiance ; deux arbitres, un de chaque famille.",
+     "reference": "Coran 4:35"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Épouse",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Verse-lui sa mahr ; c'est son droit exclusif, et ne la prends pas sans son consentement sincère.",
+     "reference": "Coran 4:4"
+    },
+    {
+     "no": 2,
+     "right": "Assure-lui nourriture, vêtements, logement et besoins essentiels avec honneur.",
+     "reference": "Muslim 1218; Coran 65:7; Coran 65:6"
+    },
+    {
+     "no": 3,
+     "right": "Subviens à ses besoins de façon raisonnable, sans extravagance ni avarice.",
+     "reference": "Boukhari 5364; Muslim 1714"
+    },
+    {
+     "no": 4,
+     "right": "Nourris-la quand tu manges et habille-la quand tu t'habilles.",
+     "reference": "Abou Daoud 2142"
+    },
+    {
+     "no": 5,
+     "right": "Ne la frappe pas au visage.",
+     "reference": "Abou Daoud 2142"
+    },
+    {
+     "no": 6,
+     "right": "Ne l'insulte pas.",
+     "reference": "Abou Daoud 2142"
+    },
+    {
+     "no": 7,
+     "right": "Ne l'abandonne qu'à l'intérieur de la maison.",
+     "reference": "Abou Daoud 2142"
+    },
+    {
+     "no": 8,
+     "right": "Ne néglige pas ses droits par un excès d'adoration surérogatoire.",
+     "reference": "Boukhari 5199"
+    },
+    {
+     "no": 9,
+     "right": "Ne lui fais pas de mal.",
+     "reference": "Coran 65:6; Coran 2:231"
+    },
+    {
+     "no": 10,
+     "right": "Aide ta famille à accomplir la prière et à apprendre ce qu'elle doit savoir.",
+     "reference": "Coran 66:6"
+    },
+    {
+     "no": 11,
+     "right": "Si tu as plus d'une épouse, sois juste entre elles.",
+     "reference": "Abou Daoud 2133"
+    },
+    {
+     "no": 12,
+     "right": "Participe aux tâches ménagères.",
+     "reference": "Boukhari 676"
+    },
+    {
+     "no": 13,
+     "right": "Traite-la équitablement et avec bonté, même lorsque quelque chose en elle te déplaît.",
+     "reference": "Coran 4:19"
+    },
+    {
+     "no": 14,
+     "right": "Ne divulgue pas à autrui les intimités privées du mariage.",
+     "reference": "Muslim 1437"
+    },
+    {
+     "no": 15,
+     "right": "Lorsqu'un différend devient grave, cherche un conciliateur digne de confiance ; deux arbitres, un de chaque famille.",
+     "reference": "Coran 4:35"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "name": "Deuxième, troisième, quatrième épouse",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Traite toutes tes épouses avec la même justice, sinon n'en épouse qu'une.",
+     "reference": "Coran 4:3"
+    },
+    {
+     "no": 2,
+     "right": "Ne la laisse pas comme en suspens lorsque tu ne peux pas être pleinement juste dans les sentiments.",
+     "reference": "Coran 4:129"
+    },
+    {
+     "no": 3,
+     "right": "Ne favorise pas une épouse au détriment d'une autre.",
+     "reference": "Abou Daoud 2133"
+    },
+    {
+     "no": 4,
+     "right": "Accorde-lui une part égale des nuits.",
+     "reference": "Abou Daoud 2135"
+    },
+    {
+     "no": 5,
+     "right": "Assure-lui nourriture et vêtements de façon convenable.",
+     "reference": "Muslim 1218; Coran 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Vis avec elle avec bonté.",
+     "reference": "Coran 4:19"
+    },
+    {
+     "no": 7,
+     "right": "Laisse-la arranger les choses par accord et renoncer à son jour si elle le souhaite.",
+     "reference": "Boukhari 5212; Coran 4:128"
+    },
+    {
+     "no": 8,
+     "right": "Traite-la équitablement en voyage en tirant au sort.",
+     "reference": "Boukhari 2593; Muslim 2445"
+    },
+    {
+     "no": 9,
+     "right": "Accorde à une nouvelle mariée ses nuits supplémentaires, puis reviens à une rotation égale.",
+     "reference": "Boukhari 5213; Muslim 1461"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "name": "Fiancé / fiancée",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne fais pas de demande en mariage sur leurs fiançailles jusqu'à leur fin ou jusqu'à ce que la permission soit donnée.",
+     "reference": "Boukhari 5142"
+    },
+    {
+     "no": 2,
+     "right": "Ne fais pas de demande ouverte pendant la période d'attente ; utilise seulement des allusions indirectes.",
+     "reference": "Coran 2:235"
+    },
+    {
+     "no": 3,
+     "right": "Agis honnêtement avec eux ; celui qui trompe n'est pas des nôtres.",
+     "reference": "Muslim 101"
+    },
+    {
+     "no": 4,
+     "right": "Donne un conseil honnête au sujet du prétendant.",
+     "reference": "Muslim 1480"
+    },
+    {
+     "no": 5,
+     "right": "Laisse-les se regarder avant le mariage, dans certaines limites.",
+     "reference": "Abou Daoud 2082; Tirmidhi 1087"
+    },
+    {
+     "no": 6,
+     "right": "Ne les regarde autrement que les yeux baissés.",
+     "reference": "Coran 24:30"
+    },
+    {
+     "no": 7,
+     "right": "Ne reste pas seul avec elle avant le contrat.",
+     "reference": "Boukhari 5233; Muslim 1341"
+    },
+    {
+     "no": 8,
+     "right": "Demande son consentement ; ne la force pas.",
+     "reference": "Boukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 9,
+     "right": "Implique son wali.",
+     "reference": "Abou Daoud 2085; Tirmidhi 1101; Ibn Majah 1881"
+    },
+    {
+     "no": 10,
+     "right": "Donne la dot en cadeau.",
+     "reference": "Coran 4:4"
+    },
+    {
+     "no": 11,
+     "right": "Tiens tes promesses envers eux.",
+     "reference": "Coran 5:1; Coran 17:34"
+    },
+    {
+     "no": 12,
+     "right": "Conseille-leur de faire la prière istikhara.",
+     "reference": "Boukhari 1166"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Mariée",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Demande son consentement à une femme déjà mariée auparavant avant le mariage.",
+     "reference": "Boukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 2,
+     "right": "Demande la permission d'une vierge avant le mariage.",
+     "reference": "Boukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 3,
+     "right": "Considère le silence d'une vierge comme son consentement.",
+     "reference": "Boukhari 5136"
+    },
+    {
+     "no": 4,
+     "right": "Assure-lui un wali, car le mariage en exige un pour sa validité.",
+     "reference": "Abou Daoud 2085; Tirmidhi 1101; Ibn Majah 1881"
+    },
+    {
+     "no": 5,
+     "right": "S'il n'existe aucun wali éligible, laisse le dirigeant ou le juge faire office de wali.",
+     "reference": "Abou Daoud 2083; Tirmidhi 1102; Ibn Majah 1879"
+    },
+    {
+     "no": 6,
+     "right": "Ne bloque pas sans motif valable un homme convenable qu'elle accepte.",
+     "reference": "Coran 2:232"
+    },
+    {
+     "no": 7,
+     "right": "Donne-lui la mahr ; elle est à elle seule et doit être donnée de bon gré.",
+     "reference": "Coran 4:4"
+    },
+    {
+     "no": 8,
+     "right": "Ne prends rien de sa mahr sans son consentement libre et volontaire.",
+     "reference": "Coran 4:4; Coran 4:20"
+    },
+    {
+     "no": 9,
+     "right": "Si aucune mahr n'a été fixée, donne-lui une mahr comparable à celle des femmes de sa famille.",
+     "reference": "Abou Daoud 2114; Tirmidhi 1145; Nasa'i 3354"
+    },
+    {
+     "no": 10,
+     "right": "Si tu la divorces avant la consommation sans mahr fixée, donne-lui un présent équitable.",
+     "reference": "Coran 2:236"
+    },
+    {
+     "no": 11,
+     "right": "Si tu la divorces avant la consommation avec une mahr fixée, donne-lui-en la moitié.",
+     "reference": "Coran 2:237"
+    },
+    {
+     "no": 12,
+     "right": "Respecte les conditions valides convenues dans le contrat.",
+     "reference": "Boukhari 2721; Muslim 1418"
+    },
+    {
+     "no": 13,
+     "right": "Honore le mariage comme un pacte solennel et traite-la avec bonté.",
+     "reference": "Coran 4:21; Coran 4:19"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "name": "Femme divorcée",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Procède au divorce avec honneur ; ne l'utilise jamais pour lui nuire.",
+     "reference": "Coran 2:231"
+    },
+    {
+     "no": 2,
+     "right": "Ne la chasse pas du foyer conjugal pendant une iddah révocable.",
+     "reference": "Coran 65:1"
+    },
+    {
+     "no": 3,
+     "right": "Assure-lui le logement pendant une iddah révocable ; subviens à ses besoins si elle est enceinte.",
+     "reference": "Coran 65:6; Coran 2:233"
+    },
+    {
+     "no": 4,
+     "right": "Si elle est enceinte, assure-lui pension et logement jusqu'à l'accouchement.",
+     "reference": "Coran 65:6"
+    },
+    {
+     "no": 5,
+     "right": "Après la consommation, verse la mahr convenue en totalité.",
+     "reference": "Coran 4:20; Coran 2:229"
+    },
+    {
+     "no": 6,
+     "right": "Si tu la divorces avant la consommation avec une mahr fixée, donne-lui-en la moitié.",
+     "reference": "Coran 2:237"
+    },
+    {
+     "no": 7,
+     "right": "Donne-lui un présent de divorce.",
+     "reference": "Coran 2:241; Coran 2:236"
+    },
+    {
+     "no": 8,
+     "right": "Laisse-lui son propre argent, son salaire et ses biens.",
+     "reference": "Coran 4:32"
+    },
+    {
+     "no": 9,
+     "right": "Ne reprends pas ce que tu lui as donné, sauf en cas de khul' avec son accord.",
+     "reference": "Coran 4:20; Coran 2:229"
+    },
+    {
+     "no": 10,
+     "right": "Ne la reprends que pour la réconciliation, non pour lui nuire.",
+     "reference": "Coran 2:228; Coran 2:231"
+    },
+    {
+     "no": 11,
+     "right": "Après son iddah, ne l'empêche pas de se remarier.",
+     "reference": "Coran 2:232"
+    },
+    {
+     "no": 12,
+     "right": "Verse une pension équitable pour la mère allaitante et l'enfant ; ne nuis à aucun des deux à cause de l'enfant.",
+     "reference": "Coran 2:233"
+    },
+    {
+     "no": 13,
+     "right": "Sépare-toi avec bonté ; ne lui nuis pas et ne l'opprime pas.",
+     "reference": "Coran 2:229"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "name": "Mari divorcé",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Qu'il reprenne son épouse pendant une iddah révocable sans nouveau contrat.",
+     "reference": "Coran 2:228"
+    },
+    {
+     "no": 2,
+     "right": "Qu'il la reprenne ou la laisse partir avec bonté.",
+     "reference": "Coran 65:2; Coran 2:229"
+    },
+    {
+     "no": 3,
+     "right": "Ne nuis pas au père à cause de son enfant ; décidez du sevrage et des soins par consultation mutuelle.",
+     "reference": "Coran 2:233"
+    },
+    {
+     "no": 4,
+     "right": "Qu'il épouse une autre femme (jusqu'à quatre, avec justice), mais pas des femmes qui lui sont interdites.",
+     "reference": "Coran 4:3; Coran 4:23"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "name": "Veuve",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Qu'elle reste dans la maison où elle vivait à la mort de son mari jusqu'à la fin de l'iddah.",
+     "reference": "Abou Daoud 2300; Tirmidhi 1204; Nasa'i 3529"
+    },
+    {
+     "no": 2,
+     "right": "Donne-lui un huitième s'il a laissé des enfants, un quart s'il n'en a pas laissé.",
+     "reference": "Coran 4:12"
+    },
+    {
+     "no": 3,
+     "right": "Paie les dettes de la succession, y compris toute mahr impayée, avant de partager l'héritage.",
+     "reference": "Coran 4:12"
+    },
+    {
+     "no": 4,
+     "right": "S'il est mort avant la consommation sans mahr fixée, donne-lui une mahr comparable.",
+     "reference": "Abou Daoud 2114; Tirmidhi 1145; Nasa'i 3354"
+    },
+    {
+     "no": 5,
+     "right": "S'il est mort avant la consommation sans mahr fixée, laisse-la hériter.",
+     "reference": "Abou Daoud 2114; Tirmidhi 1145; Nasa'i 3354"
+    },
+    {
+     "no": 6,
+     "right": "Ne la presse pas de rendre une partie de ce que tu lui as donné, comme sa mahr.",
+     "reference": "Coran 4:19"
+    },
+    {
+     "no": 7,
+     "right": "Ne la reçois pas en héritage comme un bien et ne l'empêche pas de se marier.",
+     "reference": "Coran 4:19"
+    },
+    {
+     "no": 8,
+     "right": "Après l'iddah, laisse-la épouser qui elle souhaite.",
+     "reference": "Coran 2:234"
+    },
+    {
+     "no": 9,
+     "right": "Ne lui fais qu'une demande indirecte pendant l'iddah, jamais une demande explicite.",
+     "reference": "Coran 2:235"
+    },
+    {
+     "no": 10,
+     "right": "Laisse un testament lui assurant une année de subsistance et de logement, si elle part de son plein gré ; point abrogé / divergent (mansukh/ikhtilaf).",
+     "reference": "Coran 2:240"
+    },
+    {
+     "no": 11,
+     "right": "Efforce-toi de soutenir les veuves ; ceux qui le font sont comme ceux qui s'efforcent dans la voie d'Allah.",
+     "reference": "Boukhari 5353; Muslim 2982"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Veuf",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Donne-lui la moitié de la succession de son épouse si elle n'a pas laissé d'enfant, un quart si elle en a laissé.",
+     "reference": "Coran 4:12"
+    },
+    {
+     "no": 2,
+     "right": "Aide-le ; ceux qui prennent soin des nécessiteux sont récompensés.",
+     "reference": "Boukhari 6006"
+    },
+    {
+     "no": 3,
+     "right": "Laisse-le se remarier ; il ne doit pas épouser des femmes qui lui sont interdites.",
+     "reference": "Coran 4:23"
+    },
+    {
+     "no": 4,
+     "right": "Traite-le avec dignité et ne le blesse pas par des commérages.",
+     "reference": "Coran 49:11-12"
+    },
+    {
+     "no": 5,
+     "right": "Protège ses droits de propriété ; ne les prends pas injustement.",
+     "reference": "Coran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "name": "Femme demandant le khul'",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Laisse-la demander le khul' lorsqu'elle éprouve une aversion durable et craint de ne pas remplir les droits de son mari.",
+     "reference": "Boukhari 5273"
+    },
+    {
+     "no": 2,
+     "right": "Permets-lui de verser une compensation pour sa libération.",
+     "reference": "Coran 2:229"
+    },
+    {
+     "no": 3,
+     "right": "Ne force pas la compensation par des menaces ou de l'exploitation ; elle doit être librement consentie.",
+     "reference": "Coran 4:19"
+    },
+    {
+     "no": 4,
+     "right": "Ne prends pas de compensation dépassant la mahr qu'elle a reçue.",
+     "reference": "Boukhari 5273; Ibn Majah 2056"
+    },
+    {
+     "no": 5,
+     "right": "Ne lui nuis pas pour obtenir un paiement ; c'est illicite.",
+     "reference": "Coran 4:19"
+    },
+    {
+     "no": 6,
+     "right": "Si tu refuses, laisse-la porter l'affaire devant un juge.",
+     "reference": "Boukhari 5273"
+    },
+    {
+     "no": 7,
+     "right": "Assure-lui pension et logement pendant sa grossesse.",
+     "reference": "Coran 65:6"
+    },
+    {
+     "no": 8,
+     "right": "N'annule pas la garde et l'entretien de ses enfants comme prix du khul'.",
+     "reference": "Coran 2:233"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Belle-mère (mère du conjoint)",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "N'épouse pas la mère de ton épouse ; elle t'est définitivement interdite.",
+     "reference": "Coran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Traite-la avec bonté et bonnes manières, dans le cadre du maintien des liens de parenté.",
+     "reference": "Boukhari 5985; Muslim 2555"
+    },
+    {
+     "no": 3,
+     "right": "Vis en bonne entente avec la famille de ton épouse et parle bien d'eux.",
+     "reference": "Coran 2:83"
+    },
+    {
+     "no": 4,
+     "right": "Dis du bien d'elle ou reste silencieux.",
+     "reference": "Boukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Salue-la, rends-lui visite et aide-la sans soupçon ; elle est une mahram.",
+     "reference": "Coran 4:23"
+    },
+    {
+     "no": 6,
+     "right": "Ne l'insulte pas et ne dis pas de mal d'elle en son absence.",
+     "reference": "Coran 49:11-12"
+    },
+    {
+     "no": 7,
+     "right": "Coopère avec elle dans la droiture, non dans le péché.",
+     "reference": "Coran 5:2"
+    },
+    {
+     "no": 8,
+     "right": "Maintiens les liens familiaux avec elle ; celui qui les coupe n'entrera pas au Paradis.",
+     "reference": "Boukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 9,
+     "right": "Si elle est pauvre, donne-lui l'aumône, qui compte à la fois comme aumône et comme lien de parenté.",
+     "reference": "Tirmidhi 658; Nasa'i 2582"
+    },
+    {
+     "no": 10,
+     "right": "Ne lui nuis pas par une fausse accusation.",
+     "reference": "Coran 24:23"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "name": "Beau-père (père du conjoint)",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "N'épouse pas le père de ton mari.",
+     "reference": "Coran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Considère-le comme définitivement interdit pour toi, comme il l'est pour l'épouse de son fils.",
+     "reference": "Coran 4:23"
+    },
+    {
+     "no": 3,
+     "right": "Traite-le avec bonté et maintiens les liens familiaux.",
+     "reference": "Boukhari 5985; Muslim 2555"
+    },
+    {
+     "no": 4,
+     "right": "Tiens-lui compagnie sans soupçon comme à un mahram.",
+     "reference": "Coran 24:31"
+    },
+    {
+     "no": 5,
+     "right": "Ne l'insulte pas et ne dis pas de mal de lui en son absence.",
+     "reference": "Coran 49:11-12"
+    },
+    {
+     "no": 6,
+     "right": "Traite-le avec justice dans tout différend.",
+     "reference": "Coran 4:58"
+    },
+    {
+     "no": 7,
+     "right": "Ne lui nuis pas ; le musulman est celui dont les gens sont à l'abri de sa main et de sa langue.",
+     "reference": "Boukhari 10; Muslim 40"
+    },
+    {
+     "no": 8,
+     "right": "Honore-le comme un aîné.",
+     "reference": "Tirmidhi 1919"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "name": "Gendre / belle-fille",
+   "group": "C",
+   "group_name": "Mariage",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "N'épouse pas l'épouse de ton fils ; elle t'est définitivement interdite.",
+     "reference": "Coran 4:23"
+    },
+    {
+     "no": 2,
+     "right": "N'épouse pas la fille de ton épouse une fois le mariage avec la mère consommé.",
+     "reference": "Coran 4:23"
+    },
+    {
+     "no": 3,
+     "right": "Traite ta belle-fille comme une mahram.",
+     "reference": "Coran 4:23; Coran 24:31"
+    },
+    {
+     "no": 4,
+     "right": "Parle avec bonté à ta nouvelle belle-famille et traite-la avec convivialité.",
+     "reference": "Coran 2:83"
+    },
+    {
+     "no": 5,
+     "right": "Entretiens de bons liens avec les proches et ne les coupe pas.",
+     "reference": "Boukhari 5985; Muslim 2555"
+    },
+    {
+     "no": 6,
+     "right": "Ne dis pas de mal d'eux en leur absence et ne les insulte pas.",
+     "reference": "Coran 49:11-12"
+    },
+    {
+     "no": 7,
+     "right": "Ne leur nuis pas ; le musulman est celui dont les gens sont à l'abri de sa main et de sa langue.",
+     "reference": "Boukhari 10; Muslim 40"
+    },
+    {
+     "no": 8,
+     "right": "Traite-les avec justice et donne à chaque famille son dû.",
+     "reference": "Coran 4:58"
+    },
+    {
+     "no": 9,
+     "right": "Aide-les dans les bonnes actions.",
+     "reference": "Coran 5:2"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "name": "Frère",
+   "group": "D",
+   "group_name": "Famille élargie",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fais la paix entre les croyants, qui sont frères.",
+     "reference": "Coran 49:10"
+    },
+    {
+     "no": 2,
+     "right": "Ne lèse pas ton frère et ne l'abandonne pas.",
+     "reference": "Boukhari 2442; Muslim 2580"
+    },
+    {
+     "no": 3,
+     "right": "Aide ton frère dans son besoin ; celui qui répond au besoin de son frère, Allah répond au sien.",
+     "reference": "Boukhari 2442; Muslim 2580"
+    },
+    {
+     "no": 4,
+     "right": "Laisse-le hériter de toi si tu meurs sans enfants ni parents.",
+     "reference": "Coran 4:176"
+    },
+    {
+     "no": 5,
+     "right": "Donne à un frère sa part, à raison de deux contre un pour les sœurs.",
+     "reference": "Coran 4:176"
+    },
+    {
+     "no": 6,
+     "right": "Maintiens les liens avec lui ; ne coupe pas les liens de parenté.",
+     "reference": "Boukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 7,
+     "right": "Ne le fuis pas plus de trois jours.",
+     "reference": "Boukhari 6077; Muslim 2560"
+    },
+    {
+     "no": 8,
+     "right": "Aime pour lui ce que tu aimes pour toi-même.",
+     "reference": "Boukhari 13; Muslim 45"
+    },
+    {
+     "no": 9,
+     "right": "Ne l'envie pas, ne le hais pas et ne l'espionne pas.",
+     "reference": "Boukhari 6064"
+    },
+    {
+     "no": 10,
+     "right": "Ne dis pas de mal de lui en son absence.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 11,
+     "right": "Dépense pour un frère dans le besoin si tu en as les moyens et qu'il est pauvre.",
+     "reference": "Nasa'i 2582"
+    },
+    {
+     "no": 12,
+     "right": "Règle équitablement les différends entre frères.",
+     "reference": "Coran 49:9-10"
+    },
+    {
+     "no": 13,
+     "right": "Ne romps pas ta promesse envers lui.",
+     "reference": "Coran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "name": "Sœur",
+   "group": "D",
+   "group_name": "Famille élargie",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Élève-la bien et sois patient avec elle.",
+     "reference": "Tirmidhi 1916"
+    },
+    {
+     "no": 2,
+     "right": "Donne-lui la moitié de la part d'un frère dans l'héritage.",
+     "reference": "Coran 4:176"
+    },
+    {
+     "no": 3,
+     "right": "Ne romps pas les liens avec elle.",
+     "reference": "Boukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 4,
+     "right": "Ne la calomnie pas et ne l'accuse pas faussement.",
+     "reference": "Coran 24:4"
+    },
+    {
+     "no": 5,
+     "right": "Dépense pour elle si elle est pauvre et dans le besoin.",
+     "reference": "Nasa'i 2582"
+    },
+    {
+     "no": 6,
+     "right": "Ne la marie pas sans son consentement.",
+     "reference": "Boukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 7,
+     "right": "Donne-lui la mahr qui lui est due et ne la prends pas.",
+     "reference": "Coran 4:4"
+    },
+    {
+     "no": 8,
+     "right": "Sois équitable entre fils et filles dans les cadeaux ; ne favorise pas les fils.",
+     "reference": "Boukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 9,
+     "right": "Traite-la comme l'égale des hommes.",
+     "reference": "Abou Daoud 236; Tirmidhi 113"
+    },
+    {
+     "no": 10,
+     "right": "Escorte-la lorsqu'elle voyage.",
+     "reference": "Boukhari 1862; Muslim 1341"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "name": "Jumeau / frères et sœurs en général",
+   "group": "D",
+   "group_name": "Famille élargie",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne l'envie pas, lui ou elle.",
+     "reference": "Coran 12:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Fais la paix entre frères et sœurs, car les croyants sont frères.",
+     "reference": "Coran 49:10"
+    },
+    {
+     "no": 3,
+     "right": "Ne coupe pas les liens familiaux.",
+     "reference": "Boukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 4,
+     "right": "Ne le hais pas et ne l'envie pas, lui ou elle.",
+     "reference": "Boukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Ne fuis pas un frère ou une sœur plus de trois nuits.",
+     "reference": "Boukhari 6077; Muslim 2560"
+    },
+    {
+     "no": 6,
+     "right": "Donne aux frères et sœurs leur part d'héritage telle que fixée dans le Coran.",
+     "reference": "Coran 4:11-12; Coran 4:176"
+    },
+    {
+     "no": 7,
+     "right": "Pardonne les torts d'un frère ou d'une sœur.",
+     "reference": "Coran 12:92"
+    },
+    {
+     "no": 8,
+     "right": "Aidez-vous mutuellement dans le bien.",
+     "reference": "Coran 5:2"
+    },
+    {
+     "no": 9,
+     "right": "Ne rapportez pas de commérages et ne vous espionnez pas les uns les autres.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 10,
+     "right": "Tenez les promesses entre frères et sœurs.",
+     "reference": "Coran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "name": "Oncle paternel (amm)",
+   "group": "D",
+   "group_name": "Famille élargie",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Traite-le avec le respect dû à un père.",
+     "reference": "Muslim 983"
+    },
+    {
+     "no": 2,
+     "right": "Maintiens les liens de parenté avec lui et ne le délaisse pas.",
+     "reference": "Boukhari 5984; Coran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "name": "Tante paternelle",
+   "group": "D",
+   "group_name": "Famille élargie",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maintiens les liens de parenté avec elle et ne la délaisse pas.",
+     "reference": "Boukhari 5984; Coran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "name": "Oncle maternel (khal)",
+   "group": "D",
+   "group_name": "Famille élargie",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maintiens les liens de parenté avec lui et ne le délaisse pas.",
+     "reference": "Boukhari 5984; Coran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "name": "Tante maternelle (khala)",
+   "group": "D",
+   "group_name": "Famille élargie",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Traite-la comme une mère, notamment pour la garde.",
+     "reference": "Abou Daoud 2278"
+    },
+    {
+     "no": 2,
+     "right": "Traite-la avec bonté, surtout lorsqu'on n'a plus de mère ; c'est un acte de repentir pour un péché grave.",
+     "reference": "Tirmidhi 1904"
+    },
+    {
+     "no": 3,
+     "right": "Maintiens les liens avec elle et ne la délaisse jamais.",
+     "reference": "Boukhari 5984; Coran 47:22"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "name": "Cousin / cousine",
+   "group": "D",
+   "group_name": "Famille élargie",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne coupe pas les liens de parenté avec lui ou elle.",
+     "reference": "Boukhari 5984"
+    },
+    {
+     "no": 2,
+     "right": "Donne-lui la priorité, comme parent de sang, sur les autres croyants dans l'héritage.",
+     "reference": "Coran 8:75; Coran 33:6"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "name": "Neveu et nièce",
+   "group": "D",
+   "group_name": "Famille élargie",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maintiens les liens de parenté avec eux et ne les délaisse pas.",
+     "reference": "Boukhari 5984; Coran 47:22"
+    },
+    {
+     "no": 2,
+     "right": "Donne-leur la priorité, comme parents de sang, sur les autres croyants dans l'héritage.",
+     "reference": "Coran 8:75; Coran 33:6"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "name": "Proches (tous les parents)",
+   "group": "D",
+   "group_name": "Famille élargie",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Maintiens les liens avec les proches ; les rompre est un grand péché.",
+     "reference": "Boukhari 5984; Muslim 2556; Coran 47:22-23"
+    },
+    {
+     "no": 2,
+     "right": "Honore les êtres chers et les amis de ton défunt père.",
+     "reference": "Muslim 2552"
+    },
+    {
+     "no": 3,
+     "right": "Maintiens les liens comme un acte d'adoration pour Allah, et pas seulement en retour d'une bonté reçue.",
+     "reference": "Coran 4:1; Coran 13:21"
+    },
+    {
+     "no": 4,
+     "right": "Continue d'entretenir les liens même lorsque les proches les rompent.",
+     "reference": "Boukhari 5991"
+    },
+    {
+     "no": 5,
+     "right": "Donne l'aumône à un proche dans le besoin ; elle compte à la fois comme aumône et comme lien de parenté.",
+     "reference": "Tirmidhi 658; Nasa'i 2582; Ibn Majah 1844"
+    },
+    {
+     "no": 6,
+     "right": "Donne l'aumône à un proche, ce qui compte double.",
+     "reference": "Tirmidhi 658; Nasa'i 2582; Ibn Majah 1844"
+    },
+    {
+     "no": 7,
+     "right": "Réconcilie les proches lorsqu'un différend survient.",
+     "reference": "Coran 49:10"
+    },
+    {
+     "no": 8,
+     "right": "Salue le premier un proche lorsque tu le rencontres, même après un différend.",
+     "reference": "Boukhari 6077; Muslim 2560"
+    },
+    {
+     "no": 9,
+     "right": "Maintiens les liens avec un proche non musulman par une bonté permise, sans lui obéir dans le péché.",
+     "reference": "Boukhari 2620; Muslim 1003; Coran 60:8"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "name": "Voisin de palier",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sois bon envers les voisins ; la bonté envers eux est ordonnée.",
+     "reference": "Coran 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Accorde une grande importance aux droits des voisins.",
+     "reference": "Boukhari 6014; Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Traite bien ton voisin, cela fait partie de la foi.",
+     "reference": "Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Ne nuis pas à ton voisin.",
+     "reference": "Boukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Ne rends pas ton voisin craintif de ton mal.",
+     "reference": "Boukhari 6016; Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "N'espionne pas le voisin et ne regarde pas dans sa maison.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "N'enregistre pas les conversations du voisin.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Ne dis pas de mal du voisin en son absence et ne dévoile pas ses affaires privées.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Ajoute du bouillon en plus quand tu cuisines.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Veille sur tes voisins quand tu cuisines.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Ne méprise pas un cadeau fait à un voisin, même petit.",
+     "reference": "Boukhari 2566; Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Ne lèse pas un voisin non musulman, ne lui nuis pas et ne le regarde pas de haut.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Témoigner à un voisin non musulman les égards d'usage et agir avec justice envers lui.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Envoyer aussi de la nourriture à un voisin non musulman.",
+     "reference": "Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Donner la priorité au voisin le plus proche, puis au suivant.",
+     "reference": "Boukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "name": "Voisin éloigné",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sois bon envers les voisins ; la bonté envers eux est ordonnée.",
+     "reference": "Coran 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Accorde une grande importance aux droits des voisins.",
+     "reference": "Boukhari 6014; Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Traite bien ton voisin, cela fait partie de la foi.",
+     "reference": "Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Ne nuis pas à ton voisin.",
+     "reference": "Boukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Ne rends pas ton voisin craintif de ton mal.",
+     "reference": "Boukhari 6016; Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "N'espionne pas le voisin et ne regarde pas dans sa maison.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "N'enregistre pas les conversations du voisin.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Ne dis pas de mal du voisin en son absence et ne dévoile pas ses affaires privées.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Ajoute du bouillon en plus quand tu cuisines.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Veille sur tes voisins quand tu cuisines.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Ne méprise pas un cadeau fait à un voisin, même petit.",
+     "reference": "Boukhari 2566; Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Ne lèse pas un voisin non musulman, ne lui nuis pas et ne le regarde pas de haut.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Témoigner à un voisin non musulman les égards d'usage et agir avec justice envers lui.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Envoyer aussi de la nourriture à un voisin non musulman.",
+     "reference": "Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Donner la priorité au voisin le plus proche, puis au suivant.",
+     "reference": "Boukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "name": "Voisin non musulman",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sois bon envers les voisins ; la bonté envers eux est ordonnée.",
+     "reference": "Coran 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Accorde une grande importance aux droits des voisins.",
+     "reference": "Boukhari 6014; Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Traite bien ton voisin, cela fait partie de la foi.",
+     "reference": "Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Ne nuis pas à ton voisin.",
+     "reference": "Boukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Ne rends pas ton voisin craintif de ton mal.",
+     "reference": "Boukhari 6016; Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "N'espionne pas le voisin et ne regarde pas dans sa maison.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "N'enregistre pas les conversations du voisin.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Ne dis pas de mal du voisin en son absence et ne dévoile pas ses affaires privées.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Ajoute du bouillon en plus quand tu cuisines.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Veille sur tes voisins quand tu cuisines.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Ne méprise pas un cadeau fait à un voisin, même petit.",
+     "reference": "Boukhari 2566; Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Ne lèse pas un voisin non musulman, ne lui nuis pas et ne le regarde pas de haut.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Témoigner à un voisin non musulman les égards d'usage et agir avec justice envers lui.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Envoyer aussi de la nourriture à un voisin non musulman.",
+     "reference": "Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Donner la priorité au voisin le plus proche, puis au suivant.",
+     "reference": "Boukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "name": "Invité",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "L'honorer généreusement.",
+     "reference": "Boukhari 6019; Boukhari 6135; Muslim 48"
+    },
+    {
+     "no": 2,
+     "right": "Lui offrir un repas spécial, meilleur que d'ordinaire, pour un jour et une nuit.",
+     "reference": "Boukhari 6135; Abou Daoud 3748"
+    },
+    {
+     "no": 3,
+     "right": "L'accueillir trois jours ; au-delà, cela relève de l'aumône.",
+     "reference": "Boukhari 6019; Boukhari 6135; Abou Daoud 3748"
+    },
+    {
+     "no": 4,
+     "right": "L'accueillir et le saluer.",
+     "reference": "Coran 51:24-27"
+    },
+    {
+     "no": 5,
+     "right": "Répondre à son salut.",
+     "reference": "Coran 51:24-27"
+    },
+    {
+     "no": 6,
+     "right": "Lui servir volontiers à manger, et le lui offrir avec courtoisie.",
+     "reference": "Coran 51:26-27"
+    },
+    {
+     "no": 7,
+     "right": "Donner à l'hôte son dû, faute de quoi il pourra le prendre chez vous.",
+     "reference": "Boukhari 2461; Boukhari 6137; Muslim 1727"
+    },
+    {
+     "no": 8,
+     "right": "Dire du bien ou se taire en sa présence.",
+     "reference": "Muslim 48; Boukhari 6019"
+    },
+    {
+     "no": 9,
+     "right": "Être bon envers l'hôte.",
+     "reference": "Muslim 48; Boukhari 6019"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "name": "Hôte",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas rester si longtemps que l'on devienne un fardeau pour son hôte.",
+     "reference": "Boukhari 6135; Abou Daoud 3748"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas exiger l'hospitalité au-delà de trois jours ; c'est une aumône, non une obligation.",
+     "reference": "Boukhari 6019; Boukhari 6135"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "name": "Voyageur (ibn al-sabil)",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lui donner sa part des fonds de la zakat.",
+     "reference": "Coran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Lui donner de ses biens, dans le cadre de la piété sincère.",
+     "reference": "Coran 2:177"
+    },
+    {
+     "no": 3,
+     "right": "Être bon envers le voyageur dans le besoin.",
+     "reference": "Coran 4:36"
+    },
+    {
+     "no": 4,
+     "right": "Lui donner l'excédent de ses provisions s'il n'en a pas.",
+     "reference": "Muslim 1728"
+    },
+    {
+     "no": 5,
+     "right": "L'héberger un jour et une nuit avec un meilleur repas, jusqu'à trois jours.",
+     "reference": "Boukhari 6135; Abou Daoud 3748"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "name": "Étranger / nouveau venu",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Le saluer et répondre à son salut.",
+     "reference": "Coran 51:25"
+    },
+    {
+     "no": 2,
+     "right": "Le traiter avec bonté ; le verset concerne les voisins proches et lointains ainsi que les voyageurs.",
+     "reference": "Coran 4:36"
+    },
+    {
+     "no": 3,
+     "right": "L'honorer comme un invité.",
+     "reference": "Boukhari 6019; Muslim 48"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas l'opprimer.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Lui souhaiter ce que l'on aime pour soi-même.",
+     "reference": "Boukhari 13"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "name": "Frère ou sœur musulman(e)",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Le saluer quand on le rencontre.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 2,
+     "right": "Accepter son invitation.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 3,
+     "right": "Lui donner un conseil sincère quand il en demande.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 4,
+     "right": "Dire « Que Allah te fasse miséricorde » quand il éternue et loue Allah.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 5,
+     "right": "Lui rendre visite quand il est malade.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 6,
+     "right": "Suivre son cortège funèbre à sa mort.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 7,
+     "right": "Réconcilier des frères en foi.",
+     "reference": "Coran 49:10"
+    },
+    {
+     "no": 8,
+     "right": "Être son soutien, en ordonnant le bien et en interdisant le mal.",
+     "reference": "Coran 9:71"
+    },
+    {
+     "no": 9,
+     "right": "Ne pas l'opprimer.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 10,
+     "right": "Ne pas le livrer à un oppresseur.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 11,
+     "right": "Soulager sa détresse.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 12,
+     "right": "Répondre à ses besoins.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 13,
+     "right": "Couvrir ses défauts.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 14,
+     "right": "Lui souhaiter ce que l'on souhaite pour soi-même.",
+     "reference": "Boukhari 13"
+    },
+    {
+     "no": 15,
+     "right": "Ne pas lui faire de tort, ne pas l'abandonner ni le mépriser.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 16,
+     "right": "Considérer son sang, ses biens et son honneur comme inviolables.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 17,
+     "right": "L'aider et le recommander quand il demande de l'aide.",
+     "reference": "Boukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "name": "Ami",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fonder son amitié sur la piété, car l'amitié intime se change en inimitié au Jour du Jugement, sauf entre les pieux.",
+     "reference": "Coran 43:67"
+    },
+    {
+     "no": 2,
+     "right": "Être son soutien, en ordonnant le bien et en interdisant le mal.",
+     "reference": "Coran 9:71"
+    },
+    {
+     "no": 3,
+     "right": "Lui souhaiter ce que l'on souhaite pour soi-même.",
+     "reference": "Boukhari 13"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas l'opprimer ni l'abandonner à un oppresseur.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Répondre à ses besoins.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 6,
+     "right": "Soulager sa détresse.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 7,
+     "right": "Couvrir ses défauts.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 8,
+     "right": "Le saluer.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 9,
+     "right": "Accepter son invitation.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 10,
+     "right": "Le conseiller.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 11,
+     "right": "Lui rendre visite quand il est malade.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 12,
+     "right": "L'aider quand il le demande.",
+     "reference": "Boukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "name": "Ennemi / adversaire",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Être juste envers lui même si on ne l'aime pas ; ne pas laisser la haine pousser à l'injustice.",
+     "reference": "Coran 5:8"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas coopérer à l'agression et ne pas laisser l'hostilité envers un groupe pousser à dépasser les limites.",
+     "reference": "Coran 5:2"
+    },
+    {
+     "no": 3,
+     "right": "Faire preuve de bonté et d'équité envers ceux qui ne vous ont pas combattu pour la religion ni chassé de vos demeures.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 4,
+     "right": "Accorder protection à celui qui demande refuge, lui laisser entendre le message, puis le conduire en lieu sûr.",
+     "reference": "Coran 9:6"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas tuer les femmes et les enfants en temps de guerre.",
+     "reference": "Boukhari 3015"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas l'opprimer ; l'oppression se changera en ténèbres le Jour de la Résurrection.",
+     "reference": "Boukhari 2447"
+    },
+    {
+     "no": 7,
+     "right": "Nourrir le captif par bonté, sans attendre ni récompense ni remerciement.",
+     "reference": "Coran 76:8-9"
+    },
+    {
+     "no": 8,
+     "right": "Libérer le captif.",
+     "reference": "Boukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "name": "Minorité musulmane dans un pays",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Les aider en matière de religion s'ils le demandent, sauf contre un peuple lié par un traité.",
+     "reference": "Coran 8:72"
+    },
+    {
+     "no": 2,
+     "right": "Rester fermement unis avec eux sans se diviser ; apporter union et soutien mutuel.",
+     "reference": "Coran 3:103"
+    },
+    {
+     "no": 3,
+     "right": "Les soutenir comme les parties d'un édifice se renforcent mutuellement.",
+     "reference": "Boukhari 6026"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas faire de tort à un frère musulman ni l'abandonner à un injuste.",
+     "reference": "Boukhari 2442; Muslim 2580"
+    },
+    {
+     "no": 5,
+     "right": "Considérer leur vie, leurs biens et leur honneur comme sacrés.",
+     "reference": "Boukhari 1739"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "name": "Les croyants comme une seule communauté",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Réconcilier les croyants, qui sont frères.",
+     "reference": "Coran 49:10"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas se moquer d'eux ni les injurier par des sobriquets offensants.",
+     "reference": "Coran 49:11"
+    },
+    {
+     "no": 3,
+     "right": "Éviter les soupçons excessifs, l'espionnage et la médisance.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas faire de tort à un autre musulman ni l'abandonner à un injuste.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Répondre aux besoins de son frère.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 6,
+     "right": "Soulager la détresse d'un musulman.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 7,
+     "right": "Couvrir les défauts d'un musulman.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas s'envier, se haïr ni se détourner les uns des autres.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 9,
+     "right": "Ne pas mépriser un musulman.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 10,
+     "right": "Considérer le sang, les biens et l'honneur d'un musulman comme inviolables.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 11,
+     "right": "Éviter les soupçons, l'espionnage, la jalousie et la rupture des liens.",
+     "reference": "Boukhari 6064"
+    },
+    {
+     "no": 12,
+     "right": "Considérer leur vie, leurs biens et leur honneur comme sacrés.",
+     "reference": "Boukhari 1739"
+    },
+    {
+     "no": 13,
+     "right": "S'entraider comme les parties d'un édifice.",
+     "reference": "Boukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "name": "Compagnon de voyage",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Baisser le regard sur la route ou dans le lieu de rassemblement.",
+     "reference": "Boukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 2,
+     "right": "S'abstenir de nuire aux autres.",
+     "reference": "Boukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 3,
+     "right": "Rendre les salutations.",
+     "reference": "Boukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 4,
+     "right": "Ordonner le bien et interdire le mal.",
+     "reference": "Boukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 5,
+     "right": "L'aider avec sa monture ou ses bagages ; c'est une aumône.",
+     "reference": "Boukhari 2989"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas faire lever quelqu'un de sa place pour s'y asseoir.",
+     "reference": "Boukhari 6269"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "name": "Personnes dans une file d'attente / un espace public",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Coopérer dans le bien et ne pas coopérer dans le mal.",
+     "reference": "Coran 5:2"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas faire lever quelqu'un de sa place pour s'y asseoir.",
+     "reference": "Boukhari 6269"
+    },
+    {
+     "no": 3,
+     "right": "S'abstenir de nuire aux autres dans les lieux publics.",
+     "reference": "Boukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 4,
+     "right": "Rendre les salutations dans les lieux publics.",
+     "reference": "Boukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "S'abstenir de nuire aux autres sur la route.",
+     "reference": "Boukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 6,
+     "right": "Juger équitablement entre les gens en public.",
+     "reference": "Boukhari 2989"
+    },
+    {
+     "no": 7,
+     "right": "Aider les autres en public.",
+     "reference": "Boukhari 2989"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "name": "Habitants d'une rue / d'une ville",
+   "group": "E",
+   "group_name": "Voisins et communauté",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Écarter des chemins des musulmans ce qui est nuisible.",
+     "reference": "Muslim 2618a"
+    },
+    {
+     "no": 2,
+     "right": "Écarter une branche épineuse de la route ; cela vaut la reconnaissance d'Allah et son pardon.",
+     "reference": "Muslim 1914"
+    },
+    {
+     "no": 3,
+     "right": "Écarter un objet nuisible du chemin ; c'est une aumône.",
+     "reference": "Boukhari 2989"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas se soulager sur les chemins des gens ni à leur ombre.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 5,
+     "right": "Donner à la rue ses droits : baisser le regard.",
+     "reference": "Boukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 6,
+     "right": "Donner à la rue ses droits : ne pas nuire.",
+     "reference": "Boukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 7,
+     "right": "Donner à la rue ses droits : rendre les salutations.",
+     "reference": "Boukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 8,
+     "right": "Donner à la rue ses droits : ordonner le bien.",
+     "reference": "Boukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 9,
+     "right": "Ne pas nuire à son voisin ; le mettre à l'abri de son mal, car celui dont le voisin n'est pas à l'abri de son mal ne croit pas vraiment.",
+     "reference": "Boukhari 6016"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "name": "Pauvre (faqir)",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Donner la zakat aux pauvres, première catégorie à y avoir droit.",
+     "reference": "Coran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Mettre de côté une part connue de ses biens pour le mendiant et le démuni.",
+     "reference": "Coran 51:19"
+    },
+    {
+     "no": 3,
+     "right": "Prélever la zakat sur les riches et la redonner à leurs pauvres.",
+     "reference": "Boukhari 1496"
+    },
+    {
+     "no": 4,
+     "right": "Prendre soin des pauvres et subvenir à leurs besoins.",
+     "reference": "Boukhari 5353"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas repousser celui qui demande.",
+     "reference": "Coran 93:10"
+    },
+    {
+     "no": 6,
+     "right": "Nourrir l'affamé.",
+     "reference": "Boukhari 5373"
+    },
+    {
+     "no": 7,
+     "right": "Donner l'excédent de ses provisions à celui qui n'en a pas.",
+     "reference": "Muslim 1728"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "name": "Nécessiteux (miskin)",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Donner la zakat aux nécessiteux, bénéficiaires expressément cités.",
+     "reference": "Coran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Donner aux nécessiteux leur part dans ses biens.",
+     "reference": "Coran 51:19; Coran 70:24-25"
+    },
+    {
+     "no": 3,
+     "right": "Encourager à nourrir le nécessiteux ; le négliger est un signe de déni du Jugement.",
+     "reference": "Coran 107:1-3"
+    },
+    {
+     "no": 4,
+     "right": "Prendre soin des nécessiteux et subvenir à leurs besoins.",
+     "reference": "Boukhari 6007"
+    },
+    {
+     "no": 5,
+     "right": "Nourrir le captif, l'orphelin et le nécessiteux pour l'amour d'Allah.",
+     "reference": "Coran 76:8-9"
+    },
+    {
+     "no": 6,
+     "right": "Repérer et aider ceux qui sont trop dignes pour demander ; ils ne mendient pas.",
+     "reference": "Coran 2:273"
+    },
+    {
+     "no": 7,
+     "right": "Nourrir l'affamé.",
+     "reference": "Boukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "name": "Mendiant qui demande",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas chasser celui qui demande.",
+     "reference": "Coran 93:10"
+    },
+    {
+     "no": 2,
+     "right": "Donner à celui qui demande une part connue de ses biens.",
+     "reference": "Coran 51:19"
+    },
+    {
+     "no": 3,
+     "right": "Donner à celui qui demande et au démuni une part fixe.",
+     "reference": "Coran 70:24-25"
+    },
+    {
+     "no": 4,
+     "right": "Nourrir l'affamé.",
+     "reference": "Boukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "name": "Personne démunie (mahrum)",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Donner au démuni qui ne demande pas une part connue de ses biens.",
+     "reference": "Coran 51:19"
+    },
+    {
+     "no": 2,
+     "right": "Donner au demandeur et au démuni une part fixe.",
+     "reference": "Coran 70:24-25"
+    },
+    {
+     "no": 3,
+     "right": "S'informer et aider ceux que leur retenue empêche de mendier.",
+     "reference": "Coran 2:273"
+    },
+    {
+     "no": 4,
+     "right": "Donner ses biens en surplus à ceux qui n'en ont pas.",
+     "reference": "Muslim 1728"
+    },
+    {
+     "no": 5,
+     "right": "Intercéder en faveur de celui qui demande de l'aide.",
+     "reference": "Boukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "name": "Personne sans abri",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Donner la zakat au pauvre, au nécessiteux et au voyageur en détresse.",
+     "reference": "Coran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Donner des provisions en surplus ou une monture à celui qui n'en a pas.",
+     "reference": "Muslim 1728"
+    },
+    {
+     "no": 3,
+     "right": "Nourrir l'affamé.",
+     "reference": "Boukhari 5373"
+    },
+    {
+     "no": 4,
+     "right": "Verser la zakat prélevée sur ses biens pour les pauvres.",
+     "reference": "Boukhari 1496"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "name": "Réfugié / déplacé",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Accorder protection à celui qui cherche refuge, puis le conduire en lieu sûr.",
+     "reference": "Coran 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Accueillir ceux qui émigrent vers vous et les préférer à soi-même, même dans le besoin.",
+     "reference": "Coran 59:9"
+    },
+    {
+     "no": 3,
+     "right": "Aider les croyants qui demandent de l'aide en matière de religion, sauf contre un peuple lié par un traité.",
+     "reference": "Coran 8:72"
+    },
+    {
+     "no": 4,
+     "right": "Être bon et juste envers ceux qui ne vous ont pas combattu ni chassé.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Nourrir le captif et le nécessiteux pour l'amour d'Allah.",
+     "reference": "Coran 76:8-9"
+    },
+    {
+     "no": 6,
+     "right": "Nourrir l'affamé.",
+     "reference": "Boukhari 5373"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas opprimer ; l'oppression est ténèbres le Jour de la Résurrection.",
+     "reference": "Boukhari 2447"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas abandonner un musulman à un injuste ; répondre à ses besoins.",
+     "reference": "Boukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "name": "Demandeur d'asile",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Accorder protection à celui qui la demande afin qu'il entende la parole de Dieu.",
+     "reference": "Coran 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Le conduire ensuite en lieu sûr ; il reste en sécurité jusqu'à son retour chez lui.",
+     "reference": "Coran 9:6"
+    },
+    {
+     "no": 3,
+     "right": "Respecter la protection accordée même par le plus humble des musulmans ; elle engage tous les musulmans.",
+     "reference": "Muslim 1370"
+    },
+    {
+     "no": 4,
+     "right": "Accueillir ceux qui viennent à la communauté musulmane et les préférer à son propre besoin.",
+     "reference": "Coran 59:9"
+    },
+    {
+     "no": 5,
+     "right": "Respecter la protection qu'un musulman a accordée ; ne pas la trahir.",
+     "reference": "Muslim 1370"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "name": "Personne affamée",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Donner à manger à l'affamé.",
+     "reference": "Boukhari 5373"
+    },
+    {
+     "no": 2,
+     "right": "Presser de nourrir les pauvres.",
+     "reference": "Coran 107:3"
+    },
+    {
+     "no": 3,
+     "right": "Nourrir le pauvre, l'orphelin et le captif pour l'amour de Dieu, sans attendre de remerciement.",
+     "reference": "Coran 76:8-9"
+    },
+    {
+     "no": 4,
+     "right": "Nourrir quelqu'un un jour de famine.",
+     "reference": "Coran 90:14-16"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas être rassasié pendant que son voisin a faim.",
+     "reference": "Al-Adab al-Mufrad 112"
+    },
+    {
+     "no": 6,
+     "right": "Nourrir l'affamé pour l'amour de Dieu ; Dieu dira au Jour du Jugement qu'Il avait faim et n'a pas été nourri.",
+     "reference": "Muslim 2569"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "name": "Personne malade",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Rendre visite au malade ; c'est un droit du musulman.",
+     "reference": "Boukhari 1240; Muslim 2162"
+    },
+    {
+     "no": 2,
+     "right": "Dire : « Pas de mal ; que ce soit une purification, si Allah le veut », comme une espérance et non comme une garantie.",
+     "reference": "Boukhari 7470"
+    },
+    {
+     "no": 3,
+     "right": "Invoquer sept fois pour sa guérison.",
+     "reference": "Abou Daoud 3106"
+    },
+    {
+     "no": 4,
+     "right": "Faire l'invocation enseignée pour le malade.",
+     "reference": "Boukhari 5743; Muslim 2191"
+    },
+    {
+     "no": 5,
+     "right": "Rappeler avec douceur au malade la récompense de la patience, si cela peut le consoler.",
+     "reference": "Boukhari 5641,5642; Muslim 2573"
+    },
+    {
+     "no": 6,
+     "right": "Rendre aussi visite à un malade non musulman.",
+     "reference": "Boukhari 1356"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "name": "Personne en situation de handicap",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas blâmer ni restreindre l'aveugle, la personne handicapée ou malade, y compris pour manger avec d'autres dans les maisons.",
+     "reference": "Coran 24:61"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas les blâmer de rester en arrière du combat.",
+     "reference": "Coran 48:17"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas les mépriser : l'aide et la subsistance viennent par les faibles de la communauté.",
+     "reference": "Boukhari 2896"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas imposer aux personnes handicapées plus que leurs capacités ; elles ne sont responsables que dans la mesure de leurs moyens.",
+     "reference": "Coran 64:16"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "name": "Personne aveugle",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas le repousser ni l'ignorer au profit d'une personne riche.",
+     "reference": "Coran 80:1-10"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas blâmer ni restreindre l'aveugle pour manger avec d'autres.",
+     "reference": "Coran 24:61"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas blâmer l'aveugle de rester en arrière du combat.",
+     "reference": "Coran 48:17"
+    },
+    {
+     "no": 4,
+     "right": "Respecter l'aveugle pour son épreuve ; la patience face à la cécité est récompensée par le Paradis.",
+     "reference": "Boukhari 5653"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "name": "Personne sourde / muette",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Accepter son geste d'assentiment comme une réponse.",
+     "reference": "Boukhari 2746"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas blâmer ni restreindre les personnes en situation de handicap.",
+     "reference": "Coran 24:61"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "name": "Personne atteinte de maladie mentale",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas remettre ses biens à celui qui ne sait pas les gérer.",
+     "reference": "Coran 4:5"
+    },
+    {
+     "no": 2,
+     "right": "Le nourrir et le vêtir avec ses biens.",
+     "reference": "Coran 4:5"
+    },
+    {
+     "no": 3,
+     "right": "Lui parler avec bonté et convenance.",
+     "reference": "Coran 4:5"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "name": "Personne âgée",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Respecter les aînés.",
+     "reference": "Tirmidhi 1919"
+    },
+    {
+     "no": 2,
+     "right": "Honorer ses parents âgés.",
+     "reference": "Coran 17:23-24"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas leur dire une parole dure ; leur parler avec respect, être humble et invoquer la miséricorde pour eux.",
+     "reference": "Coran 17:23-24"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas rabaisser les faibles : la subsistance et l'aide viennent par eux.",
+     "reference": "Boukhari 2896"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "name": "Personne mourante",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne dire que du bien en sa présence, car les anges disent amen.",
+     "reference": "Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "name": "Défunt",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Suivre le cortège funèbre ; c'est un droit d'un musulman sur un autre.",
+     "reference": "Boukhari 1240"
+    },
+    {
+     "no": 2,
+     "right": "Ne dire que du bien et faire des invocations en présence du défunt.",
+     "reference": "Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "name": "Famille endeuillée",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne dire que de bonnes paroles devant l'affligé.",
+     "reference": "Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "name": "Personne endettée (débiteur)",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Accorder un délai au débiteur insolvable jusqu'à ce qu'il soit à l'aise.",
+     "reference": "Coran 2:280"
+    },
+    {
+     "no": 2,
+     "right": "Remettre la dette, ce qui est encore meilleur.",
+     "reference": "Coran 2:280"
+    },
+    {
+     "no": 3,
+     "right": "Donner la zakat au débiteur incapable de rembourser.",
+     "reference": "Coran 9:60"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "name": "Prisonnier",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Nourrir les captifs, même quand la nourriture est précieuse pour soi.",
+     "reference": "Coran 76:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Libérer le captif par bienveillance ou contre rançon une fois la guerre terminée.",
+     "reference": "Coran 47:4"
+    },
+    {
+     "no": 3,
+     "right": "Aider à libérer le captif : consacrer la zakat à la rançon ou à l'affranchissement.",
+     "reference": "Coran 9:60"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "name": "Converti à l'islam",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lui donner une part de la zakat pour gagner son cœur.",
+     "reference": "Coran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas lui imposer plus que sa capacité ; Allah n'impose à aucune âme plus que ce qu'elle peut supporter.",
+     "reference": "Coran 2:286"
+    },
+    {
+     "no": 3,
+     "right": "Ne lui imposer le Hajj que s'il en est capable.",
+     "reference": "Coran 3:97"
+    },
+    {
+     "no": 4,
+     "right": "Lui donner l'espoir du repentir ; ne pas le laisser désespérer de la miséricorde d'Allah pour ses péchés passés.",
+     "reference": "Coran 39:53"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "name": "Victime d'injustice",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "L'aider et le défendre.",
+     "reference": "Coran 4:75"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas lui faire de tort ni le livrer à un injuste.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 3,
+     "right": "Répondre à ses besoins et soulager sa détresse.",
+     "reference": "Boukhari 2442"
+    },
+    {
+     "no": 4,
+     "right": "Couvrir ses défauts.",
+     "reference": "Boukhari 2442; Muslim 2590"
+    },
+    {
+     "no": 5,
+     "right": "Défendre la justice même contre soi-même ou ses proches, afin que sa cause soit entendue équitablement.",
+     "reference": "Coran 4:135"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "name": "Victime de crime",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lui laisser le choix entre la loi du talion en cas de meurtre ou le pardon contre un juste prix du sang.",
+     "reference": "Coran 2:178"
+    },
+    {
+     "no": 2,
+     "right": "Donner aux héritiers d'une personne tuée injustement le pouvoir de demander justice, dans des limites.",
+     "reference": "Coran 17:33"
+    },
+    {
+     "no": 3,
+     "right": "Être juste dans son affaire, comme juge ou comme témoin.",
+     "reference": "Coran 4:135; Coran 5:8"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas l'abandonner à un injuste ; l'aider à répondre à son besoin.",
+     "reference": "Boukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "name": "Fautif / accusé",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Le juger avec justice, même si on ne l'aime pas.",
+     "reference": "Coran 5:8"
+    },
+    {
+     "no": 2,
+     "right": "Le juger avec justice même contre son propre intérêt ou ses proches.",
+     "reference": "Coran 4:135"
+    },
+    {
+     "no": 3,
+     "right": "Fonder son jugement sur une connaissance sûre, non sur une supposition.",
+     "reference": "Coran 17:36"
+    },
+    {
+     "no": 4,
+     "right": "Couvrir ses défauts.",
+     "reference": "Boukhari 2442; Muslim 2590"
+    },
+    {
+     "no": 5,
+     "right": "Interroger celui qui avoue sur sa santé mentale avant la sanction ; vérifier l'aveu.",
+     "reference": "Boukhari 6815"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "name": "Pécheur repentant",
+   "group": "F",
+   "group_name": "Nécessiteux, pauvres, personnes vulnérables",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas le laisser désespérer : Allah pardonne tous les péchés.",
+     "reference": "Coran 39:53"
+    },
+    {
+     "no": 2,
+     "right": "Couvrir ses péchés et ne pas les exposer ; Allah couvre les fautes de celui dont les fautes sont couvertes.",
+     "reference": "Muslim 2590"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas l'exposer ni le dénoncer publiquement ; divulguer les péchés est un tort.",
+     "reference": "Boukhari 6069"
+    },
+    {
+     "no": 4,
+     "right": "Couvrir ses défauts, comme Allah couvrira les vôtres.",
+     "reference": "Boukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "name": "Employé",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Payer son salaire avant que sa sueur ne sèche.",
+     "reference": "Ibn Majah 2443"
+    },
+    {
+     "no": 2,
+     "right": "Payer le salaire en entier ; Allah s'oppose à celui qui obtient un travail complet et retient le paiement.",
+     "reference": "Boukhari 2227"
+    },
+    {
+     "no": 3,
+     "right": "Partager avec lui sa nourriture et ses vêtements.",
+     "reference": "Boukhari 30; Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas lui donner un travail au-delà de ses capacités.",
+     "reference": "Boukhari 30; Muslim 1661; Coran 2:286"
+    },
+    {
+     "no": 5,
+     "right": "L'aider si une lourde tâche lui est confiée.",
+     "reference": "Boukhari 30; Muslim 1661"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas l'opprimer.",
+     "reference": "Muslim 2564"
+    },
+    {
+     "no": 7,
+     "right": "Le traiter avec douceur.",
+     "reference": "Boukhari 6038; Muslim 2328"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas le gifler ni le frapper ; l'islam y voit une faute grave.",
+     "reference": "Muslim 1657"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "name": "Employeur",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Être fort et digne de confiance dans son travail.",
+     "reference": "Coran 28:26"
+    },
+    {
+     "no": 2,
+     "right": "Respecter le contrat que l'on a conclu.",
+     "reference": "Coran 5:1"
+    },
+    {
+     "no": 3,
+     "right": "Traiter avec honnêteté et fidélité ce qui est confié.",
+     "reference": "Boukhari 33; Coran 4:58"
+    },
+    {
+     "no": 4,
+     "right": "Bien accomplir le travail confié et respecter les conditions convenues.",
+     "reference": "Coran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "name": "Employé de maison / femme de ménage",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Le nourrir et le vêtir comme soi-même.",
+     "reference": "Boukhari 30; Muslim 1661"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas lui confier des tâches au-delà de ses forces.",
+     "reference": "Boukhari 30; Muslim 1661"
+    },
+    {
+     "no": 3,
+     "right": "Aider si le travail est lourd.",
+     "reference": "Boukhari 30; Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Le traiter comme un frère ou une sœur en foi.",
+     "reference": "Boukhari 30"
+    },
+    {
+     "no": 5,
+     "right": "S'il sert le repas, le faire asseoir ou lui en donner une part.",
+     "reference": "Boukhari 5460; Muslim 1663"
+    },
+    {
+     "no": 6,
+     "right": "Pardonner les fautes de nombreuses fois.",
+     "reference": "Abou Daoud 5164"
+    },
+    {
+     "no": 7,
+     "right": "Faire preuve de bonté, y compris envers ceux dont on a la charge.",
+     "reference": "Coran 4:36; Coran 2:195"
+    },
+    {
+     "no": 8,
+     "right": "Payer les salaires en entier et à temps.",
+     "reference": "Ibn Majah 2443; Boukhari 2227"
+    },
+    {
+     "no": 9,
+     "right": "Ne pas le frapper ; l'expiation est l'affranchissement d'un esclave.",
+     "reference": "Muslim 1657"
+    },
+    {
+     "no": 10,
+     "right": "Ne pas l'accuser à tort.",
+     "reference": "Boukhari 6858"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "name": "Serviteur / esclave",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Le nourrir de ce que l'on mange et le vêtir comme on s'habille.",
+     "reference": "Boukhari 30; Muslim 1661"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas lui imposer plus que sa capacité.",
+     "reference": "Boukhari 30; Muslim 1661"
+    },
+    {
+     "no": 3,
+     "right": "L'aider si un travail pénible lui est confié.",
+     "reference": "Boukhari 30; Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Le traiter comme un frère placé sous son autorité.",
+     "reference": "Boukhari 30"
+    },
+    {
+     "no": 5,
+     "right": "Être bon envers ceux dont on a la charge.",
+     "reference": "Coran 4:36"
+    },
+    {
+     "no": 6,
+     "right": "Accorder un contrat écrit d'affranchissement à un esclave qui le demande et qui a du bien en lui.",
+     "reference": "Coran 24:33"
+    },
+    {
+     "no": 7,
+     "right": "Lui donner de la richesse au moment de l'affranchissement contractuel.",
+     "reference": "Coran 24:33"
+    },
+    {
+     "no": 8,
+     "right": "Affranchir un esclave en expiation pour l'avoir giflé ou frappé.",
+     "reference": "Muslim 1657"
+    },
+    {
+     "no": 9,
+     "right": "Ne pas l'accuser à tort ; l'accusateur sera flagellé le Jour de la Résurrection.",
+     "reference": "Boukhari 6858"
+    },
+    {
+     "no": 10,
+     "right": "Pardonner ses fautes de nombreuses fois.",
+     "reference": "Abou Daoud 5164"
+    },
+    {
+     "no": 11,
+     "right": "Consacrer une part de la zakat à l'affranchissement des esclaves.",
+     "reference": "Coran 9:60"
+    },
+    {
+     "no": 12,
+     "right": "Libérer les captifs.",
+     "reference": "Boukhari 3046"
+    },
+    {
+     "no": 13,
+     "right": "Ne pas vendre un homme libre comme esclave ; Allah le condamne.",
+     "reference": "Boukhari 2227"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "name": "Chauffeur (taxi, bus)",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honorer les contrats, y compris les accords de prix de transport.",
+     "reference": "Coran 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Payer le salaire complet à un employé engagé.",
+     "reference": "Boukhari 2227"
+    },
+    {
+     "no": 3,
+     "right": "Payer avant que sa sueur ne sèche.",
+     "reference": "Ibn Majah 2443"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "name": "Agriculteur",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honorer ses contrats avec lui.",
+     "reference": "Coran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "name": "Artisan / ouvrier",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Payer son salaire en entier ; Allah s'oppose à celui qui engage un travailleur, obtient tout le travail et ne le paie pas.",
+     "reference": "Boukhari 2227"
+    },
+    {
+     "no": 2,
+     "right": "Le payer promptement, avant que sa sueur ne sèche.",
+     "reference": "Ibn Majah 2443"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas le charger d'un travail au-delà de sa capacité.",
+     "reference": "Coran 2:286"
+    },
+    {
+     "no": 4,
+     "right": "Honorer son travail manuel honnête : la meilleure nourriture est celle que l'on gagne de ses propres mains.",
+     "reference": "Boukhari 2072"
+    },
+    {
+     "no": 5,
+     "right": "Reconnaître son savoir-faire et son honnêteté : un travailleur fort et digne de confiance est le meilleur à engager.",
+     "reference": "Coran 28:26"
+    },
+    {
+     "no": 6,
+     "right": "Engager un travailleur compétent et lui confier la tâche.",
+     "reference": "Boukhari 2263"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "name": "Vendeur",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne commercer avec lui que par consentement mutuel, sans prendre ses biens indûment.",
+     "reference": "Coran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "name": "Acheteur",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Le laisser garder ou rendre la marchandise jusqu'à ce que les deux parties se séparent.",
+     "reference": "Boukhari 2079; Boukhari 2113"
+    },
+    {
+     "no": 2,
+     "right": "Être sincère avec lui sur les défauts et les qualités ; le mensonge ôte la bénédiction de la vente.",
+     "reference": "Boukhari 2079"
+    },
+    {
+     "no": 3,
+     "right": "Lui signaler tout défaut ; ne pas vendre un article défectueux sans le dire.",
+     "reference": "Ibn Majah 2246"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas le tromper sur la marchandise.",
+     "reference": "Muslim 102; Abou Daoud 3452"
+    },
+    {
+     "no": 5,
+     "right": "Ne prendre ses biens que par un commerce auquel il consent.",
+     "reference": "Coran 4:29"
+    },
+    {
+     "no": 6,
+     "right": "Le protéger des transactions usuraires : le commerce est permis et le riba est interdit.",
+     "reference": "Coran 2:275"
+    },
+    {
+     "no": 7,
+     "right": "Lui donner des poids honnêtes ; la tricherie sur la mesure est condamnée.",
+     "reference": "Coran 83:1-3"
+    },
+    {
+     "no": 8,
+     "right": "Se montrer indulgent envers lui dans la transaction.",
+     "reference": "Boukhari 2076"
+    },
+    {
+     "no": 9,
+     "right": "Respecter les conditions convenues de la vente.",
+     "reference": "Tirmidhi 1352"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "name": "Associé en affaires",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Respecter les termes convenus entre lui et soi.",
+     "reference": "Tirmidhi 1352; Coran 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas lui faire de tort ; beaucoup d'associés le font.",
+     "reference": "Coran 38:24"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas prendre ses biens indûment.",
+     "reference": "Coran 4:29"
+    },
+    {
+     "no": 4,
+     "right": "Traiter honnêtement avec lui et éviter la tromperie, car c'est un frère musulman.",
+     "reference": "Muslim 102"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "name": "Dépositaire / gardien",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honorer les obligations convenues avec lui.",
+     "reference": "Coran 5:1"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "name": "Prêteur / créancier",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Mettre la dette par écrit pour un terme fixé, avec un scribe équitable.",
+     "reference": "Coran 2:282"
+    },
+    {
+     "no": 2,
+     "right": "Faire attester la dette par des témoins, ou donner un gage quand on ne trouve pas de scribe.",
+     "reference": "Coran 2:282; Coran 2:283"
+    },
+    {
+     "no": 3,
+     "right": "Agir équitablement avec lui quand il réclame son argent.",
+     "reference": "Boukhari 2306; Boukhari 2390; Muslim 1601"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas tarder à le rembourser quand on en a les moyens ; le retard de celui qui peut payer est une injustice.",
+     "reference": "Boukhari 2287"
+    },
+    {
+     "no": 5,
+     "right": "Le rembourser bien et généreusement ; les meilleurs sont ceux qui remboursent le mieux.",
+     "reference": "Boukhari 2306; Muslim 1601"
+    },
+    {
+     "no": 6,
+     "right": "Le laisser prendre un gage en garantie si nécessaire.",
+     "reference": "Coran 2:283"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "name": "Emprunteur",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lui accorder un délai supplémentaire s'il est en difficulté, et lui pardonner.",
+     "reference": "Coran 2:280"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas lui faire payer un supplément pour un emprunt.",
+     "reference": "Coran 2:275"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "name": "Locataire",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Respecter les termes convenus du contrat avec lui.",
+     "reference": "Tirmidhi 1352; Coran 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas lui faire de tort ni prendre ses biens injustement.",
+     "reference": "Coran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "name": "Entrepreneur / bâtisseur",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lui payer en entier le salaire convenu ; Allah s'oppose à celui qui obtient un travail complet et retient le salaire.",
+     "reference": "Boukhari 2227"
+    },
+    {
+     "no": 2,
+     "right": "Le payer promptement, avant que sa sueur ne sèche.",
+     "reference": "Ibn Majah 2443"
+    },
+    {
+     "no": 3,
+     "right": "Respecter les termes du contrat convenu ; ils engagent les deux parties.",
+     "reference": "Tirmidhi 1352; Coran 5:1"
+    },
+    {
+     "no": 4,
+     "right": "L'engager pour son savoir-faire et sa fiabilité.",
+     "reference": "Boukhari 2263; Coran 28:26"
+    },
+    {
+     "no": 5,
+     "right": "Honorer ses gains honnêtes faits de ses mains, qui sont la meilleure nourriture.",
+     "reference": "Boukhari 2072"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas lui prendre un paiement injustement ; traiter avec lui par consentement mutuel.",
+     "reference": "Coran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "name": "Client de magasin",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lui donner une mesure et un poids honnêtes ; ceux qui donnent moins sont condamnés.",
+     "reference": "Coran 83:1-3"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas le tromper sur les biens vendus.",
+     "reference": "Muslim 102; Abou Daoud 3452"
+    },
+    {
+     "no": 3,
+     "right": "Lui signaler les défauts.",
+     "reference": "Ibn Majah 2246"
+    },
+    {
+     "no": 4,
+     "right": "Le laisser garder ou rendre la marchandise jusqu'à ce que vous vous sépariez.",
+     "reference": "Boukhari 2079; Boukhari 2113"
+    },
+    {
+     "no": 5,
+     "right": "Être sincère avec lui sur les qualités et les défauts ; une vente n'est bénie que si les deux sont sincères.",
+     "reference": "Boukhari 2079"
+    },
+    {
+     "no": 6,
+     "right": "Être indulgent envers lui.",
+     "reference": "Boukhari 2076"
+    },
+    {
+     "no": 7,
+     "right": "Respecter les conditions de la vente.",
+     "reference": "Tirmidhi 1352; Coran 5:1"
+    },
+    {
+     "no": 8,
+     "right": "Ne prendre son argent que par un commerce auquel il consent.",
+     "reference": "Coran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "name": "Personne qui trouve un objet perdu",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Le laisser garder une brebis perdue qu'il a trouvée.",
+     "reference": "Boukhari 2436; Muslim 1722a"
+    },
+    {
+     "no": 2,
+     "right": "Laisser l'objet lui appartenir après un an sans réclamant, tout en gardant son droit si l'on se manifeste plus tard.",
+     "reference": "Muslim 1722a; Muslim 1722b"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "name": "Collecteur de la zakat",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Donner au collecteur sa part désignée des fonds de la zakat, comme l'une des huit catégories.",
+     "reference": "Coran 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Lui donner sa part des fonds de la zakat pour son travail de collecteur.",
+     "reference": "Coran 9:60"
+    },
+    {
+     "no": 3,
+     "right": "Examiner ses comptes équitablement.",
+     "reference": "Boukhari 1500; Boukhari 6979"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "name": "Bénéficiaire du waqf",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Donner le revenu aux groupes désignés par le fondateur.",
+     "reference": "Boukhari 2737"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas vendre, donner ni transmettre en héritage le bien constitué en waqf, afin que le bénéfice des bénéficiaires reste permanent.",
+     "reference": "Boukhari 2737"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "name": "Héritier",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Donner au fils le double de la part d'une fille.",
+     "reference": "Coran 4:11"
+    },
+    {
+     "no": 2,
+     "right": "Donner la moitié à une fille unique ; donner les deux tiers à partager à deux filles ou plus.",
+     "reference": "Coran 4:11"
+    },
+    {
+     "no": 3,
+     "right": "Donner un sixième à chaque parent si le défunt a laissé des enfants.",
+     "reference": "Coran 4:11"
+    },
+    {
+     "no": 4,
+     "right": "Donner un tiers à la mère s'il n'y a ni enfants ni frères et sœurs ; un sixième s'il y en a.",
+     "reference": "Coran 4:11"
+    },
+    {
+     "no": 5,
+     "right": "Donner la moitié ou le quart à un mari.",
+     "reference": "Coran 4:12"
+    },
+    {
+     "no": 6,
+     "right": "Donner le quart ou le huitième à une épouse.",
+     "reference": "Coran 4:12"
+    },
+    {
+     "no": 7,
+     "right": "Donner un sixième à un seul frère ou une seule sœur en kalala ; donner un tiers à partager à deux ou plus.",
+     "reference": "Coran 4:12"
+    },
+    {
+     "no": 8,
+     "right": "Donner la moitié à la sœur d'un défunt sans enfant ni parents ; donner deux tiers à deux sœurs ; un frère hérite de tout d'une sœur.",
+     "reference": "Coran 4:176"
+    },
+    {
+     "no": 9,
+     "right": "Donner d'abord les parts fixes aux héritiers ayant droit ; donner le reste au plus proche parent mâle.",
+     "reference": "Boukhari 6746"
+    },
+    {
+     "no": 10,
+     "right": "Ne pas faire de legs à un héritier, afin que les héritiers gardent leurs parts fixes.",
+     "reference": "Abou Daoud 2870; Tirmidhi 2120; Ibn Majah 2713"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "name": "Testateur (auteur du testament)",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lui permettre de léguer jusqu'à un tiers ; un tiers, c'est déjà beaucoup.",
+     "reference": "Boukhari 2742; Muslim 1628"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "name": "Esclave cherchant sa libération (moukatab)",
+   "group": "G",
+   "group_name": "Argent, travail et commerce",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Accepter son contrat de rachat de sa liberté quand on y voit du bien.",
+     "reference": "Coran 24:33"
+    },
+    {
+     "no": 2,
+     "right": "Lui donner une partie des biens d'Allah pour l'aider à payer.",
+     "reference": "Coran 24:33"
+    },
+    {
+     "no": 3,
+     "right": "Lui donner une part de la zakat, car l'affranchissement des esclaves est l'une des catégories.",
+     "reference": "Coran 9:60"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "name": "Dirigeant / chef",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lui obéir dans le bien, avec Allah et le Messager.",
+     "reference": "Coran 4:59"
+    },
+    {
+     "no": 2,
+     "right": "Lui obéir dans ce que l'on aime ou n'aime pas, mais pas dans la désobéissance à Allah.",
+     "reference": "Boukhari 7144"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "name": "Citoyen / personne gouvernée",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Rendre les dépôts à leurs propriétaires.",
+     "reference": "Coran 4:58"
+    },
+    {
+     "no": 2,
+     "right": "Juger avec justice entre les gens.",
+     "reference": "Coran 4:58"
+    },
+    {
+     "no": 3,
+     "right": "Prendre soin de ceux dont on est responsable comme leur tuteur, sachant qu'on en répondra.",
+     "reference": "Boukhari 893; Muslim 1829"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas tromper ses sujets ; les gouverner avec honnêteté.",
+     "reference": "Boukhari 7151"
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "name": "Plaideur",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gouverner équitablement à son égard.",
+     "reference": "Coran 4:58"
+    },
+    {
+     "no": 2,
+     "right": "Le juger sans que la haine ou les préférences influencent la décision.",
+     "reference": "Coran 5:8"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas accorder à un autre son droit à cause d'une parole habile.",
+     "reference": "Boukhari 2680"
+    },
+    {
+     "no": 4,
+     "right": "Témoigner équitablement dans son affaire, même contre des proches, riche ou pauvre.",
+     "reference": "Coran 4:135"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas acheter un verdict et le protéger contre un verdict acheté.",
+     "reference": "Abou Daoud 3580"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "name": "Témoin",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas nuire au scribe ni aux témoins.",
+     "reference": "Coran 2:282"
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "name": "Soldat",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Exhorter les soldats à craindre Allah et à bien traiter les musulmans qui les accompagnent.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 2,
+     "right": "Bien prendre soin des personnes à charge d'un combattant, afin que sa famille soit entretenue.",
+     "reference": "Boukhari 2843"
+    },
+    {
+     "no": 3,
+     "right": "Quand des ennemis assiégés demandent le jugement d'Allah, ne pas le leur promettre ; décider selon son propre jugement.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Préparer et renforcer les soldats pour la défense, en leur donnant moyens et entraînement.",
+     "reference": "Coran 8:60"
+    },
+    {
+     "no": 5,
+     "right": "Accepter la paix si l'ennemi y incline, épargnant aux soldats des combats inutiles.",
+     "reference": "Coran 8:61"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "name": "Combattant ennemi",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne combattre que ceux qui vous combattent et ne pas dépasser les limites.",
+     "reference": "Coran 2:190"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas être perfide ni rompre ses engagements avec l'ennemi.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas mutiler les corps des ennemis morts.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas voler dans le butin ; ne prendre que ce qui est légitime.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas tuer leurs enfants.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas exécuter les gens en les brûlant par le feu ; seul Allah châtie par le feu.",
+     "reference": "Boukhari 3016; Boukhari 3017"
+    },
+    {
+     "no": 7,
+     "right": "Accepter la paix si l'ennemi y incline.",
+     "reference": "Coran 8:61"
+    },
+    {
+     "no": 8,
+     "right": "Faire preuve de bonté et d'équité envers ceux qui ne vous combattent pas à cause de la foi.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 9,
+     "right": "Ne pas dire à celui qui offre la paix ou vous salue qu'il n'est pas croyant, par simple gain de ce monde ; vérifier d'abord.",
+     "reference": "Coran 4:94"
+    },
+    {
+     "no": 10,
+     "right": "Donner aux ennemis assiégés qui en font la demande un engagement que le commandant peut tenir, et le respecter.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 11,
+     "right": "Ne pas couper les arbres fruitiers ni détruire les lieux habités.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "name": "Prisonnier de guerre",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Nourrir les captifs, même en ayant soi-même besoin ; cela est loué comme de la piété.",
+     "reference": "Coran 76:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Libérer les captifs par bienveillance ou contre rançon une fois la guerre terminée.",
+     "reference": "Coran 47:4"
+    },
+    {
+     "no": 3,
+     "right": "Libérer le captif, nourrir l'affamé, rendre visite au malade.",
+     "reference": "Boukhari 3046"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas punir les captifs en les brûlant par le feu.",
+     "reference": "Boukhari 3016; Boukhari 3017"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas tuer les femmes et les enfants en temps de guerre.",
+     "reference": "Boukhari 3014; Boukhari 3015"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "name": "Non-combattants (femmes, enfants, personnes âgées)",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne combattre que ceux qui vous combattent ; ne pas transgresser.",
+     "reference": "Coran 2:190"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas tuer les femmes et les enfants.",
+     "reference": "Boukhari 3014"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas tuer les femmes et les enfants.",
+     "reference": "Boukhari 3015"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas tuer les enfants.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas mutiler.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas être perfide envers eux.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas tuer la personne âgée ou infirme.",
+     "reference": "Muwatta Malik 21.3.10"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas couper les arbres fruitiers ni détruire les lieux habités, ce qui protège les moyens de subsistance des civils.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "name": "Moine / adorateur d'autres religions",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Protéger les monastères, les églises, les synagogues et les mosquées, où le nom d'Allah est invoqué et où Allah repousse certains hommes par d'autres.",
+     "reference": "Coran 22:40"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas discuter avec les autres sur leur foi, sauf de la meilleure manière.",
+     "reference": "Coran 29:46"
+    },
+    {
+     "no": 3,
+     "right": "Ne contraindre personne en religion.",
+     "reference": "Coran 2:256"
+    },
+    {
+     "no": 4,
+     "right": "Faire preuve de bonté et d'équité envers les non-combattants d'autres confessions.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas être perfide.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas mutiler.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 7,
+     "right": "Laisser en paix, pendant la guerre, les moines et ceux qui se consacrent à l'adoration dans la retraite.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "name": "Citoyen non musulman (dhimmi)",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas les contraindre en religion.",
+     "reference": "Coran 2:256"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas faire de tort à celui qui est lié par un pacte, ne pas lui imposer plus que sa capacité ni prendre ses biens sans son consentement.",
+     "reference": "Abou Daoud 3052"
+    },
+    {
+     "no": 3,
+     "right": "Honorer leurs accords.",
+     "reference": "Boukhari 3052"
+    },
+    {
+     "no": 4,
+     "right": "Les défendre.",
+     "reference": "Boukhari 3052"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas leur imposer de taxes au-delà de leur capacité.",
+     "reference": "Boukhari 3052"
+    },
+    {
+     "no": 6,
+     "right": "Leur témoigner bonté et justice.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas tuer une personne liée par un traité ; celui qui le fait ne sentira pas l'odeur du Paradis.",
+     "reference": "Boukhari 3166"
+    },
+    {
+     "no": 8,
+     "right": "Protéger leurs lieux de culte, qui font partie de ceux qu'Allah protège.",
+     "reference": "Coran 22:40"
+    },
+    {
+     "no": 9,
+     "right": "Honorer les engagements et les pactes.",
+     "reference": "Boukhari 3174"
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "name": "Partenaire de traité (mu'ahid)",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas tuer une personne qui a un traité avec les musulmans ; celui qui le fait ne sentira pas l'odeur du Paradis, que l'on perçoit à quarante ans de distance.",
+     "reference": "Boukhari 3166"
+    },
+    {
+     "no": 2,
+     "right": "Faire preuve de bonté et d'équité envers ceux qui ne vous combattent pas à cause de la foi.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas trahir ni rompre ses engagements.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas réduire ni prendre ses droits issus du traité sans son consentement.",
+     "reference": "Abou Daoud 3052"
+    },
+    {
+     "no": 5,
+     "right": "Honorer le pacte.",
+     "reference": "Boukhari 3174; Boukhari 3052"
+    },
+    {
+     "no": 6,
+     "right": "Accepter la paix si l'autre camp y incline.",
+     "reference": "Coran 8:61"
+    },
+    {
+     "no": 7,
+     "right": "Honorer ses engagements même envers l'autre camp pendant une trêve.",
+     "reference": "Boukhari 3174"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "name": "Visiteur protégé (musta'min)",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Accorder protection à une personne de l'autre camp qui la demande, afin qu'elle entende la parole d'Allah, puis l'escorter jusqu'à son lieu de sécurité.",
+     "reference": "Coran 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas trahir un engagement de sécurité.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas tuer une personne sous pacte ; celui qui le fait ne sentira pas l'odeur du Paradis.",
+     "reference": "Boukhari 3166"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "name": "Gens du Livre",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas discuter avec eux, sauf de la meilleure manière, hormis avec ceux qui agissent injustement.",
+     "reference": "Coran 29:46"
+    },
+    {
+     "no": 2,
+     "right": "Considérer leur nourriture comme licite pour soi, et les laisser manger votre nourriture licite.",
+     "reference": "Coran 5:5"
+    },
+    {
+     "no": 3,
+     "right": "Verser la dot si l'on épouse leurs femmes vertueuses.",
+     "reference": "Coran 5:5"
+    },
+    {
+     "no": 4,
+     "right": "Leur témoigner bonté et équité tant qu'ils ne vous combattent pas à cause de la foi.",
+     "reference": "Coran 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Protéger leurs lieux de culte.",
+     "reference": "Coran 22:40"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas les contraindre en religion.",
+     "reference": "Coran 2:256"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas leur faire de tort dans le cadre d'un pacte.",
+     "reference": "Abou Daoud 3052"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "name": "Espion ou informateur",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Éviter les soupçons et ne pas s'espionner les uns les autres.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Se garder du soupçon, ne pas chercher les défauts ni espionner.",
+     "reference": "Boukhari 6064"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "name": "Hypocrite",
+   "group": "H",
+   "group_name": "Loi, gouvernement et guerre",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Traiter un hypocrite selon ce qu'il dit en apparence, même si son serment est faux, jusqu'à ce que la révélation éclaire l'affaire.",
+     "reference": "Boukhari 4900; Muslim 2772"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas faire tuer un hypocrite, afin que les gens ne disent pas que Muhammad tue ses compagnons.",
+     "reference": "Boukhari 4905"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas dire à celui qui offre le salut de paix qu'il n'est pas croyant ; vérifier d'abord.",
+     "reference": "Coran 4:94"
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "name": "Enseignant",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honorer ceux à qui la science a été donnée, qu'Allah élève en rang.",
+     "reference": "Coran 58:11"
+    },
+    {
+     "no": 2,
+     "right": "Honorer le cercle d'enseignement, dont les membres sont récompensés par la sérénité, la miséricorde et un chemin facilité vers le Paradis.",
+     "reference": "Muslim 2699a"
+    },
+    {
+     "no": 3,
+     "right": "En tant qu'apprenant, demander à Allah d'accroître sa science.",
+     "reference": "Coran 20:114"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "name": "Élève / étudiant",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Enseigner à l'étudiant qui le demande, à partir de la guidance reçue.",
+     "reference": "Coran 18:66"
+    },
+    {
+     "no": 2,
+     "right": "Expliquer les choses à l'étudiant en temps voulu, même si l'on a d'abord posé la patience comme condition.",
+     "reference": "Coran 18:67-70"
+    },
+    {
+     "no": 3,
+     "right": "Enseigner avec facilité et bonne nouvelle, sans faire fuir les apprenants.",
+     "reference": "Boukhari 69"
+    },
+    {
+     "no": 4,
+     "right": "Mettre la science par écrit pour un étudiant qui le demande.",
+     "reference": "Boukhari 112"
+    },
+    {
+     "no": 5,
+     "right": "Corriger l'erreur d'un étudiant avec douceur, sans gronder, frapper ni insulter.",
+     "reference": "Muslim 537a"
+    },
+    {
+     "no": 6,
+     "right": "Répondre aux étudiants quand ils posent des questions.",
+     "reference": "Muslim 537a"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "name": "Médecin / infirmier",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Honorer le travail du médecin, car Allah a créé un remède pour chaque maladie et l'action du médecin est encouragée.",
+     "reference": "Boukhari 5678"
+    },
+    {
+     "no": 2,
+     "right": "Ne tenir pour responsable que celui qui pratique la médecine sans être connu comme praticien, et non un médecin reconnu.",
+     "reference": "Abou Daoud 4586"
+    },
+    {
+     "no": 3,
+     "right": "Respecter le médecin ou l'infirmier et ne pas leur nuire, car le sang, les biens et l'honneur d'un musulman sont inviolables.",
+     "reference": "Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "name": "Patient",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Permettre au malade de chercher un traitement, car chaque maladie a un remède.",
+     "reference": "Boukhari 5678"
+    },
+    {
+     "no": 2,
+     "right": "Permettre au malade de chercher un traitement ; Allah n'a pas fait de maladie sans remède, sauf la vieillesse.",
+     "reference": "Abou Daoud 3855"
+    },
+    {
+     "no": 3,
+     "right": "Rendre visite au malade, ce qui est l'un des cinq droits d'un musulman sur un autre.",
+     "reference": "Boukhari 1240"
+    },
+    {
+     "no": 4,
+     "right": "Rendre visite au malade.",
+     "reference": "Boukhari 5649"
+    },
+    {
+     "no": 5,
+     "right": "Poser la main sur le malade et faire l'invocation rapportée en lui rendant visite.",
+     "reference": "Muslim 2191"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas laisser le malade être soigné par quelqu'un qui n'est pas connu comme praticien.",
+     "reference": "Abou Daoud 4586"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "name": "Pharmacien",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Reconnaître le travail du pharmacien comme un service légitime, car chaque maladie a un remède créé.",
+     "reference": "Boukhari 5678"
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "name": "Écrivain / scribe",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas nuire au scribe ni aux témoins.",
+     "reference": "Coran 2:282"
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "name": "Journaliste / personnel des médias",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Respecter le sang, les biens et l'honneur du journaliste, qui sont inviolables.",
+     "reference": "Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "name": "Utilisateur des réseaux sociaux",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas l'espionner ni médire de lui ; la médisance est comparée au fait de manger la chair de son frère mort.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Vérifier une nouvelle avant de la partager.",
+     "reference": "Coran 49:6"
+    },
+    {
+     "no": 3,
+     "right": "En dire du bien ou se taire.",
+     "reference": "Boukhari 6018; Boukhari 6475"
+    },
+    {
+     "no": 4,
+     "right": "Se garder du soupçon ; ne pas chercher ses défauts ni l'espionner.",
+     "reference": "Boukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas médire de lui ni traquer ses défauts.",
+     "reference": "Abou Daoud 4880"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas violer son sang, ses biens ni son honneur, qui sont inviolables.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas lui nuire par la langue ou par les mains.",
+     "reference": "Boukhari 10"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas rapporter tout ce que l'on entend.",
+     "reference": "Muslim 5"
+    },
+    {
+     "no": 9,
+     "right": "Ne pas lui dire même un petit mensonge.",
+     "reference": "Abou Daoud 4991"
+    },
+    {
+     "no": 10,
+     "right": "Ne pas le mentionner en son absence d'une façon qu'il n'aimerait pas, même si c'est un défaut réel.",
+     "reference": "Muslim 2589"
+    },
+    {
+     "no": 11,
+     "right": "Ne pas colporter de ragots, ce contre quoi l'on met sévèrement en garde.",
+     "reference": "Muslim 105"
+    },
+    {
+     "no": 12,
+     "right": "Laisser la victime chercher réparation et ne révéler que ce qui est nécessaire à quelqu'un qui peut aider.",
+     "reference": "Boukhari 5364"
+    },
+    {
+     "no": 13,
+     "right": "Réparer tout tort qui lui a été fait dans son honneur ou autrement, et demander son pardon.",
+     "reference": "Boukhari 2449"
+    },
+    {
+     "no": 14,
+     "right": "Ne pas compter sur la seule adoration pour effacer les torts qui lui ont été faits ; les réparer.",
+     "reference": "Muslim 2581"
+    },
+    {
+     "no": 15,
+     "right": "Ne pas céder à la colère dans les disputes avec lui.",
+     "reference": "Boukhari 6116"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "name": "Inconnu en ligne",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Éviter les soupçons, l'espionnage et la médisance, même envers quelqu'un que l'on n'a jamais rencontré.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Vérifier une nouvelle avant d'agir ou de la répandre.",
+     "reference": "Coran 49:6"
+    },
+    {
+     "no": 3,
+     "right": "En dire du bien ou se taire.",
+     "reference": "Boukhari 6018; Boukhari 6475"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas rechercher ses défauts.",
+     "reference": "Boukhari 6064; Abou Daoud 4880"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas violer son sang, ses biens ni son honneur, qui sont inviolables.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas lui nuire par la langue ou par les mains.",
+     "reference": "Boukhari 10"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas répandre tout ce que l'on entend.",
+     "reference": "Muslim 5"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas lui dire même un petit mensonge.",
+     "reference": "Abou Daoud 4991"
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "name": "Orateur public / imam",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Prier pour qu'Allah guide les imams, car l'imam est responsable.",
+     "reference": "Abou Daoud 517"
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "name": "Muezzin",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Faire confiance au muezzin et demander à Allah de pardonner aux muezzins.",
+     "reference": "Abou Daoud 517"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "name": "Visiteur de la mosquée",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Enseigner avec douceur à un visiteur qui se trompe ; les mosquées sont faites pour l'invocation, la prière et le Coran.",
+     "reference": "Muslim 285"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "name": "Pèlerin (hajji)",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Garantir la sécurité du pèlerin dans la Maison sacrée ; quiconque y entre est en sécurité.",
+     "reference": "Coran 3:97"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas provoquer un pèlerin ni se quereller avec lui, afin que son pèlerinage reste exempt de propos obscènes, de mal et de querelles.",
+     "reference": "Coran 2:197"
+    },
+    {
+     "no": 3,
+     "right": "Respecter le pèlerin qui accomplit le Hajj sincèrement, sans obscénité ni péché, car il revient aussi pur de péchés qu'un nouveau-né.",
+     "reference": "Boukhari 1521"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas entraver ni décourager un pèlerin, car un Hajj accepté n'a d'autre récompense que le Paradis.",
+     "reference": "Boukhari 1773"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "name": "Personne qui conseille",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Accepter le conseil sincère de celui qui conseille, car la religion est le conseil sincère.",
+     "reference": "Muslim 55"
+    },
+    {
+     "no": 2,
+     "right": "Rendre ses salutations à celui qui conseille.",
+     "reference": "Boukhari 1240"
+    },
+    {
+     "no": 3,
+     "right": "Rendre visite à celui qui conseille quand il est malade.",
+     "reference": "Boukhari 1240"
+    },
+    {
+     "no": 4,
+     "right": "Suivre le cortège funèbre de celui qui conseille.",
+     "reference": "Boukhari 1240"
+    },
+    {
+     "no": 5,
+     "right": "Accepter les invitations de celui qui conseille.",
+     "reference": "Boukhari 1240"
+    },
+    {
+     "no": 6,
+     "right": "Bénir celui qui conseille quand il éternue.",
+     "reference": "Boukhari 1240"
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "name": "Bienfaiteur (muhsin)",
+   "group": "I",
+   "group_name": "Éducation, santé, médias",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas blâmer ni se plaindre de ceux qui font le bien.",
+     "reference": "Coran 9:91"
+    },
+    {
+     "no": 2,
+     "right": "Rendre le bien par le bien, car la récompense du bien est le bien.",
+     "reference": "Coran 55:60"
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "name": "Chameau / cheval / âne (montures)",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Craindre Allah à propos de ces animaux muets et les monter lorsqu'ils sont en état.",
+     "reference": "Abou Daoud 2548"
+    },
+    {
+     "no": 2,
+     "right": "Bien les nourrir.",
+     "reference": "Abou Daoud 2548"
+    },
+    {
+     "no": 3,
+     "right": "Être bon envers toute créature vivante, par exemple donner à boire à celle qui a soif.",
+     "reference": "Abou Daoud 2550"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas prendre les animaux comme cibles de tir pour le sport.",
+     "reference": "Muslim 1957"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas tirer sur un animal attaché ni le maltraiter cruellement ; celui qui le fait est maudit.",
+     "reference": "Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "name": "Bovins, moutons, chèvres (bétail)",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Prendre soin du bétail, qui vous donne une boisson pure dans son lait.",
+     "reference": "Coran 16:66"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas enfermer un animal sans nourriture ni eau ; une personne est punie pour cela.",
+     "reference": "Boukhari 2365"
+    },
+    {
+     "no": 3,
+     "right": "Être bon envers toute créature vivante, y compris en lui donnant de l'eau.",
+     "reference": "Abou Daoud 2550"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "name": "Animaux destinés à l'abattage",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Faire preuve d'excellence en toute chose ; en abattant, le faire bien.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 2,
+     "right": "Aiguiser le couteau afin que l'animal meure sans souffrir.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas utiliser les êtres vivants comme cibles ni les acculer pour le sport.",
+     "reference": "Muslim 1957"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas utiliser les êtres vivants comme cibles ; celui qui le fait est maudit.",
+     "reference": "Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "name": "Chien",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Être bon envers un chien assoiffé et lui donner de l'eau ; un homme a été pardonné pour cela.",
+     "reference": "Boukhari 2363"
+    },
+    {
+     "no": 2,
+     "right": "Donner de l'eau à un chien assoiffé.",
+     "reference": "Boukhari 3467"
+    },
+    {
+     "no": 3,
+     "right": "Donner de l'eau à un chien assoiffé.",
+     "reference": "Muslim 2245a"
+    },
+    {
+     "no": 4,
+     "right": "Être bon envers toute créature vivante ; il y a une récompense pour cela.",
+     "reference": "Boukhari 2363"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas prendre une poule ou un animal pour cible.",
+     "reference": "Muslim 1957; Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "name": "Chat",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas attacher un chat, sans le nourrir ni le laisser chercher sa nourriture.",
+     "reference": "Boukhari 3318"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas affamer un chat ni lui refuser l'eau.",
+     "reference": "Boukhari 2365"
+    },
+    {
+     "no": 3,
+     "right": "Être bon envers toute créature vivante ; il y a une récompense pour cela.",
+     "reference": "Boukhari 2363"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "name": "Oiseaux",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas affliger une mère oiseau en prenant ses petits.",
+     "reference": "Abou Daoud 5268"
+    },
+    {
+     "no": 2,
+     "right": "Rendre les petits à la mère oiseau.",
+     "reference": "Abou Daoud 5268"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas utiliser les oiseaux comme cibles de tir à l'arc.",
+     "reference": "Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "name": "Fourmis et insectes",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas brûler une fourmilière.",
+     "reference": "Muslim 2241"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas punir les fourmis par le feu ; cela n'appartient qu'au Seigneur du feu.",
+     "reference": "Abou Daoud 5268"
+    },
+    {
+     "no": 3,
+     "right": "Éviter de faire du mal aux fourmis.",
+     "reference": "Coran 27:18"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "name": "Poissons et créatures marines",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas prendre les êtres vivants comme cibles.",
+     "reference": "Muslim 1957"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "name": "Animaux sauvages",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas chasser ni tuer de gibier terrestre en état d'ihram.",
+     "reference": "Coran 5:95"
+    },
+    {
+     "no": 2,
+     "right": "Verser une compensation si l'on tue délibérément du gibier en état d'ihram.",
+     "reference": "Coran 5:95"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas chasser le gibier terrestre pendant le pèlerinage.",
+     "reference": "Coran 5:96"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas poursuivre le gibier dans le sanctuaire de La Mecque.",
+     "reference": "Boukhari 1587; Boukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas couper les buissons épineux ni les plantes du sanctuaire de La Mecque.",
+     "reference": "Boukhari 1587; Boukhari 1834"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas utiliser un animal vivant comme cible pour le sport.",
+     "reference": "Boukhari 5515; Muslim 1958"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas mutiler un animal vivant.",
+     "reference": "Boukhari 5515"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas brûler une fourmilière ; le châtiment par le feu n'appartient qu'au Seigneur du feu.",
+     "reference": "Abou Daoud 5268; Boukhari 3019"
+    },
+    {
+     "no": 9,
+     "right": "Rendre les petits pris à une mère oiseau affligé.",
+     "reference": "Abou Daoud 5268"
+    },
+    {
+     "no": 10,
+     "right": "Quand tuer est licite, le faire de la meilleure manière en épargnant la souffrance à l'animal.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 11,
+     "right": "Ne pas faire de tort aux animaux ; leurs droits leur seront rendus le Jour de la Résurrection.",
+     "reference": "Muslim 2582"
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "name": "Animaux dans les combats",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas frapper les animaux au visage.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas marquer les animaux au fer au visage.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas utiliser un animal vivant comme cible de tir.",
+     "reference": "Boukhari 5515; Muslim 1958"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas mutiler un animal vivant.",
+     "reference": "Boukhari 5515"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas punir un animal en le brûlant.",
+     "reference": "Abou Daoud 5268"
+    },
+    {
+     "no": 6,
+     "right": "Réduire au minimum la souffrance d'un animal, même à l'abattage.",
+     "reference": "Muslim 1955"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "name": "Animaux en général (toutes les créatures)",
+   "group": "J",
+   "group_name": "Animaux",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Faire preuve de bonté, par exemple donner de l'eau, envers toute créature vivante ; cela vaut une récompense.",
+     "reference": "Boukhari 2363; Muslim 2244"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas enfermer un animal sans le nourrir ni le laisser se nourrir.",
+     "reference": "Boukhari 3318; Muslim 2242"
+    },
+    {
+     "no": 3,
+     "right": "Faire preuve d'excellence en toute chose, y compris à l'abattage ; aiguiser le couteau et épargner l'animal.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas utiliser un animal vivant comme cible.",
+     "reference": "Boukhari 5515; Muslim 1958"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas mutiler les animaux.",
+     "reference": "Boukhari 5515"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas brûler les animaux.",
+     "reference": "Abou Daoud 5268"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas frapper un animal au visage.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas marquer un animal au fer au visage.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 9,
+     "right": "Rendre les petits pris à leur mère affligée.",
+     "reference": "Abou Daoud 5268"
+    },
+    {
+     "no": 10,
+     "right": "Ne pas faire de tort aux animaux ; leurs droits seront réglés entre eux le Jour de la Résurrection.",
+     "reference": "Muslim 2582"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "name": "Terre",
+   "group": "K",
+   "group_name": "Environnement et biens",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas semer la corruption sur terre après qu'elle a été remise en ordre.",
+     "reference": "Coran 7:56"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas s'efforcer de répandre le désordre ni de détruire les cultures et le bétail ; Allah n'aime pas le désordre.",
+     "reference": "Coran 2:205"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas accomplir d'actes qui répandent la corruption sur terre et sur mer.",
+     "reference": "Coran 30:41"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas gaspiller les ressources.",
+     "reference": "Coran 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Planter des arbres ou des cultures ; c'est une aumône continue.",
+     "reference": "Muslim 1552; Boukhari 2320"
+    },
+    {
+     "no": 6,
+     "right": "Planter même si l'Heure est là et que l'on tient un jeune plant.",
+     "reference": "Ahmad 12902"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas souiller les routes ni les lieux de repos ombragés.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 8,
+     "right": "Écarter des chemins ce qui est nuisible.",
+     "reference": "Muslim 2618; Muslim 553"
+    },
+    {
+     "no": 9,
+     "right": "Préserver l'équilibre de la création sans le perturber.",
+     "reference": "Coran 55:7-9"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "name": "Arbres et plantes",
+   "group": "K",
+   "group_name": "Environnement et biens",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Planter un arbre ou semer une graine ; ce qu'une personne, un oiseau ou un animal en mange est une aumône.",
+     "reference": "Boukhari 2320"
+    },
+    {
+     "no": 2,
+     "right": "Planter un jeune plant même si l'Heure est sur le point de venir.",
+     "reference": "Ahmad 12902"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas détruire les cultures ; Allah n'aime pas la propagation du désordre.",
+     "reference": "Coran 2:205"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas couper les buissons épineux ni les plantes dans le sanctuaire de La Mecque.",
+     "reference": "Boukhari 1587; Boukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas couper les arbres du sanctuaire de Médine.",
+     "reference": "Boukhari 1867"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas semer la corruption sur terre.",
+     "reference": "Coran 7:56"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas gaspiller les ressources.",
+     "reference": "Coran 7:31"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "name": "Eau (rivières, puits)",
+   "group": "K",
+   "group_name": "Environnement et biens",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Partager pâturage, eau et feu avec les musulmans.",
+     "reference": "Abou Daoud 3477"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas retenir l'eau en surplus, ce qui empêche les autres de faire paître leurs bêtes.",
+     "reference": "Boukhari 2353"
+    },
+    {
+     "no": 3,
+     "right": "Donner de l'eau à une créature assoiffée ; cela vaut une récompense.",
+     "reference": "Boukhari 2363; Muslim 2244"
+    },
+    {
+     "no": 4,
+     "right": "Manger et boire, mais sans gaspiller.",
+     "reference": "Coran 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas uriner dans une eau stagnante pour ensuite s'y laver.",
+     "reference": "Boukhari 239"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas se soulager sur les routes ni dans les lieux de repos ombragés.",
+     "reference": "Muslim 269"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "name": "Air et pollution",
+   "group": "K",
+   "group_name": "Environnement et biens",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas semer la corruption sur terre.",
+     "reference": "Coran 7:56"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas souiller les routes ni l'ombre utilisées par les gens.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 3,
+     "right": "Écarter de la route des musulmans ce qui est nuisible.",
+     "reference": "Muslim 2618"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas gaspiller les ressources.",
+     "reference": "Coran 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas pointer une arme contre son frère.",
+     "reference": "Muslim 2617"
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "name": "Routes",
+   "group": "K",
+   "group_name": "Environnement et biens",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Si l'on s'assoit sur les routes, donner à la route son droit.",
+     "reference": "Boukhari 2465"
+    },
+    {
+     "no": 2,
+     "right": "Baisser le regard sur la route.",
+     "reference": "Boukhari 2465"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas nuire aux autres sur la route.",
+     "reference": "Boukhari 2465"
+    },
+    {
+     "no": 4,
+     "right": "Rendre le salut sur la route.",
+     "reference": "Boukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Ordonner le bien et interdire le mal sur la route.",
+     "reference": "Boukhari 2465"
+    },
+    {
+     "no": 6,
+     "right": "Écarter du chemin ce qui gêne.",
+     "reference": "Muslim 2618; Muslim 553"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas se soulager sur les voies de passage ni à l'ombre où les gens se reposent.",
+     "reference": "Muslim 269"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "name": "Espaces publics et parcs",
+   "group": "K",
+   "group_name": "Environnement et biens",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Écarter des chemins des musulmans ce qui gêne.",
+     "reference": "Muslim 2618"
+    },
+    {
+     "no": 2,
+     "right": "Écarter du chemin ce qui nuit.",
+     "reference": "Muslim 553"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas se soulager sur les chemins publics ni à l'ombre.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas nuire aux autres dans les lieux publics.",
+     "reference": "Boukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Ne pas semer la corruption.",
+     "reference": "Coran 7:56"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas gaspiller.",
+     "reference": "Coran 7:31"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas détruire les cultures ni le bétail pour répandre la corruption.",
+     "reference": "Coran 2:205"
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "name": "Mosquée (bâtiment)",
+   "group": "K",
+   "group_name": "Environnement et biens",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "N'invoquer personne d'autre qu'Allah dans les mosquées, qui Lui appartiennent.",
+     "reference": "Coran 72:18"
+    },
+    {
+     "no": 2,
+     "right": "Ne laisser entretenir les mosquées que par les croyants qui croient en Allah et au Dernier Jour.",
+     "reference": "Coran 9:18"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas cracher dans la mosquée ; c'est un péché, et son expiation est de l'enterrer.",
+     "reference": "Boukhari 415; Muslim 553"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas utiliser les mosquées pour l'urine ou la saleté ; les réserver à l'invocation, à la prière et au Coran, et laver toute impureté.",
+     "reference": "Muslim 285"
+    },
+    {
+     "no": 5,
+     "right": "Construire des mosquées dans les quartiers et les garder propres et parfumées.",
+     "reference": "Abou Daoud 455"
+    },
+    {
+     "no": 6,
+     "right": "Balayer la mosquée.",
+     "reference": "Boukhari 458"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "name": "Le Haram et le sanctuaire de Médine",
+   "group": "K",
+   "group_name": "Environnement et biens",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas violer les rites, les mois sacrés ni les offrandes.",
+     "reference": "Coran 5:2"
+    },
+    {
+     "no": 2,
+     "right": "Considérer La Mecque comme un lieu de refuge.",
+     "reference": "Coran 29:67"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas poursuivre le gibier de La Mecque, qui est un sanctuaire.",
+     "reference": "Boukhari 1587; Boukhari 1834"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas couper les épines ni l'herbe de La Mecque.",
+     "reference": "Boukhari 1587; Boukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Ne ramasser un objet perdu à La Mecque que pour l'annoncer.",
+     "reference": "Boukhari 1587; Boukhari 1834"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas combattre à La Mecque.",
+     "reference": "Boukhari 1834"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas couper les arbres de Médine, un sanctuaire.",
+     "reference": "Boukhari 1867"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas innover à Médine ; l'innovateur encourt la malédiction d'Allah, des anges et de tous les hommes.",
+     "reference": "Muslim 1370; Muslim 1366; Boukhari 1867"
+    },
+    {
+     "no": 9,
+     "right": "Ne pas abriter un innovateur à Médine.",
+     "reference": "Muslim 1370; Muslim 1366"
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "name": "Ciel, montagnes et mer (la création)",
+   "group": "K",
+   "group_name": "Environnement et biens",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas transgresser la balance ; peser avec justice.",
+     "reference": "Coran 55:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas semer la corruption sur terre après qu'elle a été remise en ordre.",
+     "reference": "Coran 7:56"
+    },
+    {
+     "no": 3,
+     "right": "Prendre le gibier de mer comme subsistance licite, avec des limites pendant l'ihram.",
+     "reference": "Coran 5:96"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas punir une créature par le feu ; même les fourmis glorifient Allah.",
+     "reference": "Boukhari 3019; Abou Daoud 5268"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "name": "Nourriture et richesse",
+   "group": "K",
+   "group_name": "Environnement et biens",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas gaspiller la nourriture ni les biens ; manger et boire sans excès.",
+     "reference": "Coran 7:31"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas dépenser avec prodigalité ; les prodigues sont les frères des démons.",
+     "reference": "Coran 17:26-27"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas dilapider ses biens par extravagance, ce qu'Allah n'aime pas.",
+     "reference": "Boukhari 1477"
+    },
+    {
+     "no": 4,
+     "right": "Partager la nourriture ; la nourriture de deux suffit à trois, et celle de trois suffit à quatre.",
+     "reference": "Boukhari 5392"
+    },
+    {
+     "no": 5,
+     "right": "Utiliser pleinement la nourriture : lécher les doigts et le plat, car on ne sait pas où se trouve la bénédiction.",
+     "reference": "Muslim 2033a"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas prendre ni consommer les biens injustement ; ne commercer que par consentement mutuel.",
+     "reference": "Coran 4:29"
+    },
+    {
+     "no": 7,
+     "right": "Dépenser ses biens à bon escient et ne pas les refuser aux proches, aux pauvres et aux voyageurs.",
+     "reference": "Coran 17:26"
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "name": "Soi-même (âme)",
+   "group": "L",
+   "group_name": "Soi-même",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas vous tuer vous-mêmes.",
+     "reference": "Coran 4:29"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas vous jeter dans la perdition.",
+     "reference": "Coran 2:195"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas se suicider par quelque moyen que ce soit ; c'est interdit et fortement déconseillé.",
+     "reference": "Boukhari 5778"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas tuer un croyant injustement ; c'est un péché grave.",
+     "reference": "Coran 4:93"
+    },
+    {
+     "no": 5,
+     "right": "Donner à soi-même son droit : garder un équilibre entre adoration et repos.",
+     "reference": "Abou Daoud 1369"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "name": "Corps",
+   "group": "L",
+   "group_name": "Soi-même",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Donner au corps son droit : ne pas jeûner et prier la nuit sans repos.",
+     "reference": "Boukhari 1975"
+    },
+    {
+     "no": 2,
+     "right": "Donner à soi-même son droit : jeûner et rompre le jeûne, prier et dormir.",
+     "reference": "Abou Daoud 1369"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas se jeter dans la perdition.",
+     "reference": "Coran 2:195"
+    },
+    {
+     "no": 4,
+     "right": "Éviter les intoxicants, impureté issue de l'œuvre de Satan.",
+     "reference": "Coran 5:90"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "name": "Yeux",
+   "group": "L",
+   "group_name": "Soi-même",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Baisser le regard et préserver sa chasteté.",
+     "reference": "Coran 24:30"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas regarder ce qui est interdit ; les yeux commettent le zina par cela.",
+     "reference": "Boukhari 6243"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas suivre ce dont on n'a pas connaissance ; la vue sera interrogée.",
+     "reference": "Coran 17:36"
+    },
+    {
+     "no": 4,
+     "right": "Donner aux yeux leur droit : ne pas veiller toute la nuit en adoration sans leur laisser de repos.",
+     "reference": "Boukhari 1975"
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "name": "Oreilles et langue",
+   "group": "L",
+   "group_name": "Soi-même",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas suivre sans connaissance ; l'ouïe, la vue et le cœur seront interrogés.",
+     "reference": "Coran 17:36"
+    },
+    {
+     "no": 2,
+     "right": "Dire du bien ou se taire.",
+     "reference": "Boukhari 6475; Boukhari 6018"
+    },
+    {
+     "no": 3,
+     "right": "Garder ce qui est entre ses mâchoires et ses jambes, pour obtenir le Paradis.",
+     "reference": "Boukhari 6474"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas parler de ce qui est interdit ; c'est le zina de la langue.",
+     "reference": "Boukhari 6243"
+    },
+    {
+     "no": 5,
+     "right": "Mettre les autres à l'abri de sa langue et de ses mains.",
+     "reference": "Boukhari 10"
+    },
+    {
+     "no": 6,
+     "right": "Ne pas médire.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas espionner.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas se moquer.",
+     "reference": "Coran 49:11"
+    },
+    {
+     "no": 9,
+     "right": "Ne pas injurier par des sobriquets.",
+     "reference": "Coran 49:11"
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "name": "Mains et pieds",
+   "group": "L",
+   "group_name": "Soi-même",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas nuire aux autres par sa langue ou ses mains.",
+     "reference": "Boukhari 10"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas se jeter dans la perdition de ses propres mains.",
+     "reference": "Coran 2:195"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas ôter la vie injustement.",
+     "reference": "Coran 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas prendre injustement les biens des autres.",
+     "reference": "Coran 4:29"
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "name": "Cœur",
+   "group": "L",
+   "group_name": "Soi-même",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Apporter à Allah un cœur sain, car seul celui qui le fait est sauvé.",
+     "reference": "Coran 26:88-89"
+    },
+    {
+     "no": 2,
+     "right": "Garder son cœur sain, puisque sa santé décide de la santé de tout le corps.",
+     "reference": "Boukhari 52"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas s'envier, se haïr ni se détourner les uns des autres ; la piété est ici.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 4,
+     "right": "Se garder du soupçon, de la jalousie et de la haine.",
+     "reference": "Boukhari 6064"
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "name": "Esprit",
+   "group": "L",
+   "group_name": "Soi-même",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Éviter les intoxicants, impureté issue de l'œuvre de Satan.",
+     "reference": "Coran 5:90"
+    },
+    {
+     "no": 2,
+     "right": "Ne boire aucun intoxicant ; tout intoxicant est khamr et interdit.",
+     "reference": "Muslim 2003a"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas boire de khamr en ce monde sans se repentir, sinon on en est privé dans l'au-delà.",
+     "reference": "Boukhari 5575"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas suivre ce dont on n'a pas connaissance ; l'ouïe, la vue et l'intelligence seront interrogées.",
+     "reference": "Coran 17:36"
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "name": "Temps et santé",
+   "group": "L",
+   "group_name": "Soi-même",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Consacrer son temps à la foi, aux bonnes œuvres, et à s'exhorter à la vérité et à la patience.",
+     "reference": "Coran 103:1-3"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas gaspiller la santé et le temps libre, deux bienfaits que beaucoup de gens perdent.",
+     "reference": "Boukhari 6412"
+    },
+    {
+     "no": 3,
+     "right": "Donner à son corps et à soi-même leur droit au repos ; ne pas les surcharger.",
+     "reference": "Boukhari 1975; Abou Daoud 1369"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas vous détruire vous-mêmes.",
+     "reference": "Coran 2:195"
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "name": "Vie privée et honneur d'une personne",
+   "group": "L",
+   "group_name": "Soi-même",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas espionner, ni chercher les défauts, ni médire.",
+     "reference": "Coran 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas se moquer des autres, ni les diffamer, ni utiliser de sobriquets insultants.",
+     "reference": "Coran 49:11"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas entrer dans les maisons sans permission et sans salutation.",
+     "reference": "Coran 24:27"
+    },
+    {
+     "no": 4,
+     "right": "Se garder du soupçon ; ne pas espionner, envier ni haïr.",
+     "reference": "Boukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Considérer le sang, les biens et l'honneur d'un musulman comme inviolables.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 6,
+     "right": "Considérer la vie, les biens et l'honneur comme sacrés, comme ce jour.",
+     "reference": "Boukhari 1739"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas répandre l'indécence parmi les croyants ; elle est punie.",
+     "reference": "Coran 24:19"
+    },
+    {
+     "no": 8,
+     "right": "Ne pas faire de tort à un autre musulman, ne pas l'abandonner ni le mépriser.",
+     "reference": "Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "name": "Vie d'un être humain",
+   "group": "L",
+   "group_name": "Soi-même",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ne pas tuer une personne injustement ; c'est comme tuer toute l'humanité, et en sauver une est comme sauver toute l'humanité.",
+     "reference": "Coran 5:32"
+    },
+    {
+     "no": 2,
+     "right": "Ne pas tuer la vie qu'Allah a rendue sacrée, sauf en toute légitimité.",
+     "reference": "Coran 6:151"
+    },
+    {
+     "no": 3,
+     "right": "Ne pas ôter une vie sacrée sauf par un droit légal ; si l'on est un héritier investi d'autorité, ne pas dépasser les limites.",
+     "reference": "Coran 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Ne pas tuer un croyant intentionnellement ; il est puni par l'Enfer.",
+     "reference": "Coran 4:93"
+    },
+    {
+     "no": 5,
+     "right": "Considérer la vie, les biens et l'honneur comme sacrés.",
+     "reference": "Boukhari 1739"
+    },
+    {
+     "no": 6,
+     "right": "Considérer le sang d'un musulman comme inviolable.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 7,
+     "right": "Ne pas vous tuer vous-mêmes.",
+     "reference": "Coran 4:29"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+services:
+  - type: web
+    name: mauiza
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://mauiza-backend.onrender.com
+    routes:
+      - type: redirect
+        source: /index.html
+        destination: /
+        status: 301
+      - type: redirect
+        source: /courses.php
+        destination: /courses
+        status: 301
+      - type: redirect
+        source: /about.php
+        destination: /about
+        status: 301
+      - type: redirect
+        source: /contact.php
+        destination: /contact
+        status: 301
+      - type: redirect
+        source: /resources.php
+        destination: /resources
+        status: 301
+      - type: redirect
+        source: /registration.php
+        destination: /registration
+        status: 301
+      - type: redirect
+        source: /volunteers.php
+        destination: /volunteers
+        status: 301
+      - type: redirect
+        source: /live-quran-contemplation.php
+        destination: /reflection
+        status: 301
+      - type: rewrite
+        source: /*
+        destination: /index.html

@@ -1,0 +1,6773 @@
+{
+ "language": "tr",
+ "language_name": "Turkish",
+ "title": "Seçilen kişiye vermem gereken haklar",
+ "note": "Bir kişi seçin; rights_to_give, bir insanın o kişiye borçlu olduğu hakları 1'den başlayarak numaralandırıp listeler ve her biri Kur'an veya hadis kaynağıyla biter.",
+ "characters": [
+  {
+   "id": 1,
+   "name": "Allah (insanlar üzerindeki hakkı)",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yalnızca O'na ibadet et.",
+     "reference": "Buhârî 2856; Kur'an 51:56"
+    },
+    {
+     "no": 2,
+     "right": "O'ndan başka hiçbir şeye ibadet etme.",
+     "reference": "Buhârî 2856"
+    },
+    {
+     "no": 3,
+     "right": "Melekleri, kitapları ve resulleriyle birlikte O'na iman et.",
+     "reference": "Kur'an 2:285"
+    },
+    {
+     "no": 4,
+     "right": "İtaat et ve teslim ol: 'İşittik ve itaat ettik' de, O'ndan bağışlanma dile.",
+     "reference": "Kur'an 2:285"
+    },
+    {
+     "no": 5,
+     "right": "Kendini ve aileni ateşten koru.",
+     "reference": "Kur'an 66:6"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Hz. Muhammed (s.a.v.)",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onu çocuklarından, anne babandan ve bütün insanlardan daha çok sev.",
+     "reference": "Buhârî 15"
+    },
+    {
+     "no": 2,
+     "right": "Ona salât ve selam getir.",
+     "reference": "Kur'an 33:56"
+    },
+    {
+     "no": 3,
+     "right": "Ona itaat et; ona itaat etmek Allah'a itaat etmektir.",
+     "reference": "Kur'an 4:80"
+    },
+    {
+     "no": 4,
+     "right": "Allah'ı seviyorsan ona uy.",
+     "reference": "Kur'an 3:31"
+    },
+    {
+     "no": 5,
+     "right": "Anlaşmazlıklarda onun hükmünü kabul et ve hiç direnmeden tamamen teslim ol.",
+     "reference": "Kur'an 4:65"
+    },
+    {
+     "no": 6,
+     "right": "Allah'ın ve Resulünün önüne geçme.",
+     "reference": "Kur'an 49:1"
+    },
+    {
+     "no": 7,
+     "right": "Sesini onun sesinden yüksek çıkarma.",
+     "reference": "Kur'an 49:2"
+    },
+    {
+     "no": 8,
+     "right": "Onu kırma ve ona zarar verme.",
+     "reference": "Kur'an 33:57; Kur'an 33:53"
+    },
+    {
+     "no": 9,
+     "right": "Onu kendinden önce tut; o, müminlere kendi canlarından daha yakındır.",
+     "reference": "Kur'an 33:6"
+    },
+    {
+     "no": 10,
+     "right": "Ona ve ona indirilene iman et.",
+     "reference": "Kur'an 2:285"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Diğer peygamberler ve resuller",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bütün resullere iman et.",
+     "reference": "Kur'an 2:285"
+    },
+    {
+     "no": 2,
+     "right": "İmanda onlardan hiçbirini ayırma.",
+     "reference": "Kur'an 2:285; Kur'an 4:152"
+    },
+    {
+     "no": 3,
+     "right": "Diğerlerini küçük düşürecek biçimde bir peygamberi ötekine üstün tutma.",
+     "reference": "Buhârî 3414"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Kur'an",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Okunurken onu dikkatle dinle ve sus.",
+     "reference": "Kur'an 7:204"
+    },
+    {
+     "no": 2,
+     "right": "Onu ağır ağır ve açık okuyarak oku.",
+     "reference": "Kur'an 73:4"
+    },
+    {
+     "no": 3,
+     "right": "Ona yalnızca temiz halde dokun.",
+     "reference": "Kur'an 56:77-79"
+    },
+    {
+     "no": 4,
+     "right": "Âyetleri üzerinde düşün.",
+     "reference": "Kur'an 38:29"
+    },
+    {
+     "no": 5,
+     "right": "Onunla amel et; onu ihmal etme.",
+     "reference": "Kur'an 25:30"
+    },
+    {
+     "no": 6,
+     "right": "Ona sarıl; Allah onunla bazı kavimleri yükseltir, bazılarını alçaltır.",
+     "reference": "Müslim 817"
+    },
+    {
+     "no": 7,
+     "right": "Kur'an'a uy.",
+     "reference": "Kur'an 6:155"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Peygamberin eşleri",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onlara müminlerin anneleri gibi davran.",
+     "reference": "Kur'an 33:6"
+    },
+    {
+     "no": 2,
+     "right": "Peygamberden sonra onlarla evlenme.",
+     "reference": "Kur'an 33:53"
+    },
+    {
+     "no": 3,
+     "right": "Peygamberi ve ailesini rahatsız etme.",
+     "reference": "Kur'an 33:53"
+    },
+    {
+     "no": 4,
+     "right": "Onlardan bir şey istersen perde arkasından iste.",
+     "reference": "Kur'an 33:53"
+    },
+    {
+     "no": 5,
+     "right": "Peygambere ve eşlerine eziyet etme.",
+     "reference": "Kur'an 33:57; Kur'an 9:61"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Ehl-i Beyt (Peygamberin ailesi)",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onlar konusunda Allah'tan sakın.",
+     "reference": "Müslim 2408"
+    },
+    {
+     "no": 2,
+     "right": "Allah'ın Kitabına ve Peygamberin ehl-i beytine sarıl.",
+     "reference": "Müslim 2408"
+    },
+    {
+     "no": 3,
+     "right": "Onlara akrabalık gereği iyilik et.",
+     "reference": "Kur'an 42:23"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Sahabe",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onlara sövme ve onları kötüleme.",
+     "reference": "Buhârî 3673; Müslim 2540"
+    },
+    {
+     "no": 2,
+     "right": "Ensarı sev; onları sevmek imanın, onlardan nefret etmek nifakın alametidir.",
+     "reference": "Buhârî 3783; Müslim 75"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Âlimler (ulema)",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bilmediğin zaman onlara sor.",
+     "reference": "Kur'an 16:43"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Melekler (genel)",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onlara imanın şartlarından biri olarak iman et.",
+     "reference": "Kur'an 2:285"
+    },
+    {
+     "no": 2,
+     "right": "Camiye kötü koku getirme; çünkü insanları rahatsız eden şey meleklere de rahatsızlık verir.",
+     "reference": "Müslim 564"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Cinler (mümin)",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "İstinca için kemik ve tezek kullanma; çünkü bunlar mümin cinlerin yiyeceği ve hayvanlarının yemidir.",
+     "reference": "Müslim 450"
+    },
+    {
+     "no": 2,
+     "right": "Kemikleri onların yiyeceği olarak bırak; üzerine Allah'ın adı anılan her kemik onlar için et olur.",
+     "reference": "Müslim 450"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Cinler (kâfir) ve şeytanlar",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "İblis'ten ve ona uyanlardan sakın; onlar insanları görür, insanlar onları göremez.",
+     "reference": "Kur'an 7:27"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Ölmüş müminler (ruhlar)",
+   "group": "A",
+   "group_name": "Allah, Peygamber, Kitap ve gayb",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onların bağışlanması ve rahmet bulması için dua et.",
+     "reference": "Ebû Dâvûd 3221; Kur'an 59:10"
+    },
+    {
+     "no": 2,
+     "right": "Onun için cenaze namazı kıl.",
+     "reference": "Müslim 948"
+    },
+    {
+     "no": 3,
+     "right": "Defnedildikten sonra Allah'tan onları sabit kılmasını dile.",
+     "reference": "Ebû Dâvûd 3221"
+    },
+    {
+     "no": 4,
+     "right": "Sevabı onlara ulaşan sadaka-i câriye ver.",
+     "reference": "Müslim 1631"
+    },
+    {
+     "no": 5,
+     "right": "Onların adına faydalı ilmi yay.",
+     "reference": "Müslim 1631"
+    },
+    {
+     "no": 6,
+     "right": "Onlara dua eden salih çocuklar yetiştir.",
+     "reference": "Müslim 1631"
+    },
+    {
+     "no": 7,
+     "right": "Onlar adına sadaka ver.",
+     "reference": "Buhârî 1388; Müslim 1004"
+    },
+    {
+     "no": 8,
+     "right": "Borçlarını öde; çünkü ruh, borç ödenene kadar askıda kalır.",
+     "reference": "Tirmizî 1078"
+    },
+    {
+     "no": 9,
+     "right": "Borçlu oldukları oruçları onlar adına tut.",
+     "reference": "Buhârî 1952; Müslim 1147"
+    },
+    {
+     "no": 10,
+     "right": "Farz veya adak olan haccı onlar adına yap.",
+     "reference": "Buhârî 1852"
+    },
+    {
+     "no": 11,
+     "right": "Geçerli itaat adaklarını yerine getir.",
+     "reference": "Buhârî 6698; Müslim 1638"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Baba",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona iyilik et.",
+     "reference": "Kur'an 4:36; Kur'an 17:23"
+    },
+    {
+     "no": 2,
+     "right": "Merhametle ona tevazu kanadını ger.",
+     "reference": "Kur'an 17:24"
+    },
+    {
+     "no": 3,
+     "right": "Ona dua et.",
+     "reference": "Kur'an 17:24"
+    },
+    {
+     "no": 4,
+     "right": "Onu sevindir ve rızasını kazanmaya çalış.",
+     "reference": "Tirmizî 1899,1900"
+    },
+    {
+     "no": 5,
+     "right": "İhtiyacı varsa ve gücün yetiyorsa ona harca.",
+     "reference": "İbn Mâce 2291"
+    },
+    {
+     "no": 6,
+     "right": "Yaşlandığında zayıflığına sabret.",
+     "reference": "Müslim 2551a; Kur'an 17:23"
+    },
+    {
+     "no": 7,
+     "right": "Yaşlandığında işlerinde ona yardım et.",
+     "reference": "Müslim 2551a"
+    },
+    {
+     "no": 8,
+     "right": "Yaşlandığında ona hizmet et ve bakımını üstlen.",
+     "reference": "Müslim 2551a"
+    },
+    {
+     "no": 9,
+     "right": "Meşru olan konularda ona itaat et.",
+     "reference": "Buhârî 7257; Müslim 1840"
+    },
+    {
+     "no": 10,
+     "right": "Allah'a ortak koşma konusunda ona itaat etme.",
+     "reference": "Kur'an 31:15"
+    },
+    {
+     "no": 11,
+     "right": "O zaman bile dünyada ona güzellikle arkadaşlık etmeye devam et.",
+     "reference": "Kur'an 31:15"
+    },
+    {
+     "no": 12,
+     "right": "Ona karşı gelme; bu büyük günahlardandır.",
+     "reference": "Buhârî 2654; Müslim 87"
+    },
+    {
+     "no": 13,
+     "right": "Ölümünden sonra ona dua et.",
+     "reference": "Kur'an 17:24"
+    },
+    {
+     "no": 14,
+     "right": "Ölümünden sonra onun için istiğfar et.",
+     "reference": "Kur'an 17:24"
+    },
+    {
+     "no": 15,
+     "right": "Ölümünden sonra dostlarına ikram et.",
+     "reference": "Müslim 2552b"
+    },
+    {
+     "no": 16,
+     "right": "Gayrimüslimse ona saygı göster ve iyi davran, ama küfür veya günah konusunda ona itaat etme.",
+     "reference": "Kur'an 31:15"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Anne",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona iyilik et ve ona şükret.",
+     "reference": "Kur'an 46:15; Kur'an 31:14"
+    },
+    {
+     "no": 2,
+     "right": "Hayattayken de, vefatından sonra da ona dua et.",
+     "reference": "Kur'an 17:24"
+    },
+    {
+     "no": 3,
+     "right": "Yaşlandığında ona hizmet et ve onu ihmal etme.",
+     "reference": "Müslim 2551"
+    },
+    {
+     "no": 4,
+     "right": "Yaşlandığında ona hizmet et ve bakımını üstlen.",
+     "reference": "Müslim 2551"
+    },
+    {
+     "no": 5,
+     "right": "Meşru olan konularda ona itaat et, ama günahta etme.",
+     "reference": "Buhârî 7257; Müslim 1840; Kur'an 31:15"
+    },
+    {
+     "no": 6,
+     "right": "Günahı emretse bile ona iyilikle ve yumuşak sözle davranmaya devam et.",
+     "reference": "Kur'an 31:15"
+    },
+    {
+     "no": 7,
+     "right": "Günah olan isteklerini reddet, ama ona yine de iyi davran.",
+     "reference": "Kur'an 31:15"
+    },
+    {
+     "no": 8,
+     "right": "Gayrimüslimse onunla iyiliği ve akrabalık bağını sürdür.",
+     "reference": "Buhârî 2620; Müslim 1003"
+    },
+    {
+     "no": 9,
+     "right": "Ona karşı gelme; bu büyük günahlardandır.",
+     "reference": "Buhârî 2654; Müslim 87; Buhârî 2408"
+    },
+    {
+     "no": 10,
+     "right": "Güzel arkadaşlıkta ona öncelik ver; babadan önce üç kez anılmıştır.",
+     "reference": "Buhârî 5971; Müslim 2548"
+    },
+    {
+     "no": 11,
+     "right": "Ölümünden sonra onun adına sadaka ver.",
+     "reference": "Buhârî 2756; Müslim 1004"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Büyükbaba",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onu bir büyük olarak say; büyüklerimize saygı göstermeyen bizden değildir.",
+     "reference": "Ebû Dâvûd 4943"
+    },
+    {
+     "no": 2,
+     "right": "Akraba olarak onunla bağını sürdür.",
+     "reference": "Kur'an 4:1"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Büyükanne",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Akraba olarak onunla bağını sürdür.",
+     "reference": "Kur'an 4:1"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Üvey anne",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Babanın eşleriyle evlenme; onlar haramdır.",
+     "reference": "Kur'an 4:22"
+    },
+    {
+     "no": 2,
+     "right": "Onun arkasından dedikodu yapma.",
+     "reference": "Kur'an 49:12"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Süt baba",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onun kızlarıyla evlenme; süt yoluyla onlarla evlilik haramdır.",
+     "reference": "Buhârî 2645; Müslim 1444; Kur'an 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Emzirme yoluyla senin mahremindir; onunla evlenme.",
+     "reference": "Müslim 1445"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Gayrimüslim anne baba",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Dünyada onlarla güzel arkadaşlık et.",
+     "reference": "Kur'an 31:15"
+    },
+    {
+     "no": 2,
+     "right": "Şirki veya günahı emrederlerse onlara itaat etme.",
+     "reference": "Kur'an 29:8; Kur'an 31:15"
+    },
+    {
+     "no": 3,
+     "right": "Onları ziyaret et ve bağını sürdür.",
+     "reference": "Buhârî 2620; Müslim 1003"
+    },
+    {
+     "no": 4,
+     "right": "Onlara yalnızca meşru olan konularda itaat et.",
+     "reference": "Buhârî 7257; Müslim 1840"
+    },
+    {
+     "no": 5,
+     "right": "Küfür üzere ölmüşlerse ölümlerinden sonra onlar için bağışlanma dileme.",
+     "reference": "Kur'an 9:113"
+    },
+    {
+     "no": 6,
+     "right": "Onları nazikçe İslam'a davet et.",
+     "reference": "Buhârî 2937; Kur'an 16:125"
+    },
+    {
+     "no": 7,
+     "right": "Hidayetleri için dua et.",
+     "reference": "Buhârî 2937; Kur'an 16:125"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Bakımda olan yaşlı ebeveyn",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onlara 'öf' bile deme ve onları azarlama.",
+     "reference": "Kur'an 17:23"
+    },
+    {
+     "no": 2,
+     "right": "Onlara güzel sözler söyle.",
+     "reference": "Kur'an 17:23"
+    },
+    {
+     "no": 3,
+     "right": "Merhametle onlara tevazu kanadını ger.",
+     "reference": "Kur'an 17:24"
+    },
+    {
+     "no": 4,
+     "right": "Onlar için rahmet dile.",
+     "reference": "Kur'an 17:24"
+    },
+    {
+     "no": 5,
+     "right": "Güzel arkadaşlıkta önce anneye hak ver, sonra yine anneye, sonra yine anneye, sonra babaya.",
+     "reference": "Buhârî 5971; Müslim 2548"
+    },
+    {
+     "no": 6,
+     "right": "Onlara hizmet et ve ihtiyaçları için çalış; bu, nafile cihaddan üstündür.",
+     "reference": "Buhârî 3004; Müslim 2549"
+    },
+    {
+     "no": 7,
+     "right": "Onlara saygı göster; ana babaya saygı, vaktinde kılınan namazdan sonra en sevimli amellerdendir.",
+     "reference": "Buhârî 527; Müslim 85"
+    },
+    {
+     "no": 8,
+     "right": "Onlara şükret.",
+     "reference": "Kur'an 31:14"
+    },
+    {
+     "no": 9,
+     "right": "İhtiyaçları olduğunda ve gücün yettiğinde onlara bak.",
+     "reference": "Kur'an 2:215"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Oğul",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onları ateşten koru ve çobanın sürüsünden sorumlu olması gibi onlardan sorumlu ol.",
+     "reference": "Buhârî 7138; Müslim 1829; Kur'an 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Salih bir eş seç; bu, gelecekteki çocukları korumanın bir yoludur.",
+     "reference": "Buhârî 5090; Müslim 1466"
+    },
+    {
+     "no": 3,
+     "right": "Çocuğu doğru biçimde babasına nispet et.",
+     "reference": "Kur'an 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Helal ve güzel bir isim ver.",
+     "reference": "Müslim 2132"
+    },
+    {
+     "no": 5,
+     "right": "Çocuğu iki yıla kadar emzir.",
+     "reference": "Kur'an 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Güvenli gıda, bakım ve emzirme sağla.",
+     "reference": "Kur'an 2:233"
+    },
+    {
+     "no": 7,
+     "right": "Makul ölçüde geçim masrafını karşıla.",
+     "reference": "Buhârî 5364; Müslim 1714"
+    },
+    {
+     "no": 8,
+     "right": "Çocuklara merhamet ve şefkat göster, örneğin onları öp.",
+     "reference": "Buhârî 5997; Müslim 2318"
+    },
+    {
+     "no": 9,
+     "right": "Çocuklara sert değil, merhametli ve yumuşak ol.",
+     "reference": "Buhârî 5997; Müslim 2318"
+    },
+    {
+     "no": 10,
+     "right": "Onları tevhid üzere yetiştir ve namaz kılmayı öğret.",
+     "reference": "Buhârî 1358; Ebû Dâvûd 495; Kur'an 31:13"
+    },
+    {
+     "no": 11,
+     "right": "Hediye ve muamelede çocuklar arasında adil ol.",
+     "reference": "Buhârî 2587; Müslim 1623"
+    },
+    {
+     "no": 12,
+     "right": "Hidayetleri için dua et.",
+     "reference": "Kur'an 25:74"
+    },
+    {
+     "no": 13,
+     "right": "Öfkeyle onlara asla beddua etme.",
+     "reference": "Müslim 3009"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Kız",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onları ateşten koru ve çobanın sürüsünden sorumlu olması gibi onlardan sorumlu ol.",
+     "reference": "Buhârî 7138; Müslim 1829; Kur'an 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Salih bir eş seç; bu, gelecekteki çocukları korumanın bir yoludur.",
+     "reference": "Buhârî 5090; Müslim 1466"
+    },
+    {
+     "no": 3,
+     "right": "Çocuğu doğru biçimde babasına nispet et.",
+     "reference": "Kur'an 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Helal ve güzel bir isim ver.",
+     "reference": "Müslim 2132"
+    },
+    {
+     "no": 5,
+     "right": "Çocuğu iki yıla kadar emzir.",
+     "reference": "Kur'an 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Güvenli gıda, bakım ve emzirme sağla.",
+     "reference": "Kur'an 2:233"
+    },
+    {
+     "no": 7,
+     "right": "Makul ölçüde geçim masrafını karşıla.",
+     "reference": "Buhârî 5364; Müslim 1714"
+    },
+    {
+     "no": 8,
+     "right": "Çocuklara merhamet ve şefkat göster, örneğin onları öp.",
+     "reference": "Buhârî 5997; Müslim 2318"
+    },
+    {
+     "no": 9,
+     "right": "Çocuklara sert değil, merhametli ve yumuşak ol.",
+     "reference": "Buhârî 5997; Müslim 2318"
+    },
+    {
+     "no": 10,
+     "right": "Onları tevhid üzere yetiştir ve namaz kılmayı öğret.",
+     "reference": "Buhârî 1358; Ebû Dâvûd 495; Kur'an 31:13"
+    },
+    {
+     "no": 11,
+     "right": "Hediye ve muamelede çocuklar arasında adil ol.",
+     "reference": "Buhârî 2587; Müslim 1623"
+    },
+    {
+     "no": 12,
+     "right": "Hidayetleri için dua et.",
+     "reference": "Kur'an 25:74"
+    },
+    {
+     "no": 13,
+     "right": "Öfkeyle onlara asla beddua etme.",
+     "reference": "Müslim 3009"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Doğmamış çocuk",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yoksulluk korkusuyla çocukları öldürme.",
+     "reference": "Kur'an 6:151; Kur'an 17:31"
+    },
+    {
+     "no": 2,
+     "right": "Hamile kadının cezasını doğum yapıp çocuğu sütten kesene kadar ertele.",
+     "reference": "Müslim 1695"
+    },
+    {
+     "no": 3,
+     "right": "Hamile boşanmış kadına doğuma kadar nafaka ver.",
+     "reference": "Kur'an 65:6"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Yenidoğan",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Tahnik yap: çiğnenmiş hurmayı ağzına sür.",
+     "reference": "Buhârî 5467; Müslim 2145"
+    },
+    {
+     "no": 2,
+     "right": "Yedinci gün ona isim ver.",
+     "reference": "Ebû Dâvûd 2838; Tirmizî 1522; Nesâî 4220"
+    },
+    {
+     "no": 3,
+     "right": "Onun için akika kes; çünkü her çocuk akikasına karşılık rehindir.",
+     "reference": "Ebû Dâvûd 2838; Tirmizî 1522; Nesâî 4220"
+    },
+    {
+     "no": 4,
+     "right": "Erkek çocuğu sünnet et; bu fıtrat sünnetlerindendir.",
+     "reference": "Buhârî 5889; Müslim 257"
+    },
+    {
+     "no": 5,
+     "right": "Çobanın sürüsünden sorumlu olması gibi onun yetiştirilmesinin sorumluluğunu üstlen.",
+     "reference": "Buhârî 893; Müslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Onun için Allah'a sığın.",
+     "reference": "Buhârî 3371"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Emzirilen bebek",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Emzirme tamamlanacaksa onu tam iki yıl emzirmesine izin ver.",
+     "reference": "Kur'an 2:233"
+    },
+    {
+     "no": 2,
+     "right": "Emziren annenin yiyecek ve giyeceğini uygun biçimde sağla.",
+     "reference": "Kur'an 2:233"
+    },
+    {
+     "no": 3,
+     "right": "Anne boşanmışsa ona emzirme ücreti ver.",
+     "reference": "Kur'an 65:6"
+    },
+    {
+     "no": 4,
+     "right": "Birbirinize danışın ve sütten kesme konusunda anlaşın.",
+     "reference": "Kur'an 2:233"
+    },
+    {
+     "no": 5,
+     "right": "Anne emziremiyorsa başka bir sütanne tut.",
+     "reference": "Kur'an 65:6"
+    },
+    {
+     "no": 6,
+     "right": "Cimrilik etme: anne isteyince makul nafaka ver.",
+     "reference": "Buhârî 5364; Müslim 1714"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Yeni yürüyen / küçük çocuk",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona merhamet, şefkat göster ve onu öp.",
+     "reference": "Buhârî 5997"
+    },
+    {
+     "no": 2,
+     "right": "Ona, bir annenin çocuğuna gösterdiği şefkatle davran.",
+     "reference": "Buhârî 5999"
+    },
+    {
+     "no": 3,
+     "right": "Emzirmeyi tamamlamak istiyorsan onu tam iki yıl emzir.",
+     "reference": "Kur'an 2:233; Kur'an 46:15"
+    },
+    {
+     "no": 4,
+     "right": "Yiyecek ve giyeceğini uygun ölçüde sağla.",
+     "reference": "Kur'an 2:233; Kur'an 65:7"
+    },
+    {
+     "no": 5,
+     "right": "Onu fıtrat dini üzere yetiştir ve ondan uzaklaştırma.",
+     "reference": "Buhârî 1385; Buhârî 1358"
+    },
+    {
+     "no": 6,
+     "right": "Yetiştirme ve rehberlikle onu ateşten koru.",
+     "reference": "Kur'an 66:6"
+    },
+    {
+     "no": 7,
+     "right": "Yedinci gün onun için akika kes.",
+     "reference": "Buhârî 5472; Ebû Dâvûd 2838"
+    },
+    {
+     "no": 8,
+     "right": "Yedinci gün ona güzel bir isim ver.",
+     "reference": "Ebû Dâvûd 2838"
+    },
+    {
+     "no": 9,
+     "right": "Hediye ve sevgide kardeşleriyle eşit davran.",
+     "reference": "Buhârî 2587; Müslim 1623"
+    },
+    {
+     "no": 10,
+     "right": "Seni ıslattığında sabret ve sakince temizle.",
+     "reference": "Buhârî 6002"
+    },
+    {
+     "no": 11,
+     "right": "Onu kucağına al.",
+     "reference": "Buhârî 516; Müslim 543"
+    },
+    {
+     "no": 12,
+     "right": "Ona beddua etme.",
+     "reference": "Müslim 3009"
+    },
+    {
+     "no": 13,
+     "right": "Oynamasına izin ver.",
+     "reference": "Buhârî 6130"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Okul çağındaki çocuk",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yedi yaşında ona namazı emret.",
+     "reference": "Ebû Dâvûd 495"
+    },
+    {
+     "no": 2,
+     "right": "On yaşında yatağını kardeşlerinin yatağından ayır.",
+     "reference": "Ebû Dâvûd 495"
+    },
+    {
+     "no": 3,
+     "right": "On yaşında namazı ihmal ederse onu terbiye et.",
+     "reference": "Ebû Dâvûd 495"
+    },
+    {
+     "no": 4,
+     "right": "Öğretim ve yetiştirme ile onu ateşten koru.",
+     "reference": "Kur'an 66:6"
+    },
+    {
+     "no": 5,
+     "right": "Çoban sürüsünden sorumlu olduğu gibi ona yol göster.",
+     "reference": "Buhârî 893; Müslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Ailene namazı emret ve kendin de ona devam et.",
+     "reference": "Kur'an 20:132"
+    },
+    {
+     "no": 7,
+     "right": "Ona tevhidi öğret.",
+     "reference": "Kur'an 31:13-19"
+    },
+    {
+     "no": 8,
+     "right": "Ona güzel ahlâk ve saygıyı öğret.",
+     "reference": "Kur'an 31:13-19"
+    },
+    {
+     "no": 9,
+     "right": "Ona ilmi öğret; çünkü ilim talebi bir görevdir.",
+     "reference": "İbn Mâce 224"
+    },
+    {
+     "no": 10,
+     "right": "Ona sofra adabını nazikçe öğret, örneğin sağ elle ve önünden ye.",
+     "reference": "Buhârî 5376; Müslim 2022"
+    },
+    {
+     "no": 11,
+     "right": "Ona iyilikle ve sabırla davran.",
+     "reference": "Buhârî 6038; Müslim 2309"
+    },
+    {
+     "no": 12,
+     "right": "Ona selam ver.",
+     "reference": "Buhârî 6247; Müslim 2168"
+    },
+    {
+     "no": 13,
+     "right": "Yüzüne vurma.",
+     "reference": "Müslim 2612"
+    },
+    {
+     "no": 14,
+     "right": "Katlanabileceği ölçüde oruca kademeli olarak alıştır.",
+     "reference": "Buhârî 1960; Müslim 1136"
+    },
+    {
+     "no": 15,
+     "right": "Kardeşleriyle eşit davran.",
+     "reference": "Buhârî 2587; Müslim 1623"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Ergen / genç",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona imanda rehberlik et ve onu ateşten koru.",
+     "reference": "Kur'an 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Ona tevhidi ve güzel ahlâkı yumuşaklıkla öğret.",
+     "reference": "Kur'an 31:13; Kur'an 31:17-19"
+    },
+    {
+     "no": 3,
+     "right": "Ona namazı emret ve kılmasına yardım et.",
+     "reference": "Kur'an 20:132"
+    },
+    {
+     "no": 4,
+     "right": "Ona yumuşak davran.",
+     "reference": "Kur'an 3:159"
+    },
+    {
+     "no": 5,
+     "right": "Ona danış.",
+     "reference": "Kur'an 3:159"
+    },
+    {
+     "no": 6,
+     "right": "Görüşünü dinle.",
+     "reference": "Kur'an 37:102"
+    },
+    {
+     "no": 7,
+     "right": "Şüphe duymadan onu zararlı hayallerden veya risklerden sakındır.",
+     "reference": "Kur'an 12:5"
+    },
+    {
+     "no": 8,
+     "right": "Onu mümin bir genç olarak tanı ve ona saygı göster.",
+     "reference": "Kur'an 18:13"
+    },
+    {
+     "no": 9,
+     "right": "Gençliğinde ibadet etmesini teşvik et; bu, kıyamet gününde gölge kazandırır.",
+     "reference": "Buhârî 660"
+    },
+    {
+     "no": 10,
+     "right": "Ona Allah'ın sınırlarını gözetmeyi öğret ki Allah da onu korusun.",
+     "reference": "Tirmizî 2516"
+    },
+    {
+     "no": 11,
+     "right": "Mahremiyetine saygı göster; girerken izin iste.",
+     "reference": "Kur'an 24:58-59"
+    },
+    {
+     "no": 12,
+     "right": "Sebepsiz yere onu gözetleme veya hakkında kuşku besleme.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 13,
+     "right": "Arkadaşlarının kim olduğuna dikkat et; çünkü kişi dostunun dini üzeredir.",
+     "reference": "Ebû Dâvûd 4833; Tirmizî 2378"
+    },
+    {
+     "no": 14,
+     "right": "Kardeşleri arasında ona adaletle davran.",
+     "reference": "Buhârî 2587; Müslim 1623"
+    },
+    {
+     "no": 15,
+     "right": "Öfkeyle ona beddua etme.",
+     "reference": "Müslim 3009"
+    },
+    {
+     "no": 16,
+     "right": "Ona nasihat et ve gücü yettiğinde evlenmesine yardım et.",
+     "reference": "Buhârî 5066; Müslim 1400"
+    },
+    {
+     "no": 17,
+     "right": "Onları evliliğe zorlama; rızalarını al.",
+     "reference": "Buhârî 5136; Müslim 1419"
+    },
+    {
+     "no": 18,
+     "right": "Ona gerçek sorumluluk ver.",
+     "reference": "Buhârî 4469"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Evlat edinilen çocuk",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gerçek babasının adını ve soyunu korusun; ona babasının adıyla seslen.",
+     "reference": "Buhârî 4782; Kur'an 33:5"
+    },
+    {
+     "no": 2,
+     "right": "Hukuken onu öz oğul gibi görme; evlat edinme nesep oluşturmaz.",
+     "reference": "Kur'an 33:4"
+    },
+    {
+     "no": 3,
+     "right": "Babası bilinmiyorsa ona dinde kardeş ve himayen altındaki kişi olarak davran.",
+     "reference": "Kur'an 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Onu babası olmayan birine yanlış biçimde nispet etme.",
+     "reference": "Buhârî 6766; Müslim 63"
+    },
+    {
+     "no": 5,
+     "right": "Ona iyilik ve ilgi göster.",
+     "reference": "Buhârî 5304"
+    },
+    {
+     "no": 6,
+     "right": "Miras yerine ona gönüllü bir hediye veya vasiyet ver.",
+     "reference": "Kur'an 33:6"
+    },
+    {
+     "no": 7,
+     "right": "Ona karşı diğer insanlara olduğu gibi tesettüre uy; çünkü evlat edinme onu mahrem yapmaz.",
+     "reference": "Buhârî 5088; Müslim 1453"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "name": "Terk edilmiş (bulunmuş) çocuk",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hayatını kurtar; bir canı kurtarmak bütün insanlığı kurtarmak gibidir.",
+     "reference": "Kur'an 5:32"
+    },
+    {
+     "no": 2,
+     "right": "Gücün yettiğince ona yardım et; çünkü iyilikte yardımlaşmak bir görevdir.",
+     "reference": "Kur'an 5:2"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Nikâh dışı doğan çocuk",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ana babasının günahını ona yükleme.",
+     "reference": "Kur'an 6:164; Kur'an 17:15"
+    },
+    {
+     "no": 2,
+     "right": "Başkasının yaptığı için onu suçlama.",
+     "reference": "Kur'an 35:18; Kur'an 53:38"
+    },
+    {
+     "no": 3,
+     "right": "Onu fıtrat üzere doğmuş kabul et.",
+     "reference": "Buhârî 1385; Müslim 2658"
+    },
+    {
+     "no": 4,
+     "right": "Onunla alay etme ve lakaplarla hakaret etme.",
+     "reference": "Kur'an 49:11"
+    },
+    {
+     "no": 5,
+     "right": "Yaşama ve emzirilme hakkını koru.",
+     "reference": "Müslim 1695"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Yetim (babasız)",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Malını koru ve haksız yere yeme.",
+     "reference": "Kur'an 4:10; Kur'an 4:2; Kur'an 6:152; Kur'an 17:34"
+    },
+    {
+     "no": 2,
+     "right": "Ona zulmetme ve onu kovma.",
+     "reference": "Kur'an 93:9; Kur'an 107:1-2"
+    },
+    {
+     "no": 3,
+     "right": "Ona güzel konuş.",
+     "reference": "Kur'an 4:8"
+    },
+    {
+     "no": 4,
+     "right": "Yetime ikram et ve ona iyi davran.",
+     "reference": "Kur'an 89:17"
+    },
+    {
+     "no": 5,
+     "right": "İşlerini onun yararına yönet.",
+     "reference": "Kur'an 2:220"
+    },
+    {
+     "no": 6,
+     "right": "Ana baba ve akrabalarla birlikte ona da iyilik et.",
+     "reference": "Kur'an 2:83; Kur'an 4:36"
+    },
+    {
+     "no": 7,
+     "right": "Yiyecek pahalı olsa bile onu doyur.",
+     "reference": "Kur'an 76:8"
+    },
+    {
+     "no": 8,
+     "right": "Onun kefaletini üstlen.",
+     "reference": "Buhârî 5304; Buhârî 6005"
+    },
+    {
+     "no": 9,
+     "right": "Malını yeme; bu, helak edici günahlardandır.",
+     "reference": "Buhârî 2766; Müslim 89"
+    },
+    {
+     "no": 10,
+     "right": "Malını zayıf veya ehil olmayan bir vasinin yanında bırakma.",
+     "reference": "Müslim 1826"
+    },
+    {
+     "no": 11,
+     "right": "Erginlik çağından sonra ona yetim muamelesi yapmayı bırak.",
+     "reference": "Ebû Dâvûd 2873"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Yetimin vasisi",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fakir bir vasinin makul ölçüde almasına izin ver.",
+     "reference": "Kur'an 4:6"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "name": "Engelli çocuk",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona kusur bulma ve taşıyamayacağı yükü yükleme; âmâya, topala ve hastaya sorumluluk yoktur.",
+     "reference": "Kur'an 24:61; Kur'an 48:17"
+    },
+    {
+     "no": 2,
+     "right": "Ona surat asma ve onu kapından çevirme.",
+     "reference": "Kur'an 80:1-10"
+    },
+    {
+     "no": 3,
+     "right": "Onu değerce eşit kabul et; Allah bedenlere değil kalplere ve amellere bakar.",
+     "reference": "Müslim 2564"
+    },
+    {
+     "no": 4,
+     "right": "Ona merhametli ol; çünkü merhamet etmeyene merhamet edilmez.",
+     "reference": "Buhârî 5997"
+    },
+    {
+     "no": 5,
+     "right": "Ona iyi davran ve onunla alay etme; çünkü alay etmek haramdır.",
+     "reference": "Kur'an 49:11"
+    },
+    {
+     "no": 6,
+     "right": "Yapamayacağı görevlerden onu muaf tut.",
+     "reference": "Kur'an 9:91"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "name": "Savaş bölgesindeki çocuk",
+   "group": "B",
+   "group_name": "Anne baba, büyükanne büyükbaba, çocuklar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onu öldürme.",
+     "reference": "Buhârî 3014; Müslim 1744"
+    },
+    {
+     "no": 2,
+     "right": "Savaşta onu öldürme; savaşın sınırlarına uy.",
+     "reference": "Kur'an 2:190"
+    },
+    {
+     "no": 3,
+     "right": "Onu koru; çünkü haksız yere can almak haramdır.",
+     "reference": "Kur'an 6:151; Kur'an 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Esir alınırsa onu annesinden ayırma.",
+     "reference": "Tirmizî 1566"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Koca",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Şer'i, sağlıkla veya zararla ilgili bir mazeret olmadıkça yakınlaşmayı reddetme.",
+     "reference": "Buhârî 5193"
+    },
+    {
+     "no": 2,
+     "right": "Kocan evdeyken onun izni olmadan nafile oruç tutma.",
+     "reference": "Buhârî 5195; Müslim 1026"
+    },
+    {
+     "no": 3,
+     "right": "Kocanın makul biçimde hoşlanmadığı kimseyi izni olmadan evine alma.",
+     "reference": "Buhârî 5195; Müslim 1026"
+    },
+    {
+     "no": 4,
+     "right": "Evini ve malını koru; çünkü ondan sorumlusun.",
+     "reference": "Buhârî 5200; Müslim 1829"
+    },
+    {
+     "no": 5,
+     "right": "Kocanın evini ve malını emanet olarak koru.",
+     "reference": "Buhârî 5200; Müslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Çocuklara güzel biçimde bak.",
+     "reference": "Buhârî 5200; Müslim 1829"
+    },
+    {
+     "no": 7,
+     "right": "Eşine, ondaki bir şeyden hoşlanmasan bile iyi davran.",
+     "reference": "Kur'an 4:19"
+    },
+    {
+     "no": 8,
+     "right": "Evliliğin özel yönlerini başkalarına anlatma.",
+     "reference": "Müslim 1437"
+    },
+    {
+     "no": 9,
+     "right": "Anlaşmazlık ciddileşince güvenilir bir arabulucu ara; her iki aileden birer hakem.",
+     "reference": "Kur'an 4:35"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Karı",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onun mehrini öde; bu yalnızca onun hakkıdır ve gerçek rızası olmadan alma.",
+     "reference": "Kur'an 4:4"
+    },
+    {
+     "no": 2,
+     "right": "Ona yiyecek, giyecek, barınak ve temel ihtiyaçlarını güzel biçimde sağla.",
+     "reference": "Müslim 1218; Kur'an 65:7; Kur'an 65:6"
+    },
+    {
+     "no": 3,
+     "right": "Savurganlık veya cimrilik olmadan makul yeterlilikte sağla.",
+     "reference": "Buhârî 5364; Müslim 1714"
+    },
+    {
+     "no": 4,
+     "right": "Sen yerken onu yedir, sen giyinirken onu giydir.",
+     "reference": "Ebû Dâvûd 2142"
+    },
+    {
+     "no": 5,
+     "right": "Yüzüne vurma.",
+     "reference": "Ebû Dâvûd 2142"
+    },
+    {
+     "no": 6,
+     "right": "Ona hakaret etme.",
+     "reference": "Ebû Dâvûd 2142"
+    },
+    {
+     "no": 7,
+     "right": "Evin dışında onu terk etme; yatakta yalnız bırakmaktan başka bir şey yapma.",
+     "reference": "Ebû Dâvûd 2142"
+    },
+    {
+     "no": 8,
+     "right": "Aşırı nafile ibadetle onun haklarını ihmal etme.",
+     "reference": "Buhârî 5199"
+    },
+    {
+     "no": 9,
+     "right": "Ona zarar verme.",
+     "reference": "Kur'an 65:6; Kur'an 2:231"
+    },
+    {
+     "no": 10,
+     "right": "Ailenin namazı kılmasına ve ihtiyaç duyduklarını öğrenmesine yardım et.",
+     "reference": "Kur'an 66:6"
+    },
+    {
+     "no": 11,
+     "right": "Birden fazla eşin varsa aralarında adil ol.",
+     "reference": "Ebû Dâvûd 2133"
+    },
+    {
+     "no": 12,
+     "right": "Ev işlerine katıl.",
+     "reference": "Buhârî 676"
+    },
+    {
+     "no": 13,
+     "right": "Ondaki bir şeyden hoşlanmasan bile ona adil ve iyi davran.",
+     "reference": "Kur'an 4:19"
+    },
+    {
+     "no": 14,
+     "right": "Evliliğin özel yönlerini başkalarına anlatma.",
+     "reference": "Müslim 1437"
+    },
+    {
+     "no": 15,
+     "right": "Anlaşmazlık ciddileşince güvenilir bir arabulucu ara; her iki aileden birer hakem.",
+     "reference": "Kur'an 4:35"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "name": "İkinci, üçüncü, dördüncü eş",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bütün eşlerine eşit adaletle davran, yoksa yalnızca bir kadınla evlen.",
+     "reference": "Kur'an 4:3"
+    },
+    {
+     "no": 2,
+     "right": "Duygularda tam adil olamıyorsan onu askıda bırakılmış gibi bırakma.",
+     "reference": "Kur'an 4:129"
+    },
+    {
+     "no": 3,
+     "right": "Bir eşi diğerine karşı kayırma.",
+     "reference": "Ebû Dâvûd 2133"
+    },
+    {
+     "no": 4,
+     "right": "Ona gecelerden eşit pay ver.",
+     "reference": "Ebû Dâvûd 2135"
+    },
+    {
+     "no": 5,
+     "right": "Yiyecek ve giyeceğini uygun biçimde sağla.",
+     "reference": "Müslim 1218; Kur'an 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Onunla güzel geçin.",
+     "reference": "Kur'an 4:19"
+    },
+    {
+     "no": 7,
+     "right": "Anlaşarak barışmasına ve isterse gününden vazgeçmesine izin ver.",
+     "reference": "Buhârî 5212; Kur'an 4:128"
+    },
+    {
+     "no": 8,
+     "right": "Seferde kura çekerek ona adil davran.",
+     "reference": "Buhârî 2593; Müslim 2445"
+    },
+    {
+     "no": 9,
+     "right": "Yeni gelinin fazladan gecelerini ver, sonra eşit nöbete dön.",
+     "reference": "Buhârî 5213; Müslim 1461"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "name": "Nişanlı",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Nişanları bitene veya izin verilene kadar onların nişanı üzerine talip olma.",
+     "reference": "Buhârî 5142"
+    },
+    {
+     "no": 2,
+     "right": "İddet süresince açıkça talip olma; yalnızca dolaylı ima kullan.",
+     "reference": "Kur'an 2:235"
+    },
+    {
+     "no": 3,
+     "right": "Onlara karşı dürüst ol; aldatan bizden değildir.",
+     "reference": "Müslim 101"
+    },
+    {
+     "no": 4,
+     "right": "Talip hakkında dürüst tavsiye ver.",
+     "reference": "Müslim 1480"
+    },
+    {
+     "no": 5,
+     "right": "Evlilikten önce sınırlar içinde birbirlerini görmelerine izin ver.",
+     "reference": "Ebû Dâvûd 2082; Tirmizî 1087"
+    },
+    {
+     "no": 6,
+     "right": "Onlara bunun dışında yalnızca gözlerini sakınarak bak.",
+     "reference": "Kur'an 24:30"
+    },
+    {
+     "no": 7,
+     "right": "Akitten önce onlarla baş başa kalma.",
+     "reference": "Buhârî 5233; Müslim 1341"
+    },
+    {
+     "no": 8,
+     "right": "Onun rızasını iste; zorlama.",
+     "reference": "Buhârî 5136; Müslim 1419"
+    },
+    {
+     "no": 9,
+     "right": "Velisini sürece dahil et.",
+     "reference": "Ebû Dâvûd 2085; Tirmizî 1101; İbn Mâce 1881"
+    },
+    {
+     "no": 10,
+     "right": "Mehri bir hediye olarak ver.",
+     "reference": "Kur'an 4:4"
+    },
+    {
+     "no": 11,
+     "right": "Onlara verdiğin sözleri tut.",
+     "reference": "Kur'an 5:1; Kur'an 17:34"
+    },
+    {
+     "no": 12,
+     "right": "Onlara istihare namazı kılmalarını tavsiye et.",
+     "reference": "Buhârî 1166"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Gelin",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Daha önce evlenmiş bir kadından evlilikten önce rızasını iste.",
+     "reference": "Buhârî 5136; Müslim 1419"
+    },
+    {
+     "no": 2,
+     "right": "Evlilikten önce bakireden izin iste.",
+     "reference": "Buhârî 5136; Müslim 1419"
+    },
+    {
+     "no": 3,
+     "right": "Bakirenin susmasını onun rızası say.",
+     "reference": "Buhârî 5136"
+    },
+    {
+     "no": 4,
+     "right": "Ona bir veli sağla; çünkü evliliğin geçerli olması için veli gerekir.",
+     "reference": "Ebû Dâvûd 2085; Tirmizî 1101; İbn Mâce 1881"
+    },
+    {
+     "no": 5,
+     "right": "Ehil bir veli yoksa yönetici veya kadı veli olarak hareket etsin.",
+     "reference": "Ebû Dâvûd 2083; Tirmizî 1102; İbn Mâce 1879"
+    },
+    {
+     "no": 6,
+     "right": "Onun kabul ettiği uygun bir erkeği geçerli bir sebep olmadan engelleme.",
+     "reference": "Kur'an 2:232"
+    },
+    {
+     "no": 7,
+     "right": "Ona mehrini ver; o yalnızca onundur ve gönül hoşluğuyla verilmelidir.",
+     "reference": "Kur'an 4:4"
+    },
+    {
+     "no": 8,
+     "right": "Mehrinden hiçbir şeyi onun özgür ve gönüllü rızası olmadan alma.",
+     "reference": "Kur'an 4:4; Kur'an 4:20"
+    },
+    {
+     "no": 9,
+     "right": "Mehir belirlenmemişse ona ailesindeki kadınların mehri gibi bir mehir ver.",
+     "reference": "Ebû Dâvûd 2114; Tirmizî 1145; Nesâî 3354"
+    },
+    {
+     "no": 10,
+     "right": "Mehir belirlenmemişken zifaftan önce boşarsan ona uygun bir hediye ver.",
+     "reference": "Kur'an 2:236"
+    },
+    {
+     "no": 11,
+     "right": "Mehir belirlenmişken zifaftan önce boşarsan mehrin yarısını ver.",
+     "reference": "Kur'an 2:237"
+    },
+    {
+     "no": 12,
+     "right": "Akitte kararlaştırılan geçerli şartları yerine getir.",
+     "reference": "Buhârî 2721; Müslim 1418"
+    },
+    {
+     "no": 13,
+     "right": "Evliliği sağlam bir ahit olarak say ve ona iyi davran.",
+     "reference": "Kur'an 4:21; Kur'an 4:19"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "name": "Boşanmış kadın",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Boşamayı onurlu biçimde yap; onu asla ona zarar vermek için kullanma.",
+     "reference": "Kur'an 2:231"
+    },
+    {
+     "no": 2,
+     "right": "Ric'î iddet süresince onu evlilik evinden çıkarma.",
+     "reference": "Kur'an 65:1"
+    },
+    {
+     "no": 3,
+     "right": "Ric'î iddet süresince ona barınak sağla; hamileyse nafakasını da karşıla.",
+     "reference": "Kur'an 65:6; Kur'an 2:233"
+    },
+    {
+     "no": 4,
+     "right": "Hamileyse doğuma kadar ona nafaka ve barınak ver.",
+     "reference": "Kur'an 65:6"
+    },
+    {
+     "no": 5,
+     "right": "Zifaftan sonra kararlaştırılan mehrin tamamını öde.",
+     "reference": "Kur'an 4:20; Kur'an 2:229"
+    },
+    {
+     "no": 6,
+     "right": "Mehir belirlenmişken zifaftan önce boşarsan ona yarısını ver.",
+     "reference": "Kur'an 2:237"
+    },
+    {
+     "no": 7,
+     "right": "Ona bir boşanma hediyesi ver.",
+     "reference": "Kur'an 2:241; Kur'an 2:236"
+    },
+    {
+     "no": 8,
+     "right": "Kendi parasını, maaşını ve mülkünü ona bırak.",
+     "reference": "Kur'an 4:32"
+    },
+    {
+     "no": 9,
+     "right": "Ona verdiğini geri alma; yalnızca onun rızasıyla yapılan hul' hariç.",
+     "reference": "Kur'an 4:20; Kur'an 2:229"
+    },
+    {
+     "no": 10,
+     "right": "Onu yalnızca barışmak için geri al, ona zarar vermek için değil.",
+     "reference": "Kur'an 2:228; Kur'an 2:231"
+    },
+    {
+     "no": 11,
+     "right": "İddeti bittikten sonra yeniden evlenmesine engel olma.",
+     "reference": "Kur'an 2:232"
+    },
+    {
+     "no": 12,
+     "right": "Emziren anne ve çocuk için adil nafaka öde; çocuk yüzünden hiçbirine zarar verme.",
+     "reference": "Kur'an 2:233"
+    },
+    {
+     "no": 13,
+     "right": "İyilikle ayrıl; ona zarar verme ve zulmetme.",
+     "reference": "Kur'an 2:229"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "name": "Boşanmış koca",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ric'î iddet süresince yeni akit olmadan karısını geri almasına izin ver.",
+     "reference": "Kur'an 2:228"
+    },
+    {
+     "no": 2,
+     "right": "Ya onu geri alsın ya da iyilikle bıraksın.",
+     "reference": "Kur'an 65:2; Kur'an 2:229"
+    },
+    {
+     "no": 3,
+     "right": "Babaya çocuğu yüzünden zarar verme; sütten kesme ve bakımı karşılıklı danışmayla kararlaştırın.",
+     "reference": "Kur'an 2:233"
+    },
+    {
+     "no": 4,
+     "right": "Başka bir kadınla evlenebilir (adaletle dörde kadar), ama kendisine haram olan kadınlarla olmaz.",
+     "reference": "Kur'an 4:3; Kur'an 4:23"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "name": "Dul kadın",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kocası öldüğünde yaşadığı evde iddet bitene kadar kalmasına izin ver.",
+     "reference": "Ebû Dâvûd 2300; Tirmizî 1204; Nesâî 3529"
+    },
+    {
+     "no": 2,
+     "right": "Çocuk bırakmışsa ona sekizde bir, bırakmamışsa dörtte bir ver.",
+     "reference": "Kur'an 4:12"
+    },
+    {
+     "no": 3,
+     "right": "Mirası bölüşmeden önce ödenmemiş mehir dahil terekenin borçlarını öde.",
+     "reference": "Kur'an 4:12"
+    },
+    {
+     "no": 4,
+     "right": "Mehir belirlenmemişken zifaftan önce ölürse ona benzer bir mehir ver.",
+     "reference": "Ebû Dâvûd 2114; Tirmizî 1145; Nesâî 3354"
+    },
+    {
+     "no": 5,
+     "right": "Mehir belirlenmemişken zifaftan önce ölürse ona miras ver.",
+     "reference": "Ebû Dâvûd 2114; Tirmizî 1145; Nesâî 3354"
+    },
+    {
+     "no": 6,
+     "right": "Verdiğinden bir kısmını, örneğin mehrini, geri vermesi için ona baskı yapma.",
+     "reference": "Kur'an 4:19"
+    },
+    {
+     "no": 7,
+     "right": "Onu mal gibi miras alma ve evlenmesine engel olma.",
+     "reference": "Kur'an 4:19"
+    },
+    {
+     "no": 8,
+     "right": "İddetten sonra dilediğiyle evlenmesine izin ver.",
+     "reference": "Kur'an 2:234"
+    },
+    {
+     "no": 9,
+     "right": "İddet süresince ona yalnızca dolaylı talip ol, asla açıkça değil.",
+     "reference": "Kur'an 2:235"
+    },
+    {
+     "no": 10,
+     "right": "Gönüllü ayrıldığı takdirde bir yıllık geçim ve barınma sağlayan bir vasiyet bırak; bu, mensuh/ihtilaflı bir meseledir.",
+     "reference": "Kur'an 2:240"
+    },
+    {
+     "no": 11,
+     "right": "Dullara destek olmaya çalış; bunu yapanlar Allah yolunda mücadele edenler gibidir.",
+     "reference": "Buhârî 5353; Müslim 2982"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Dul erkek",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Karısı çocuk bırakmamışsa terekesinin yarısını, bırakmışsa dörtte birini ona ver.",
+     "reference": "Kur'an 4:12"
+    },
+    {
+     "no": 2,
+     "right": "Ona yardım et; muhtaçlara bakanlar ödüllendirilir.",
+     "reference": "Buhârî 6006"
+    },
+    {
+     "no": 3,
+     "right": "Yeniden evlenmesine izin ver; ancak kendisine haram olan kadınlarla evlenemez.",
+     "reference": "Kur'an 4:23"
+    },
+    {
+     "no": 4,
+     "right": "Ona saygıyla davran ve dedikoduyla onu incitme.",
+     "reference": "Kur'an 49:11-12"
+    },
+    {
+     "no": 5,
+     "right": "Mülkiyet haklarını koru; onları haksız yere alma.",
+     "reference": "Kur'an 4:29"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "name": "Hul' isteyen kadın",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kalıcı bir nefret duyuyor ve kocasının haklarını yerine getiremeyeceğinden korkuyorsa hul' istemesine izin ver.",
+     "reference": "Buhârî 5273"
+    },
+    {
+     "no": 2,
+     "right": "Kurtulması için tazminat ödemesine izin ver.",
+     "reference": "Kur'an 2:229"
+    },
+    {
+     "no": 3,
+     "right": "Tazminatı tehdit veya sömürüyle zorlama; özgürce kararlaştırılmalıdır.",
+     "reference": "Kur'an 4:19"
+    },
+    {
+     "no": 4,
+     "right": "Aldığı mehirden fazla bir tazminat alma.",
+     "reference": "Buhârî 5273; İbn Mâce 2056"
+    },
+    {
+     "no": 5,
+     "right": "Para koparmak için ona zarar verme; bu helal değildir.",
+     "reference": "Kur'an 4:19"
+    },
+    {
+     "no": 6,
+     "right": "Reddedersen davasını bir kadıya götürmesine izin ver.",
+     "reference": "Buhârî 5273"
+    },
+    {
+     "no": 7,
+     "right": "Hamileyken ona nafaka ve barınak ver.",
+     "reference": "Kur'an 65:6"
+    },
+    {
+     "no": 8,
+     "right": "Hul' bedeli olarak çocuklarının velayetini ve nafakasını iptal etme.",
+     "reference": "Kur'an 2:233"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Kayınvalide",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Karının annesiyle evlenme; o sana ebediyen haramdır.",
+     "reference": "Kur'an 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Akrabalık bağlarını korumanın bir parçası olarak ona iyilik ve güzel ahlâkla davran.",
+     "reference": "Buhârî 5985; Müslim 2555"
+    },
+    {
+     "no": 3,
+     "right": "Karının ailesiyle güzel geçin ve onlar hakkında iyi konuş.",
+     "reference": "Kur'an 2:83"
+    },
+    {
+     "no": 4,
+     "right": "Onun hakkında ya hayır konuş ya da sus.",
+     "reference": "Buhârî 6018; Müslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Onu şüphe duymadan selamla, ziyaret et ve ona yardım et; o mahremindir.",
+     "reference": "Kur'an 4:23"
+    },
+    {
+     "no": 6,
+     "right": "Ona hakaret etme ve arkasından dedikodu yapma.",
+     "reference": "Kur'an 49:11-12"
+    },
+    {
+     "no": 7,
+     "right": "Onunla iyilikte iş birliği yap, günahta değil.",
+     "reference": "Kur'an 5:2"
+    },
+    {
+     "no": 8,
+     "right": "Onunla akrabalık bağını sürdür; bu bağı koparan cennete giremez.",
+     "reference": "Buhârî 5984; Müslim 2556"
+    },
+    {
+     "no": 9,
+     "right": "Fakirse ona sadaka ver; bu hem sadaka hem akrabalık sayılır.",
+     "reference": "Tirmizî 658; Nesâî 2582"
+    },
+    {
+     "no": 10,
+     "right": "Asılsız suçlamayla ona zarar verme.",
+     "reference": "Kur'an 24:23"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "name": "Kayınpeder",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kocanın babasıyla evlenme.",
+     "reference": "Kur'an 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Onu kendine ebediyen haram bil, nasıl ki oğlunun karısına haramdır.",
+     "reference": "Kur'an 4:23"
+    },
+    {
+     "no": 3,
+     "right": "Ona iyilikle davran ve akrabalık bağını sürdür.",
+     "reference": "Buhârî 5985; Müslim 2555"
+    },
+    {
+     "no": 4,
+     "right": "Mahrem olarak şüphesiz onunla bir arada bulun.",
+     "reference": "Kur'an 24:31"
+    },
+    {
+     "no": 5,
+     "right": "Ona hakaret etme ve arkasından dedikodu yapma.",
+     "reference": "Kur'an 49:11-12"
+    },
+    {
+     "no": 6,
+     "right": "Herhangi bir anlaşmazlıkta ona adaletle davran.",
+     "reference": "Kur'an 4:58"
+    },
+    {
+     "no": 7,
+     "right": "Ona zarar verme; Müslüman, elinden ve dilinden başkalarının güvende olduğu kişidir.",
+     "reference": "Buhârî 10; Müslim 40"
+    },
+    {
+     "no": 8,
+     "right": "Onu bir büyük olarak onurlandır.",
+     "reference": "Tirmizî 1919"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "name": "Damat / gelin",
+   "group": "C",
+   "group_name": "Evlilik",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Oğlunun karısıyla evlenme; o ebediyen haramdır.",
+     "reference": "Kur'an 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Annesiyle zifaf gerçekleştikten sonra karının kızıyla evlenme.",
+     "reference": "Kur'an 4:23"
+    },
+    {
+     "no": 3,
+     "right": "Gelinine mahrem gibi davran.",
+     "reference": "Kur'an 4:23; Kur'an 24:31"
+    },
+    {
+     "no": 4,
+     "right": "Yeni akrabalarla güzel konuş ve onlarla dostça davran.",
+     "reference": "Kur'an 2:83"
+    },
+    {
+     "no": 5,
+     "right": "Akrabalarla iyi bağlar sürdür ve onları koparma.",
+     "reference": "Buhârî 5985; Müslim 2555"
+    },
+    {
+     "no": 6,
+     "right": "Arkalarından dedikodu yapma ve onlara hakaret etme.",
+     "reference": "Kur'an 49:11-12"
+    },
+    {
+     "no": 7,
+     "right": "Onlara zarar verme; Müslüman, elinden ve dilinden başkalarının güvende olduğu kişidir.",
+     "reference": "Buhârî 10; Müslim 40"
+    },
+    {
+     "no": 8,
+     "right": "Onlara adaletle davran ve her ailenin hakkını ver.",
+     "reference": "Kur'an 4:58"
+    },
+    {
+     "no": 9,
+     "right": "İyi işlerde onlara yardım et.",
+     "reference": "Kur'an 5:2"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "name": "Erkek kardeş",
+   "group": "D",
+   "group_name": "Geniş aile",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kardeş olan müminler arasında barış sağla.",
+     "reference": "Kur'an 49:10"
+    },
+    {
+     "no": 2,
+     "right": "Kardeşine haksızlık etme ve onu yalnız bırakma.",
+     "reference": "Buhârî 2442; Müslim 2580"
+    },
+    {
+     "no": 3,
+     "right": "Kardeşinin ihtiyacında ona yardım et; kim kardeşinin ihtiyacını giderirse Allah onunki giderir.",
+     "reference": "Buhârî 2442; Müslim 2580"
+    },
+    {
+     "no": 4,
+     "right": "Çocuksuz ve anne babasız ölürsen senden miras almasına izin ver.",
+     "reference": "Kur'an 4:176"
+    },
+    {
+     "no": 5,
+     "right": "Erkek kardeşe, kız kardeşlerle iki bire bir oranında payını ver.",
+     "reference": "Kur'an 4:176"
+    },
+    {
+     "no": 6,
+     "right": "Onunla bağını sürdür; akrabalığı koparma.",
+     "reference": "Buhârî 5984; Müslim 2556"
+    },
+    {
+     "no": 7,
+     "right": "Üç günden fazla ona küsme.",
+     "reference": "Buhârî 6077; Müslim 2560"
+    },
+    {
+     "no": 8,
+     "right": "Kendin için sevdiğini onun için de sev.",
+     "reference": "Buhârî 13; Müslim 45"
+    },
+    {
+     "no": 9,
+     "right": "Ona haset etme, ondan nefret etme ve onu gözetleme.",
+     "reference": "Buhârî 6064"
+    },
+    {
+     "no": 10,
+     "right": "Onun arkasından dedikodu yapma.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 11,
+     "right": "Gücün yetiyorsa ve o fakirse, ihtiyaç içindeki kardeşe harca.",
+     "reference": "Nesâî 2582"
+    },
+    {
+     "no": 12,
+     "right": "Kardeşler arasındaki anlaşmazlıkları adil biçimde çöz.",
+     "reference": "Kur'an 49:9-10"
+    },
+    {
+     "no": 13,
+     "right": "Ona verdiğin sözü bozma.",
+     "reference": "Kur'an 5:1"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "name": "Kız kardeş",
+   "group": "D",
+   "group_name": "Geniş aile",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onu iyi yetiştir ve ona sabret.",
+     "reference": "Tirmizî 1916"
+    },
+    {
+     "no": 2,
+     "right": "Mirasta ona erkek kardeşin payının yarısını ver.",
+     "reference": "Kur'an 4:176"
+    },
+    {
+     "no": 3,
+     "right": "Onunla bağını koparma.",
+     "reference": "Buhârî 5984; Müslim 2556"
+    },
+    {
+     "no": 4,
+     "right": "Ona iftira atma veya asılsız suçlama yapma.",
+     "reference": "Kur'an 24:4"
+    },
+    {
+     "no": 5,
+     "right": "Fakir ve muhtaçsa ona harca.",
+     "reference": "Nesâî 2582"
+    },
+    {
+     "no": 6,
+     "right": "Rızası olmadan onu evlendirme.",
+     "reference": "Buhârî 5136; Müslim 1419"
+    },
+    {
+     "no": 7,
+     "right": "Hak ettiği mehri ver ve onu alma.",
+     "reference": "Kur'an 4:4"
+    },
+    {
+     "no": 8,
+     "right": "Hediyede oğullar ve kızlar arasında adil ol; oğulları kayırma.",
+     "reference": "Buhârî 2587; Müslim 1623"
+    },
+    {
+     "no": 9,
+     "right": "Ona erkeklerin eşit bir benzeri gibi davran.",
+     "reference": "Ebû Dâvûd 236; Tirmizî 113"
+    },
+    {
+     "no": 10,
+     "right": "Yolculuk ederken ona eşlik et.",
+     "reference": "Buhârî 1862; Müslim 1341"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "name": "İkiz / kardeşler genel olarak",
+   "group": "D",
+   "group_name": "Geniş aile",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona haset etme.",
+     "reference": "Kur'an 12:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Kardeşler arasında barış sağla; çünkü müminler kardeştir.",
+     "reference": "Kur'an 49:10"
+    },
+    {
+     "no": 3,
+     "right": "Akrabalık bağlarını koparma.",
+     "reference": "Buhârî 5984; Müslim 2556"
+    },
+    {
+     "no": 4,
+     "right": "Ondan nefret etme ve ona haset etme.",
+     "reference": "Buhârî 6064"
+    },
+    {
+     "no": 5,
+     "right": "Bir kardeşe üç geceden fazla küsme.",
+     "reference": "Buhârî 6077; Müslim 2560"
+    },
+    {
+     "no": 6,
+     "right": "Kardeşlere Kur'an'da belirlenen miras paylarını ver.",
+     "reference": "Kur'an 4:11-12; Kur'an 4:176"
+    },
+    {
+     "no": 7,
+     "right": "Kardeşin hatalarını affet.",
+     "reference": "Kur'an 12:92"
+    },
+    {
+     "no": 8,
+     "right": "İyilikte birbirinize yardım edin.",
+     "reference": "Kur'an 5:2"
+    },
+    {
+     "no": 9,
+     "right": "Birbirinizi gammazlamayın ve gözetlemeyin.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 10,
+     "right": "Kardeşler arasında sözleri tut.",
+     "reference": "Kur'an 5:1"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "name": "Amca",
+   "group": "D",
+   "group_name": "Geniş aile",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona bir babaya gösterilmesi gereken saygıyla davran.",
+     "reference": "Müslim 983"
+    },
+    {
+     "no": 2,
+     "right": "Onunla akrabalık bağlarını sürdür ve onu koparma.",
+     "reference": "Buhârî 5984; Kur'an 47:22"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "name": "Hala",
+   "group": "D",
+   "group_name": "Geniş aile",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onunla akrabalık bağlarını sürdür ve onu koparma.",
+     "reference": "Buhârî 5984; Kur'an 47:22"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "name": "Dayı",
+   "group": "D",
+   "group_name": "Geniş aile",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onunla akrabalık bağlarını sürdür ve onu koparma.",
+     "reference": "Buhârî 5984; Kur'an 47:22"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "name": "Teyze",
+   "group": "D",
+   "group_name": "Geniş aile",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Özellikle velayet konusunda ona anne gibi davran.",
+     "reference": "Ebû Dâvûd 2278"
+    },
+    {
+     "no": 2,
+     "right": "Annesi olmayan biri için ona iyilik et; bu, büyük bir günah için tövbe vesilesidir.",
+     "reference": "Tirmizî 1904"
+    },
+    {
+     "no": 3,
+     "right": "Onunla bağını sürdür ve onu asla koparma.",
+     "reference": "Buhârî 5984; Kur'an 47:22"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "name": "Kuzen",
+   "group": "D",
+   "group_name": "Geniş aile",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onunla akrabalık bağını kesme.",
+     "reference": "Buhârî 5984"
+    },
+    {
+     "no": 2,
+     "right": "Mirasta kan hısmı olarak ona diğer müminlerden önce öncelik ver.",
+     "reference": "Kur'an 8:75; Kur'an 33:6"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "name": "Yeğen",
+   "group": "D",
+   "group_name": "Geniş aile",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onlarla akrabalık bağlarını sürdür ve onları koparma.",
+     "reference": "Buhârî 5984; Kur'an 47:22"
+    },
+    {
+     "no": 2,
+     "right": "Mirasta kan hısmı olarak onlara diğer müminlerden önce öncelik ver.",
+     "reference": "Kur'an 8:75; Kur'an 33:6"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "name": "Akrabalar (tüm yakınlar)",
+   "group": "D",
+   "group_name": "Geniş aile",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Akrabalarla bağını sürdür; bu bağı kesmek büyük günahtır.",
+     "reference": "Buhârî 5984; Müslim 2556; Kur'an 47:22-23"
+    },
+    {
+     "no": 2,
+     "right": "Merhum babanın sevdiklerine ve dostlarına saygı göster.",
+     "reference": "Müslim 2552"
+    },
+    {
+     "no": 3,
+     "right": "Bağı yalnızca gördüğün iyilik için değil, Allah rızası için bir ibadet olarak sürdür.",
+     "reference": "Kur'an 4:1; Kur'an 13:21"
+    },
+    {
+     "no": 4,
+     "right": "Akrabalar bağı kesse bile sürdürmeye devam et.",
+     "reference": "Buhârî 5991"
+    },
+    {
+     "no": 5,
+     "right": "İhtiyaç sahibi akrabaya sadaka ver; bu hem sadaka hem akrabalık bağı sayılır.",
+     "reference": "Tirmizî 658; Nesâî 2582; İbn Mâce 1844"
+    },
+    {
+     "no": 6,
+     "right": "Akrabaya sadaka ver; bu iki kat sayılır.",
+     "reference": "Tirmizî 658; Nesâî 2582; İbn Mâce 1844"
+    },
+    {
+     "no": 7,
+     "right": "Bir anlaşmazlık çıktığında akrabaları barıştır.",
+     "reference": "Kur'an 49:10"
+    },
+    {
+     "no": 8,
+     "right": "Bir tartışmadan sonra bile karşılaşınca akrabayı ilk sen selamla.",
+     "reference": "Buhârî 6077; Müslim 2560"
+    },
+    {
+     "no": 9,
+     "right": "Gayrimüslim akrabayla helal olan iyilikle bağını sürdür, ama günahta ona itaat etme.",
+     "reference": "Buhârî 2620; Müslim 1003; Kur'an 60:8"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "name": "Yan komşu",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Komşulara iyi davran; onlara iyilik emredilmiştir.",
+     "reference": "Kur'an 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Komşu haklarına büyük önem ver.",
+     "reference": "Buhârî 6014; Müslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Komşuna iyi davran; bu imandandır.",
+     "reference": "Müslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Komşuna zarar verme.",
+     "reference": "Buhârî 6018; Müslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Komşunu zararından emin olmaz hale getirme.",
+     "reference": "Buhârî 6016; Müslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Komşuyu gözetleme ve evine bakma.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Komşunun konuşmalarını kaydetme.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Komşunun arkasından dedikodu yapma ve özel işlerini ifşa etme.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Yemek pişirirken suyunu çoğalt.",
+     "reference": "Müslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Yemek pişirirken komşularını gözet.",
+     "reference": "Müslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Komşuya verilen hediyeyi, küçük olsa bile küçümseme.",
+     "reference": "Buhârî 2566; Müslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Gayrimüslim komşuya haksızlık etme, zarar verme veya onu küçük görme.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Müslüman olmayan komşuya da örfe uygun iyilik göster ve adil davran.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Müslüman olmayan komşuya da yemek gönder.",
+     "reference": "Tirmizî 1943"
+    },
+    {
+     "no": 15,
+     "right": "Önce en yakın komşuya, sonra daha uzaktakine öncelik ver.",
+     "reference": "Buhârî 2259"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "name": "Uzaktaki komşu",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Komşulara iyi davran; onlara iyilik emredilmiştir.",
+     "reference": "Kur'an 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Komşu haklarına büyük önem ver.",
+     "reference": "Buhârî 6014; Müslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Komşuna iyi davran; bu imandandır.",
+     "reference": "Müslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Komşuna zarar verme.",
+     "reference": "Buhârî 6018; Müslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Komşunu zararından emin olmaz hale getirme.",
+     "reference": "Buhârî 6016; Müslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Komşuyu gözetleme ve evine bakma.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Komşunun konuşmalarını kaydetme.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Komşunun arkasından dedikodu yapma ve özel işlerini ifşa etme.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Yemek pişirirken suyunu çoğalt.",
+     "reference": "Müslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Yemek pişirirken komşularını gözet.",
+     "reference": "Müslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Komşuya verilen hediyeyi, küçük olsa bile küçümseme.",
+     "reference": "Buhârî 2566; Müslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Gayrimüslim komşuya haksızlık etme, zarar verme veya onu küçük görme.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Müslüman olmayan komşuya da örfe uygun iyilik göster ve adil davran.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Müslüman olmayan komşuya da yemek gönder.",
+     "reference": "Tirmizî 1943"
+    },
+    {
+     "no": 15,
+     "right": "Önce en yakın komşuya, sonra daha uzaktakine öncelik ver.",
+     "reference": "Buhârî 2259"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "name": "Gayrimüslim komşu",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Komşulara iyi davran; onlara iyilik emredilmiştir.",
+     "reference": "Kur'an 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Komşu haklarına büyük önem ver.",
+     "reference": "Buhârî 6014; Müslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Komşuna iyi davran; bu imandandır.",
+     "reference": "Müslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Komşuna zarar verme.",
+     "reference": "Buhârî 6018; Müslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Komşunu zararından emin olmaz hale getirme.",
+     "reference": "Buhârî 6016; Müslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Komşuyu gözetleme ve evine bakma.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Komşunun konuşmalarını kaydetme.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Komşunun arkasından dedikodu yapma ve özel işlerini ifşa etme.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Yemek pişirirken suyunu çoğalt.",
+     "reference": "Müslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Yemek pişirirken komşularını gözet.",
+     "reference": "Müslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Komşuya verilen hediyeyi, küçük olsa bile küçümseme.",
+     "reference": "Buhârî 2566; Müslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Gayrimüslim komşuya haksızlık etme, zarar verme veya onu küçük görme.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Müslüman olmayan komşuya da örfe uygun iyilik göster ve adil davran.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Müslüman olmayan komşuya da yemek gönder.",
+     "reference": "Tirmizî 1943"
+    },
+    {
+     "no": 15,
+     "right": "Önce en yakın komşuya, sonra daha uzaktakine öncelik ver.",
+     "reference": "Buhârî 2259"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "name": "Misafir",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona cömertçe ikram et.",
+     "reference": "Buhârî 6019; Buhârî 6135; Müslim 48"
+    },
+    {
+     "no": 2,
+     "right": "Ona bir gün bir gece için özel, daha güzel bir yemek ver.",
+     "reference": "Buhârî 6135; Ebû Dâvûd 3748"
+    },
+    {
+     "no": 3,
+     "right": "Onu üç gün misafir et; fazlası sadaka sayılır.",
+     "reference": "Buhârî 6019; Buhârî 6135; Ebû Dâvûd 3748"
+    },
+    {
+     "no": 4,
+     "right": "Onu güler yüzle karşıla ve selam ver.",
+     "reference": "Kur'an 51:24-27"
+    },
+    {
+     "no": 5,
+     "right": "Selamını al.",
+     "reference": "Kur'an 51:24-27"
+    },
+    {
+     "no": 6,
+     "right": "Ona yemeği gönülden sun ve nezaketle ikram et.",
+     "reference": "Kur'an 51:26-27"
+    },
+    {
+     "no": 7,
+     "right": "Misafirin hakkını ver, yoksa o senden kendisi alır.",
+     "reference": "Buhârî 2461; Buhârî 6137; Müslim 1727"
+    },
+    {
+     "no": 8,
+     "right": "Onun yanında ya hayır söyle ya da sus.",
+     "reference": "Müslim 48; Buhârî 6019"
+    },
+    {
+     "no": 9,
+     "right": "Misafire iyi davran.",
+     "reference": "Müslim 48; Buhârî 6019"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "name": "Ev sahibi",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ev sahibine yük olacak kadar kalma.",
+     "reference": "Buhârî 6135; Ebû Dâvûd 3748"
+    },
+    {
+     "no": 2,
+     "right": "Üç günden sonra misafirlik isteme; o artık sadakadır, farz değildir.",
+     "reference": "Buhârî 6019; Buhârî 6135"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "name": "Yolcu (ibnü's-sebil)",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona zekât fonlarından payını ver.",
+     "reference": "Kur'an 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Erdemin bir parçası olarak malından ona ver.",
+     "reference": "Kur'an 2:177"
+    },
+    {
+     "no": 3,
+     "right": "İhtiyaç sahibi yolcuya iyi davran.",
+     "reference": "Kur'an 4:36"
+    },
+    {
+     "no": 4,
+     "right": "Azığı yoksa fazla azığını ona ver.",
+     "reference": "Müslim 1728"
+    },
+    {
+     "no": 5,
+     "right": "Onu bir gün bir gece daha iyi bir yemekle ağırla, en çok üç gün.",
+     "reference": "Buhârî 6135; Ebû Dâvûd 3748"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "name": "Yabancı / yeni gelen",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona selam ver ve selamını al.",
+     "reference": "Kur'an 51:25"
+    },
+    {
+     "no": 2,
+     "right": "Ona iyilikle davran; âyet yakın ve uzak komşuları ve yolcuyu kapsar.",
+     "reference": "Kur'an 4:36"
+    },
+    {
+     "no": 3,
+     "right": "Onu misafir olarak ağırla.",
+     "reference": "Buhârî 6019; Müslim 48"
+    },
+    {
+     "no": 4,
+     "right": "Ona zulmetme.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 5,
+     "right": "Kendin için istediğini onun için de iste.",
+     "reference": "Buhârî 13"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "name": "Müslüman kardeş",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onunla karşılaştığında selam ver.",
+     "reference": "Müslim 2162b"
+    },
+    {
+     "no": 2,
+     "right": "Davetine icabet et.",
+     "reference": "Müslim 2162b"
+    },
+    {
+     "no": 3,
+     "right": "Öğüt isterse ona samimi öğüt ver.",
+     "reference": "Müslim 2162b"
+    },
+    {
+     "no": 4,
+     "right": "Hapşırıp Allah'a hamdettiğinde \"Allah sana merhamet etsin\" de.",
+     "reference": "Müslim 2162b"
+    },
+    {
+     "no": 5,
+     "right": "Hasta olunca onu ziyaret et.",
+     "reference": "Müslim 2162b"
+    },
+    {
+     "no": 6,
+     "right": "Vefat edince cenazesine katıl.",
+     "reference": "Müslim 2162b"
+    },
+    {
+     "no": 7,
+     "right": "İman kardeşleri arasını düzelt.",
+     "reference": "Kur'an 49:10"
+    },
+    {
+     "no": 8,
+     "right": "Onun dostu ol; iyiliği emret, kötülüğü yasakla.",
+     "reference": "Kur'an 9:71"
+    },
+    {
+     "no": 9,
+     "right": "Ona zulmetme.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 10,
+     "right": "Onu bir zalimin eline bırakma.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 11,
+     "right": "Sıkıntısını gider.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 12,
+     "right": "İhtiyaçlarını gider.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 13,
+     "right": "Ayıplarını ört.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 14,
+     "right": "Kendin için istediğini onun için de iste.",
+     "reference": "Buhârî 13"
+    },
+    {
+     "no": 15,
+     "right": "Ona haksızlık etme, onu yüzüstü bırakma, onu hor görme.",
+     "reference": "Müslim 2564a"
+    },
+    {
+     "no": 16,
+     "right": "Kanını, malını ve namusunu dokunulmaz say.",
+     "reference": "Müslim 2564a"
+    },
+    {
+     "no": 17,
+     "right": "Yardım istediğinde ona yardım et ve onu tavsiye et.",
+     "reference": "Buhârî 6026"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "name": "Arkadaş",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Dostluğunu takvaya dayandır; çünkü yakın dostlar kıyamet gününde, takva sahipleri hariç, birbirine düşman olur.",
+     "reference": "Kur'an 43:67"
+    },
+    {
+     "no": 2,
+     "right": "Onun dostu ol; iyiliği emret, kötülüğü yasakla.",
+     "reference": "Kur'an 9:71"
+    },
+    {
+     "no": 3,
+     "right": "Kendin için istediğini onun için de iste.",
+     "reference": "Buhârî 13"
+    },
+    {
+     "no": 4,
+     "right": "Ona zulmetme ve onu zalimin eline bırakma.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 5,
+     "right": "İhtiyaçlarını gider.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 6,
+     "right": "Sıkıntısını gider.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 7,
+     "right": "Ayıplarını ört.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 8,
+     "right": "Ona selam ver.",
+     "reference": "Müslim 2162b"
+    },
+    {
+     "no": 9,
+     "right": "Davetine icabet et.",
+     "reference": "Müslim 2162b"
+    },
+    {
+     "no": 10,
+     "right": "Ona nasihat et.",
+     "reference": "Müslim 2162b"
+    },
+    {
+     "no": 11,
+     "right": "Hasta olunca onu ziyaret et.",
+     "reference": "Müslim 2162b"
+    },
+    {
+     "no": 12,
+     "right": "İstediğinde ona yardım et.",
+     "reference": "Buhârî 6026"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "name": "Düşman / rakip",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hoşlanmasan da ona karşı adil ol; nefret seni haksızlığa sürüklemesin.",
+     "reference": "Kur'an 5:8"
+    },
+    {
+     "no": 2,
+     "right": "Saldırıda iş birliği yapma; bir topluluğa duyduğun düşmanlık sınırı aşmana yol açmasın.",
+     "reference": "Kur'an 5:2"
+    },
+    {
+     "no": 3,
+     "right": "Din yüzünden seninle savaşmamış ve seni yurdundan çıkarmamış olanlara iyilik ve adaletle davran.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 4,
+     "right": "Sığınma isteyene eman ver, mesajı dinlemesine izin ver, sonra onu güvenli bir yere ulaştır.",
+     "reference": "Kur'an 9:6"
+    },
+    {
+     "no": 5,
+     "right": "Savaşta kadınları ve çocukları öldürme.",
+     "reference": "Buhârî 3015"
+    },
+    {
+     "no": 6,
+     "right": "Ona zulmetme; zulüm kıyamet günü karanlıklar olur.",
+     "reference": "Buhârî 2447"
+    },
+    {
+     "no": 7,
+     "right": "Karşılık ve teşekkür beklemeden, sırf iyilikten esiri doyur.",
+     "reference": "Kur'an 76:8-9"
+    },
+    {
+     "no": 8,
+     "right": "Esiri serbest bırak.",
+     "reference": "Buhârî 5373"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "name": "Bir ülkedeki Müslüman azınlık",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Dinî konularda yardım isterlerse onlara yardım et; ancak aranızda antlaşma bulunan bir topluluğa karşı olmasın.",
+     "reference": "Kur'an 8:72"
+    },
+    {
+     "no": 2,
+     "right": "Onlarla sımsıkı kenetlen, ayrılma; birlik ve karşılıklı destek ver.",
+     "reference": "Kur'an 3:103"
+    },
+    {
+     "no": 3,
+     "right": "Bir binanın parçalarının birbirini güçlendirmesi gibi onları destekle.",
+     "reference": "Buhârî 6026"
+    },
+    {
+     "no": 4,
+     "right": "Müslüman kardeşine haksızlık etme ve onu zalimin eline bırakma.",
+     "reference": "Buhârî 2442; Müslim 2580"
+    },
+    {
+     "no": 5,
+     "right": "Canlarını, mallarını ve namuslarını dokunulmaz say.",
+     "reference": "Buhârî 1739"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "name": "Tek ümmet olarak müminler",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kardeş olan müminlerin arasını bul.",
+     "reference": "Kur'an 49:10"
+    },
+    {
+     "no": 2,
+     "right": "Onlarla alay etme, onlara kötü lakaplar takma.",
+     "reference": "Kur'an 49:11"
+    },
+    {
+     "no": 3,
+     "right": "Aşırı zandan, casusluktan ve gıybetten kaçın.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 4,
+     "right": "Müslüman kardeşine haksızlık etme ve onu zalimin eline bırakma.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 5,
+     "right": "Kardeşinin ihtiyaçlarını karşıla.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 6,
+     "right": "Bir Müslümanın sıkıntısını gider.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 7,
+     "right": "Bir Müslümanın ayıplarını ört.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 8,
+     "right": "Birbirinize haset etmeyin, nefret etmeyin, sırt çevirmeyin.",
+     "reference": "Müslim 2564a"
+    },
+    {
+     "no": 9,
+     "right": "Bir Müslümanı küçümseme.",
+     "reference": "Müslim 2564a"
+    },
+    {
+     "no": 10,
+     "right": "Bir Müslümanın kanını, malını ve namusunu dokunulmaz say.",
+     "reference": "Müslim 2564a"
+    },
+    {
+     "no": 11,
+     "right": "Zandan, casusluktan, kıskançlıktan ve akrabalık bağını kesmekten kaçın.",
+     "reference": "Buhârî 6064"
+    },
+    {
+     "no": 12,
+     "right": "Canlarını, mallarını ve namuslarını dokunulmaz say.",
+     "reference": "Buhârî 1739"
+    },
+    {
+     "no": 13,
+     "right": "Bir binanın parçaları gibi birbirinize destek olun.",
+     "reference": "Buhârî 6026"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "name": "Yolculuktaki yol arkadaşı",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yolda ve toplanma yerinde gözünü haramdan sakın.",
+     "reference": "Buhârî 2465; Müslim 2121a"
+    },
+    {
+     "no": 2,
+     "right": "Başkalarına zarar vermekten kaç.",
+     "reference": "Buhârî 2465; Müslim 2121a"
+    },
+    {
+     "no": 3,
+     "right": "Selamı al.",
+     "reference": "Buhârî 2465; Müslim 2121a"
+    },
+    {
+     "no": 4,
+     "right": "İyiliği emret, kötülüğü yasakla.",
+     "reference": "Buhârî 2465; Müslim 2121a"
+    },
+    {
+     "no": 5,
+     "right": "Bineğini veya yükünü taşımasına yardım et; bu bir sadakadır.",
+     "reference": "Buhârî 2989"
+    },
+    {
+     "no": 6,
+     "right": "Başkasını oturduğu yerden kaldırıp oraya oturma.",
+     "reference": "Buhârî 6269"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "name": "Sırada / ortak alanda bulunanlar",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "İyilikte iş birliği yap, günahta iş birliği yapma.",
+     "reference": "Kur'an 5:2"
+    },
+    {
+     "no": 2,
+     "right": "Başkasını oturduğu yerden kaldırıp oraya oturma.",
+     "reference": "Buhârî 6269"
+    },
+    {
+     "no": 3,
+     "right": "Umumi yollarda başkalarına zarar vermekten kaç.",
+     "reference": "Buhârî 2465; Müslim 2121a"
+    },
+    {
+     "no": 4,
+     "right": "Umumi yerlerde selamı al.",
+     "reference": "Buhârî 2465"
+    },
+    {
+     "no": 5,
+     "right": "Yolda başkalarına zarar vermekten kaç.",
+     "reference": "Buhârî 2465; Müslim 2121a"
+    },
+    {
+     "no": 6,
+     "right": "İnsanlar arasında herkesin önünde adaletle hükmet.",
+     "reference": "Buhârî 2989"
+    },
+    {
+     "no": 7,
+     "right": "Başkalarına açıkça yardım et.",
+     "reference": "Buhârî 2989"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "name": "Bir sokağın / şehrin sakinleri",
+   "group": "E",
+   "group_name": "Komşular ve toplum",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Müslümanların yollarından zararlı şeyleri kaldır.",
+     "reference": "Müslim 2618a"
+    },
+    {
+     "no": 2,
+     "right": "Yoldan dikenli bir dalı kaldır; bu, Allah'ın teşekkürünü ve bağışlamasını kazandırır.",
+     "reference": "Müslim 1914"
+    },
+    {
+     "no": 3,
+     "right": "Yoldan zararlı bir nesneyi kaldır; bu bir sadakadır.",
+     "reference": "Buhârî 2989"
+    },
+    {
+     "no": 4,
+     "right": "İnsanların yollarına veya gölgelerine abdest bozma.",
+     "reference": "Müslim 269"
+    },
+    {
+     "no": 5,
+     "right": "Sokağa hakkını ver: gözünü haramdan sakın.",
+     "reference": "Buhârî 2465; Müslim 2121a"
+    },
+    {
+     "no": 6,
+     "right": "Sokağa hakkını ver: zarar verme.",
+     "reference": "Buhârî 2465; Müslim 2121a"
+    },
+    {
+     "no": 7,
+     "right": "Sokağa hakkını ver: selamı al.",
+     "reference": "Buhârî 2465; Müslim 2121a"
+    },
+    {
+     "no": 8,
+     "right": "Sokağa hakkını ver: iyiliği emret.",
+     "reference": "Buhârî 2465; Müslim 2121a"
+    },
+    {
+     "no": 9,
+     "right": "Komşuna zarar verme; şerrinden onu emin kıl, çünkü komşusu şerrinden emin olmayan kimse gerçekten iman etmiş olmaz.",
+     "reference": "Buhârî 6016"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "name": "Fakir",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Zekâtı, onu almaya ilk hak sahibi olan yoksula ver.",
+     "reference": "Kur'an 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Malından dilenciye ve mahrum olana bilinen bir pay ayır.",
+     "reference": "Kur'an 51:19"
+    },
+    {
+     "no": 3,
+     "right": "Zenginlerden zekât al ve onların yoksullarına geri ver.",
+     "reference": "Buhârî 1496"
+    },
+    {
+     "no": 4,
+     "right": "Yoksulu gözet ve geçimini sağla.",
+     "reference": "Buhârî 5353"
+    },
+    {
+     "no": 5,
+     "right": "İsteyeni geri çevirme.",
+     "reference": "Kur'an 93:10"
+    },
+    {
+     "no": 6,
+     "right": "Aç olanı doyur.",
+     "reference": "Buhârî 5373"
+    },
+    {
+     "no": 7,
+     "right": "Azığı olmayana fazla azığını ver.",
+     "reference": "Müslim 1728"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "name": "Yoksul (miskin)",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Zekâtı, adı belirtilen alıcılardan olan muhtaca ver.",
+     "reference": "Kur'an 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Muhtaca malında payını ver.",
+     "reference": "Kur'an 51:19; Kur'an 70:24-25"
+    },
+    {
+     "no": 3,
+     "right": "Muhtacı doyurmayı teşvik et; bunu ihmal etmek ahireti yalanlamanın alametidir.",
+     "reference": "Kur'an 107:1-3"
+    },
+    {
+     "no": 4,
+     "right": "Muhtacı gözet ve geçimini sağla.",
+     "reference": "Buhârî 6007"
+    },
+    {
+     "no": 5,
+     "right": "Esiri, yetimi ve muhtacı Allah rızası için doyur.",
+     "reference": "Kur'an 76:8-9"
+    },
+    {
+     "no": 6,
+     "right": "Utancından istemeyen, onurlu kimseleri fark edip onlara yardım et; onlar dilenmezler.",
+     "reference": "Kur'an 2:273"
+    },
+    {
+     "no": 7,
+     "right": "Aç olanı doyur.",
+     "reference": "Buhârî 5373"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "name": "İsteyen dilenci",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "İsteyeni kovma.",
+     "reference": "Kur'an 93:10"
+    },
+    {
+     "no": 2,
+     "right": "İsteyene malından bilinen bir pay ver.",
+     "reference": "Kur'an 51:19"
+    },
+    {
+     "no": 3,
+     "right": "İsteyene ve mahrum olana belirli bir pay ver.",
+     "reference": "Kur'an 70:24-25"
+    },
+    {
+     "no": 4,
+     "right": "Aç olanı doyur.",
+     "reference": "Buhârî 5373"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "name": "Mahrum kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "İstemeyen mahrum kişiye malında bilinen bir pay ver.",
+     "reference": "Kur'an 51:19"
+    },
+    {
+     "no": 2,
+     "right": "İsteyene ve mahrum olana belirli bir pay ver.",
+     "reference": "Kur'an 70:24-25"
+    },
+    {
+     "no": 3,
+     "right": "Dilenmekten çekinenleri araştırıp onlara yardım et.",
+     "reference": "Kur'an 2:273"
+    },
+    {
+     "no": 4,
+     "right": "Fazla eşyanı olmayanlara ver.",
+     "reference": "Müslim 1728"
+    },
+    {
+     "no": 5,
+     "right": "Yardım isteyen için aracı ol.",
+     "reference": "Buhârî 6026"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "name": "Evsiz kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Zekâtı yoksula, muhtaca ve yolda kalmış yolcuya ver.",
+     "reference": "Kur'an 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Azığı veya bineği olmayana fazla azığını ya da bineğini ver.",
+     "reference": "Müslim 1728"
+    },
+    {
+     "no": 3,
+     "right": "Aç olanı doyur.",
+     "reference": "Buhârî 5373"
+    },
+    {
+     "no": 4,
+     "right": "Yoksullar için malından zekât öde.",
+     "reference": "Buhârî 1496"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "name": "Mülteci / yerinden edilmiş kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sığınan kimseye eman ver, sonra onu güvenli bir yere ulaştır.",
+     "reference": "Kur'an 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Size hicret edenleri karşıla ve ihtiyaç içinde olsanız bile onları kendinize tercih et.",
+     "reference": "Kur'an 59:9"
+    },
+    {
+     "no": 3,
+     "right": "Dinde yardım isteyen müminlere yardım et; ancak aranızda antlaşma bulunan bir topluluğa karşı olmasın.",
+     "reference": "Kur'an 8:72"
+    },
+    {
+     "no": 4,
+     "right": "Sizinle savaşmayan ve sizi yurdunuzdan çıkarmayanlara iyi ve adil davran.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Esiri ve muhtacı Allah rızası için doyur.",
+     "reference": "Kur'an 76:8-9"
+    },
+    {
+     "no": 6,
+     "right": "Aç olanı doyur.",
+     "reference": "Buhârî 5373"
+    },
+    {
+     "no": 7,
+     "right": "Zulmetme; zulüm kıyamet günü karanlıktır.",
+     "reference": "Buhârî 2447"
+    },
+    {
+     "no": 8,
+     "right": "Müslümanı zalimin eline bırakma; ihtiyacını gider.",
+     "reference": "Buhârî 2442"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "name": "Sığınmacı",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Eman isteyene eman ver ki Allah'ın sözünü dinleyebilsin.",
+     "reference": "Kur'an 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Sonra onu güvenli bir yere ulaştır; evine dönene kadar güvende kalır.",
+     "reference": "Kur'an 9:6"
+    },
+    {
+     "no": 3,
+     "right": "En alt düzeydeki bir Müslümanın verdiği eman bile saygıyla karşılanır; tüm Müslümanları bağlar.",
+     "reference": "Müslim 1370"
+    },
+    {
+     "no": 4,
+     "right": "Müslüman topluluğa gelenleri karşıla ve onları kendi ihtiyacından önce tut.",
+     "reference": "Kur'an 59:9"
+    },
+    {
+     "no": 5,
+     "right": "Bir Müslümanın verdiği emana saygı göster; ona ihanet etme.",
+     "reference": "Müslim 1370"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "name": "Aç kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Açlara yemek ver.",
+     "reference": "Buhârî 5373"
+    },
+    {
+     "no": 2,
+     "right": "Yoksulu doyurmaya teşvik et.",
+     "reference": "Kur'an 107:3"
+    },
+    {
+     "no": 3,
+     "right": "Yoksulu, yetimi ve esiri teşekkür beklemeden Allah rızası için doyur.",
+     "reference": "Kur'an 76:8-9"
+    },
+    {
+     "no": 4,
+     "right": "Kıtlık gününde bir insanı doyur.",
+     "reference": "Kur'an 90:14-16"
+    },
+    {
+     "no": 5,
+     "right": "Komşun açken sen tok yatma.",
+     "reference": "Edeb-ül Müfred 112"
+    },
+    {
+     "no": 6,
+     "right": "Açı Allah rızası için doyur; Allah kıyamet gününde \"Ben aç idim, beni doyurmadın\" diyecektir.",
+     "reference": "Müslim 2569"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "name": "Hasta kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hastayı ziyaret et; bu bir Müslümanın hakkıdır.",
+     "reference": "Buhârî 1240; Müslim 2162"
+    },
+    {
+     "no": 2,
+     "right": "\"Zararı yok, inşallah arınmaya vesile olur\" de; bu bir umuttur, garanti değildir.",
+     "reference": "Buhârî 7470"
+    },
+    {
+     "no": 3,
+     "right": "Şifa bulması için yedi kez dua et.",
+     "reference": "Ebû Dâvûd 3106"
+    },
+    {
+     "no": 4,
+     "right": "Hasta için öğretilen duayı oku.",
+     "reference": "Buhârî 5743; Müslim 2191"
+    },
+    {
+     "no": 5,
+     "right": "Teselli edecekse, hastaya sabrın karşılığını nazikçe hatırlat.",
+     "reference": "Buhârî 5641,5642; Müslim 2573"
+    },
+    {
+     "no": 6,
+     "right": "Müslüman olmayan hastayı da ziyaret et.",
+     "reference": "Buhârî 1356"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "name": "Engelli kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Âmâya, engelliye ve hastaya, evlerde başkalarıyla yemek yemeleri dahil, kusur bulma ve onları kısıtlama.",
+     "reference": "Kur'an 24:61"
+    },
+    {
+     "no": 2,
+     "right": "Savaştan geri kalmaları sebebiyle onları kınama.",
+     "reference": "Kur'an 48:17"
+    },
+    {
+     "no": 3,
+     "right": "Onları küçümseme: yardım ve rızık ümmetin zayıfları sayesinde gelir.",
+     "reference": "Buhârî 2896"
+    },
+    {
+     "no": 4,
+     "right": "Engelli insanlara güçlerinin yetmediği şeyi yükleme; onlar yalnızca gücünün yettiği kadarıyla sorumludur.",
+     "reference": "Kur'an 64:16"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "name": "Âmâ kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onu çevirme, zengin birini ona tercih edip ihmal etme.",
+     "reference": "Kur'an 80:1-10"
+    },
+    {
+     "no": 2,
+     "right": "Âmâya, başkalarıyla yemek yemesi konusunda kusur bulma ve onu kısıtlama.",
+     "reference": "Kur'an 24:61"
+    },
+    {
+     "no": 3,
+     "right": "Âmâyı savaştan geri kaldığı için kınama.",
+     "reference": "Kur'an 48:17"
+    },
+    {
+     "no": 4,
+     "right": "Âmâya imtihanı sebebiyle saygı göster; körlüğe sabrın karşılığı cennettir.",
+     "reference": "Buhârî 5653"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "name": "Sağır / dilsiz kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onun işaretle onayını cevap olarak kabul et.",
+     "reference": "Buhârî 2746"
+    },
+    {
+     "no": 2,
+     "right": "Engelli kişilere kusur bulma ve onları kısıtlama.",
+     "reference": "Kur'an 24:61"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "name": "Akıl hastalığı olan kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Malını, onu idare edemeyecek kimseye teslim etme.",
+     "reference": "Kur'an 4:5"
+    },
+    {
+     "no": 2,
+     "right": "Onu kendi malından doyur ve giydir.",
+     "reference": "Kur'an 4:5"
+    },
+    {
+     "no": 3,
+     "right": "Onunla güzel ve uygun bir dille konuş.",
+     "reference": "Kur'an 4:5"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "name": "Yaşlı kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yaşlılara saygı göster.",
+     "reference": "Tirmizî 1919"
+    },
+    {
+     "no": 2,
+     "right": "Yaşlı anne babaya hürmet et.",
+     "reference": "Kur'an 17:23-24"
+    },
+    {
+     "no": 3,
+     "right": "Onlara kaba söz söyleme; saygıyla konuş, alçakgönüllü ol ve onlara rahmet için dua et.",
+     "reference": "Kur'an 17:23-24"
+    },
+    {
+     "no": 4,
+     "right": "Zayıfları küçümseme: rızık ve yardım onlar sayesinde gelir.",
+     "reference": "Buhârî 2896"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "name": "Ölmek üzere olan kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yanında yalnızca hayır söyle; çünkü melekler âmin der.",
+     "reference": "Müslim 919"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "name": "Merhum",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Cenaze alayına katıl; bu bir Müslümanın diğerinde hakkıdır.",
+     "reference": "Buhârî 1240"
+    },
+    {
+     "no": 2,
+     "right": "Ölünün yanında yalnızca hayır söyle ve dua et.",
+     "reference": "Müslim 919"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "name": "Yas tutan aile",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Musibete uğramışın yanında yalnızca güzel söz söyle.",
+     "reference": "Müslim 919"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "name": "Borçlu kişi",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ödeme gücü olmayan borçluya, rahata erene kadar süre tanı.",
+     "reference": "Kur'an 2:280"
+    },
+    {
+     "no": 2,
+     "right": "Borcu bağışla; bu daha da hayırlıdır.",
+     "reference": "Kur'an 2:280"
+    },
+    {
+     "no": 3,
+     "right": "Borcunu ödeyemeyen borçluya zekât ver.",
+     "reference": "Kur'an 9:60"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "name": "Mahkûm",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yemek sana sevimli gelse bile esirleri doyur.",
+     "reference": "Kur'an 76:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Savaş bitince esiri lütfen ya da fidye karşılığı serbest bırak.",
+     "reference": "Kur'an 47:4"
+    },
+    {
+     "no": 3,
+     "right": "Esirin kurtulmasına yardım et: zekâtı fidyeye veya azat etmeye harca.",
+     "reference": "Kur'an 9:60"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "name": "İslam'a yeni giren",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gönlünü kazanmak için ona zekâttan pay ver.",
+     "reference": "Kur'an 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Onu gücünün üstünde zorlama; Allah hiç kimseye gücünün yettiğinden fazlasını yüklemez.",
+     "reference": "Kur'an 2:286"
+    },
+    {
+     "no": 3,
+     "right": "Haccı ondan ancak gücü yeterse iste.",
+     "reference": "Kur'an 3:97"
+    },
+    {
+     "no": 4,
+     "right": "Tövbede ona umut ver; geçmiş günahları yüzünden Allah'ın rahmetinden ümidini kestirme.",
+     "reference": "Kur'an 39:53"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "name": "Haksızlığa uğrayan",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona yardım et ve onu savun.",
+     "reference": "Kur'an 4:75"
+    },
+    {
+     "no": 2,
+     "right": "Ona haksızlık etme ve onu zalime teslim etme.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 3,
+     "right": "İhtiyaçlarını gider ve sıkıntısını gider.",
+     "reference": "Buhârî 2442"
+    },
+    {
+     "no": 4,
+     "right": "Ayıplarını ört.",
+     "reference": "Buhârî 2442; Müslim 2590"
+    },
+    {
+     "no": 5,
+     "right": "Kendi aleyhine ya da yakınlarının aleyhine de olsa adaleti ayakta tut ki davası adilce görülsün.",
+     "reference": "Kur'an 4:135"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "name": "Suç mağduru",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Öldürme olayında ona kısası ya da makul diyetle affı seçme hakkı ver.",
+     "reference": "Kur'an 2:178"
+    },
+    {
+     "no": 2,
+     "right": "Haksız yere öldürülen kişinin mirasçılarına sınırlar içinde adalet arama yetkisi ver.",
+     "reference": "Kur'an 17:33"
+    },
+    {
+     "no": 3,
+     "right": "Hâkim veya şahit olarak onun davasında adil ol.",
+     "reference": "Kur'an 4:135; Kur'an 5:8"
+    },
+    {
+     "no": 4,
+     "right": "Onu zalime bırakma; ihtiyacını gidermesine yardım et.",
+     "reference": "Buhârî 2442"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "name": "Haksızlık eden / sanık",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hoşlanmasan da ona adaletle hükmet.",
+     "reference": "Kur'an 5:8"
+    },
+    {
+     "no": 2,
+     "right": "Kendi çıkarın veya yakınlarının aleyhine de olsa ona adaletle hükmet.",
+     "reference": "Kur'an 4:135"
+    },
+    {
+     "no": 3,
+     "right": "Hükmü kesin bilgiye dayandır, zanna değil.",
+     "reference": "Kur'an 17:36"
+    },
+    {
+     "no": 4,
+     "right": "Ayıplarını ört.",
+     "reference": "Buhârî 2442; Müslim 2590"
+    },
+    {
+     "no": 5,
+     "right": "İtiraf edene ceza vermeden önce akıl sağlığını sor; itirafı doğrula.",
+     "reference": "Buhârî 6815"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "name": "Tövbe eden günahkâr",
+   "group": "F",
+   "group_name": "İhtiyaç sahipleri, yoksullar, korunmasızlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ümidini kestirme: Allah bütün günahları bağışlar.",
+     "reference": "Kur'an 39:53"
+    },
+    {
+     "no": 2,
+     "right": "Günahlarını ört ve ifşa etme; Allah, ayıpları örtülen kişinin ayıplarını örter.",
+     "reference": "Müslim 2590"
+    },
+    {
+     "no": 3,
+     "right": "Onu ifşa etme ve duyurma; günahları yaymak haksızlıktır.",
+     "reference": "Buhârî 6069"
+    },
+    {
+     "no": 4,
+     "right": "Ayıplarını ört ki Allah da seninkileri örtsün.",
+     "reference": "Buhârî 2442"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "name": "Çalışan",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ücretini teri kurumadan öde.",
+     "reference": "İbn Mâce 2443"
+    },
+    {
+     "no": 2,
+     "right": "Ücreti tam ver; Allah, işi tam alıp ücreti vermeyene karşıdır.",
+     "reference": "Buhârî 2227"
+    },
+    {
+     "no": 3,
+     "right": "Yemeğini ve giyeceğini onunla paylaş.",
+     "reference": "Buhârî 30; Müslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Ona gücünün üstünde iş verme.",
+     "reference": "Buhârî 30; Müslim 1661; Kur'an 2:286"
+    },
+    {
+     "no": 5,
+     "right": "Ağır bir iş verilmişse ona yardım et.",
+     "reference": "Buhârî 30; Müslim 1661"
+    },
+    {
+     "no": 6,
+     "right": "Ona zulmetme.",
+     "reference": "Müslim 2564"
+    },
+    {
+     "no": 7,
+     "right": "Ona yumuşak davran.",
+     "reference": "Buhârî 6038; Müslim 2328"
+    },
+    {
+     "no": 8,
+     "right": "Ona tokat atma, onu dövme; İslam bunu ciddi bir haksızlık sayar.",
+     "reference": "Müslim 1657"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "name": "İşveren",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "İşinde güçlü ve güvenilir ol.",
+     "reference": "Kur'an 28:26"
+    },
+    {
+     "no": 2,
+     "right": "Üzerinde anlaştığın sözleşmeyi yerine getir.",
+     "reference": "Kur'an 5:1"
+    },
+    {
+     "no": 3,
+     "right": "Emanet edilen şeylere dürüstlükle ve güvenilir biçimde davran.",
+     "reference": "Buhârî 33; Kur'an 4:58"
+    },
+    {
+     "no": 4,
+     "right": "Verilen işi iyi yap ve kararlaştırılan şartları yerine getir.",
+     "reference": "Kur'an 5:1"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "name": "Ev işçisi / ev yardımcısı",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onu kendin gibi yedir ve giydir.",
+     "reference": "Buhârî 30; Müslim 1661"
+    },
+    {
+     "no": 2,
+     "right": "Ona gücünün yetmeyeceği işleri verme.",
+     "reference": "Buhârî 30; Müslim 1661"
+    },
+    {
+     "no": 3,
+     "right": "İş ağırsa yardım et.",
+     "reference": "Buhârî 30; Müslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Ona iman kardeşi gibi davran.",
+     "reference": "Buhârî 30"
+    },
+    {
+     "no": 5,
+     "right": "Yemeği o getirdiyse onu sofraya oturt veya ona ondan pay ver.",
+     "reference": "Buhârî 5460; Müslim 1663"
+    },
+    {
+     "no": 6,
+     "right": "Hataları çok kez bağışla.",
+     "reference": "Ebû Dâvûd 5164"
+    },
+    {
+     "no": 7,
+     "right": "Himayendekilere de iyilikle davran.",
+     "reference": "Kur'an 4:36; Kur'an 2:195"
+    },
+    {
+     "no": 8,
+     "right": "Ücretleri tam ve zamanında öde.",
+     "reference": "İbn Mâce 2443; Buhârî 2227"
+    },
+    {
+     "no": 9,
+     "right": "Ona vurma; kefareti bir köleyi azat etmektir.",
+     "reference": "Müslim 1657"
+    },
+    {
+     "no": 10,
+     "right": "Ona iftira etme.",
+     "reference": "Buhârî 6858"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "name": "Hizmetçi / köle",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yediğinden yedir, giydiğin gibi giydir.",
+     "reference": "Buhârî 30; Müslim 1661"
+    },
+    {
+     "no": 2,
+     "right": "Onu gücünün üstünde yükleme.",
+     "reference": "Buhârî 30; Müslim 1661"
+    },
+    {
+     "no": 3,
+     "right": "Ağır iş verildiyse ona yardım et.",
+     "reference": "Buhârî 30; Müslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Ona, emrindeki bir kardeş gibi davran.",
+     "reference": "Buhârî 30"
+    },
+    {
+     "no": 5,
+     "right": "Himayendekilere karşı iyi ol.",
+     "reference": "Kur'an 4:36"
+    },
+    {
+     "no": 6,
+     "right": "İsteyen ve kendisinde hayır olan köleye yazılı hürriyet sözleşmesi (kitabet) ver.",
+     "reference": "Kur'an 24:33"
+    },
+    {
+     "no": 7,
+     "right": "Kitabet verirken ona maldan da ver.",
+     "reference": "Kur'an 24:33"
+    },
+    {
+     "no": 8,
+     "right": "Bir köleye tokat atmanın veya onu dövmenin kefareti olarak onu azat et.",
+     "reference": "Müslim 1657"
+    },
+    {
+     "no": 9,
+     "right": "Ona iftira etme; iftira eden kıyamet gününde kırbaçlanır.",
+     "reference": "Buhârî 6858"
+    },
+    {
+     "no": 10,
+     "right": "Hatalarını çok kez bağışla.",
+     "reference": "Ebû Dâvûd 5164"
+    },
+    {
+     "no": 11,
+     "right": "Zekâtın bir payını köle azadına ayır.",
+     "reference": "Kur'an 9:60"
+    },
+    {
+     "no": 12,
+     "right": "Esirleri azat et.",
+     "reference": "Buhârî 3046"
+    },
+    {
+     "no": 13,
+     "right": "Özgür bir insanı köle diye satma; Allah bunu kınar.",
+     "reference": "Buhârî 2227"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "name": "Şoför (taksi, otobüs)",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yol ücreti anlaşmaları dahil, sözleşmelere saygı göster.",
+     "reference": "Kur'an 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Kiralanan işçiye ücretini tam öde.",
+     "reference": "Buhârî 2227"
+    },
+    {
+     "no": 3,
+     "right": "Teri kurumadan önce öde.",
+     "reference": "İbn Mâce 2443"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "name": "Çiftçi",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onunla yaptığın sözleşmelere saygı göster.",
+     "reference": "Kur'an 5:1"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "name": "Zanaatkâr / işçi",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ücretini tam öde; Allah, işçi tutup işini tam alan ve ücretini vermeyene karşıdır.",
+     "reference": "Buhârî 2227"
+    },
+    {
+     "no": 2,
+     "right": "Onu vakit geçirmeden, teri kurumadan öde.",
+     "reference": "İbn Mâce 2443"
+    },
+    {
+     "no": 3,
+     "right": "Onu gücünün üstünde işle yükleme.",
+     "reference": "Kur'an 2:286"
+    },
+    {
+     "no": 4,
+     "right": "Onun dürüst el emeğine saygı göster: en hayırlı yiyecek, kişinin kendi eliyle kazandığıdır.",
+     "reference": "Buhârî 2072"
+    },
+    {
+     "no": 5,
+     "right": "Onun becerisini ve dürüstlüğünü tanı: kuvvetli ve güvenilir işçi, tutulacak en iyi kişidir.",
+     "reference": "Kur'an 28:26"
+    },
+    {
+     "no": 6,
+     "right": "Uzman bir işçi tut ve işi ona güvenerek ver.",
+     "reference": "Buhârî 2263"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "name": "Satıcı",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onunla yalnızca karşılıklı rızayla ticaret yap, malını haksızca alma.",
+     "reference": "Kur'an 4:29"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "name": "Alıcı",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "İki taraf ayrılana kadar malı tutmasına veya iade etmesine izin ver.",
+     "reference": "Buhârî 2079; Buhârî 2113"
+    },
+    {
+     "no": 2,
+     "right": "Kusurlar ve nitelikler konusunda ona doğru ol; yalan, satışın bereketini giderir.",
+     "reference": "Buhârî 2079"
+    },
+    {
+     "no": 3,
+     "right": "Kusurunu ona söyle; kusurlu malı söylemeden satma.",
+     "reference": "İbn Mâce 2246"
+    },
+    {
+     "no": 4,
+     "right": "Mal hakkında onu aldatma.",
+     "reference": "Müslim 102; Ebû Dâvûd 3452"
+    },
+    {
+     "no": 5,
+     "right": "Malını yalnızca onun rızasıyla yapılan ticaretle al.",
+     "reference": "Kur'an 4:29"
+    },
+    {
+     "no": 6,
+     "right": "Onu faizli işlemlerden koru: ticaret helaldir, faiz haramdır.",
+     "reference": "Kur'an 2:275"
+    },
+    {
+     "no": 7,
+     "right": "Ona dürüst tartı ver; ölçüde hile yapmak kınanmıştır.",
+     "reference": "Kur'an 83:1-3"
+    },
+    {
+     "no": 8,
+     "right": "Alışverişte ona hoşgörülü davran.",
+     "reference": "Buhârî 2076"
+    },
+    {
+     "no": 9,
+     "right": "Satışta kararlaştırılan şartlara uy.",
+     "reference": "Tirmizî 1352"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "name": "İş ortağı",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Seninle onun arasında kararlaştırılan şartlara uy.",
+     "reference": "Tirmizî 1352; Kur'an 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Ona haksızlık etme; ortakların çoğu bunu yapar.",
+     "reference": "Kur'an 38:24"
+    },
+    {
+     "no": 3,
+     "right": "Malını haksızca alma.",
+     "reference": "Kur'an 4:29"
+    },
+    {
+     "no": 4,
+     "right": "Onunla dürüst işlem yap ve aldatmaktan kaçın, çünkü o bir Müslüman kardeşindir.",
+     "reference": "Müslim 102"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "name": "Emanetçi / koruyucu",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onunla kararlaştırılan yükümlülüklere saygı göster.",
+     "reference": "Kur'an 5:1"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "name": "Borç veren / alacaklı",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Borcu belirli bir vadeyle, adil bir kâtiple yaz.",
+     "reference": "Kur'an 2:282"
+    },
+    {
+     "no": 2,
+     "right": "Borca şahit tut ya da kâtip bulunamazsa rehin ver.",
+     "reference": "Kur'an 2:282; Kur'an 2:283"
+    },
+    {
+     "no": 3,
+     "right": "Parasını istediğinde ona adil davran.",
+     "reference": "Buhârî 2306; Buhârî 2390; Müslim 1601"
+    },
+    {
+     "no": 4,
+     "right": "Ödeyebiliyorsan ödemeyi geciktirme; ödeme gücü olanın geciktirmesi zulümdür.",
+     "reference": "Buhârî 2287"
+    },
+    {
+     "no": 5,
+     "right": "Ona güzel ve cömertçe öde; en hayırlılar ödemeyi en güzel yapanlardır.",
+     "reference": "Buhârî 2306; Müslim 1601"
+    },
+    {
+     "no": 6,
+     "right": "Gerektiğinde teminat olarak rehin almasına izin ver.",
+     "reference": "Kur'an 2:283"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "name": "Borç alan",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Darlıktaysa ona süre ver ve onu bağışla.",
+     "reference": "Kur'an 2:280"
+    },
+    {
+     "no": 2,
+     "right": "Borç verdiğin için ondan fazlalık isteme.",
+     "reference": "Kur'an 2:275"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "name": "Kiracı",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onunla yapılan sözleşmenin kararlaştırılan şartlarına uy.",
+     "reference": "Tirmizî 1352; Kur'an 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Ona haksızlık etme, malını haksızca alma.",
+     "reference": "Kur'an 4:29"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "name": "Müteahhit / inşaatçı",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kararlaştırılan ücreti tam öde; Allah, işi tam alıp ücreti vermeyene karşıdır.",
+     "reference": "Buhârî 2227"
+    },
+    {
+     "no": 2,
+     "right": "Onu vakit geçirmeden, teri kurumadan öde.",
+     "reference": "İbn Mâce 2443"
+    },
+    {
+     "no": 3,
+     "right": "Kararlaştırılan sözleşme şartlarına uy; bunlar iki tarafı da bağlar.",
+     "reference": "Tirmizî 1352; Kur'an 5:1"
+    },
+    {
+     "no": 4,
+     "right": "Onu becerisi ve güvenilirliği için tut.",
+     "reference": "Buhârî 2263; Kur'an 28:26"
+    },
+    {
+     "no": 5,
+     "right": "Onun eliyle yaptığı dürüst kazanca saygı göster; o en hayırlı yiyecektir.",
+     "reference": "Buhârî 2072"
+    },
+    {
+     "no": 6,
+     "right": "Ondan haksız yere ödeme alma; onunla karşılıklı rızayla işlem yap.",
+     "reference": "Kur'an 4:29"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "name": "Dükkân müşterisi",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona dürüst ölçü ve tartı ver; eksik verenler kınanmıştır.",
+     "reference": "Kur'an 83:1-3"
+    },
+    {
+     "no": 2,
+     "right": "Satılan malda onu aldatma.",
+     "reference": "Müslim 102; Ebû Dâvûd 3452"
+    },
+    {
+     "no": 3,
+     "right": "Ona kusurları açıkla.",
+     "reference": "İbn Mâce 2246"
+    },
+    {
+     "no": 4,
+     "right": "Sen ve o ayrılana kadar malı tutmasına veya iade etmesine izin ver.",
+     "reference": "Buhârî 2079; Buhârî 2113"
+    },
+    {
+     "no": 5,
+     "right": "Nitelikler ve kusurlar konusunda ona doğru ol; satış ancak iki taraf da doğru olduğunda bereketlidir.",
+     "reference": "Buhârî 2079"
+    },
+    {
+     "no": 6,
+     "right": "Ona hoşgörülü ol.",
+     "reference": "Buhârî 2076"
+    },
+    {
+     "no": 7,
+     "right": "Satış şartlarına uy.",
+     "reference": "Tirmizî 1352; Kur'an 5:1"
+    },
+    {
+     "no": 8,
+     "right": "Parasını yalnızca onun rızasıyla yapılan ticaretle al.",
+     "reference": "Kur'an 4:29"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "name": "Kayıp mal bulan",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bulduğu kayıp koyunu tutmasına izin ver.",
+     "reference": "Buhârî 2436; Müslim 1722a"
+    },
+    {
+     "no": 2,
+     "right": "Bir yıl boyunca sahibi çıkmazsa eşya onun olsun; sonradan sahibi çıkarsa hakkını saklı tut.",
+     "reference": "Müslim 1722a; Müslim 1722b"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "name": "Zekât toplayıcısı",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Toplayıcıya, sekiz sınıftan biri olarak, zekât fonlarından belirlenen payını ver.",
+     "reference": "Kur'an 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Toplayıcı olarak çalışması karşılığında ona zekât fonlarından payını ver.",
+     "reference": "Kur'an 9:60"
+    },
+    {
+     "no": 3,
+     "right": "Hesaplarını adilce incele.",
+     "reference": "Buhârî 1500; Buhârî 6979"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "name": "Vakıf yararlanıcısı",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gelirini vakfı kuranın belirlediği gruplara ver.",
+     "reference": "Buhârî 2737"
+    },
+    {
+     "no": 2,
+     "right": "Vakıf malını satma, hediye etme veya miras bırakma, ki yararlananların faydası kalıcı olsun.",
+     "reference": "Buhârî 2737"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "name": "Mirasçı",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Oğula kızın payının iki katını ver.",
+     "reference": "Kur'an 4:11"
+    },
+    {
+     "no": 2,
+     "right": "Tek kıza yarım ver; iki veya daha fazla kıza paylaşmaları için üçte iki ver.",
+     "reference": "Kur'an 4:11"
+    },
+    {
+     "no": 3,
+     "right": "Ölenin çocuğu varsa anne ve babanın her birine altıda bir ver.",
+     "reference": "Kur'an 4:11"
+    },
+    {
+     "no": 4,
+     "right": "Çocuk ve kardeş yoksa anneye üçte bir; kardeş varsa altıda bir ver.",
+     "reference": "Kur'an 4:11"
+    },
+    {
+     "no": 5,
+     "right": "Kocaya yarım veya dörtte bir ver.",
+     "reference": "Kur'an 4:12"
+    },
+    {
+     "no": 6,
+     "right": "Eşe dörtte bir veya sekizde bir ver.",
+     "reference": "Kur'an 4:12"
+    },
+    {
+     "no": 7,
+     "right": "Kelâlede tek kardeşe altıda bir ver; iki veya daha fazlasına paylaşmaları için üçte bir ver.",
+     "reference": "Kur'an 4:12"
+    },
+    {
+     "no": 8,
+     "right": "Çocuğu ve ana babası olmayan ölenin kız kardeşine yarım ver; iki kız kardeşe üçte iki ver; erkek kardeş, kız kardeşin mirasının tamamını alır.",
+     "reference": "Kur'an 4:176"
+    },
+    {
+     "no": 9,
+     "right": "Önce hak sahibi mirasçılara belirlenmiş payları ver; kalanı en yakın erkek akrabaya ver.",
+     "reference": "Buhârî 6746"
+    },
+    {
+     "no": 10,
+     "right": "Mirasçıya vasiyet yapma, ki mirasçılar belirlenmiş paylarını korusun.",
+     "reference": "Ebû Dâvûd 2870; Tirmizî 2120; İbn Mâce 2713"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "name": "Vasiyet eden",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona üçte bire kadar vasiyet etmesine izin ver; üçte bir de zaten çoktur.",
+     "reference": "Buhârî 2742; Müslim 1628"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "name": "Özgürlük isteyen köle (mükâteb)",
+   "group": "G",
+   "group_name": "Para, iş ve ticaret",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kendisinde hayır gördüğünde onun hürriyetini satın alma sözleşmesini kabul et.",
+     "reference": "Kur'an 24:33"
+    },
+    {
+     "no": 2,
+     "right": "Ödemesine yardım için ona Allah'ın malından ver.",
+     "reference": "Kur'an 24:33"
+    },
+    {
+     "no": 3,
+     "right": "Köle azadı sınıflardan biri olduğu için ona zekâttan pay ver.",
+     "reference": "Kur'an 9:60"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "name": "Yönetici / lider",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Allah'a ve Resulüne ek olarak ona da iyi olan konuda itaat et.",
+     "reference": "Kur'an 4:59"
+    },
+    {
+     "no": 2,
+     "right": "Sevsen de sevmesen de ona itaat et, ama Allah'a isyan konusunda değil.",
+     "reference": "Buhârî 7144"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "name": "Vatandaş / yönetilen kişi",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Emanetleri sahiplerine geri ver.",
+     "reference": "Kur'an 4:58"
+    },
+    {
+     "no": 2,
+     "right": "İnsanlar arasında adaletle hükmet.",
+     "reference": "Kur'an 4:58"
+    },
+    {
+     "no": 3,
+     "right": "Sorumlu olduğun kimselere, onların velisi olarak, onlardan sorumlu olduğunu bilerek özen göster.",
+     "reference": "Buhârî 893; Müslim 1829"
+    },
+    {
+     "no": 4,
+     "right": "Yönettiklerini aldatma; onları dürüstçe yönet.",
+     "reference": "Buhârî 7151"
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "name": "Davacı / dava tarafı",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onun için adaletle yönet.",
+     "reference": "Kur'an 4:58"
+    },
+    {
+     "no": 2,
+     "right": "Nefret veya tercihlerin hükmü etkilemesine izin vermeden ona hükmet.",
+     "reference": "Kur'an 5:8"
+    },
+    {
+     "no": 3,
+     "right": "Söz ustalığı yüzünden başkasının hakkını ona verme.",
+     "reference": "Buhârî 2680"
+    },
+    {
+     "no": 4,
+     "right": "Davasında, akrabalar, zengin ya da yoksul aleyhine de olsa adil şahitlik et.",
+     "reference": "Kur'an 4:135"
+    },
+    {
+     "no": 5,
+     "right": "Hüküm satın alma ve onu satın alınmış bir hükümden koru.",
+     "reference": "Ebû Dâvûd 3580"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "name": "Şahit",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kâtibe veya şahitlere zarar verme.",
+     "reference": "Kur'an 2:282"
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "name": "Asker",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Askerleri Allah'tan korkmaya ve yanlarındaki Müslümanlara iyi davranmaya teşvik et.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 2,
+     "right": "Savaşçının bakmakla yükümlü olduğu kişileri iyi gözet, ki ailesine bakılsın.",
+     "reference": "Buhârî 2843"
+    },
+    {
+     "no": 3,
+     "right": "Kuşatılan düşman Allah'ın hükmünü isterse bunu vaat etme; kendi görüşünle karar ver.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Askerleri savunma için hazırla ve güçlendir; onlara imkân ve eğitim ver.",
+     "reference": "Kur'an 8:60"
+    },
+    {
+     "no": 5,
+     "right": "Düşman barışa meylederse barışı kabul et; askerleri gereksiz savaştan koru.",
+     "reference": "Kur'an 8:61"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "name": "Düşman savaşçı",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yalnızca sizinle savaşanlarla savaş ve sınırı aşma.",
+     "reference": "Kur'an 2:190"
+    },
+    {
+     "no": 2,
+     "right": "Düşmana karşı hainlik etme, verdiğin sözü bozma.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 3,
+     "right": "Düşman ölülerinin cesetlerine müsle yapma.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Ganimetten çalma; yalnızca hakkın olanı al.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 5,
+     "right": "Onların çocuklarını öldürme.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "İnsanları ateşle yakarak idam etme; ateşle azap yalnızca Allah'a aittir.",
+     "reference": "Buhârî 3016; Buhârî 3017"
+    },
+    {
+     "no": 7,
+     "right": "Düşman barışa meylederse barışı kabul et.",
+     "reference": "Kur'an 8:61"
+    },
+    {
+     "no": 8,
+     "right": "İnanç yüzünden sizinle savaşmayanlara iyilik ve adaletle davran.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 9,
+     "right": "Sana barış sunan veya selam veren kişiye, dünyalık kazanç için, \"mümin değilsin\" deme; önce doğrula.",
+     "reference": "Kur'an 4:94"
+    },
+    {
+     "no": 10,
+     "right": "Kuşatılan ve eman isteyen düşmana komutanın tutabileceği bir söz ver ve onu yerine getir.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 11,
+     "right": "Meyveli ağaçları kesme, meskûn yerleri yıkma.",
+     "reference": "Muvatta (Mâlik) 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "name": "Savaş esiri",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kendi ihtiyacın olsa bile esirleri doyur; bu, erdem olarak övülmüştür.",
+     "reference": "Kur'an 76:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Savaş bitince esirleri lütfen veya fidye karşılığı serbest bırak.",
+     "reference": "Kur'an 47:4"
+    },
+    {
+     "no": 3,
+     "right": "Esiri serbest bırak, açı doyur, hastayı ziyaret et.",
+     "reference": "Buhârî 3046"
+    },
+    {
+     "no": 4,
+     "right": "Esirleri ateşle yakarak cezalandırma.",
+     "reference": "Buhârî 3016; Buhârî 3017"
+    },
+    {
+     "no": 5,
+     "right": "Savaşta kadınları ve çocukları öldürme.",
+     "reference": "Buhârî 3014; Buhârî 3015"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "name": "Savaşmayanlar (kadınlar, çocuklar, yaşlılar)",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yalnızca sizinle savaşanlarla savaş; haddi aşma.",
+     "reference": "Kur'an 2:190"
+    },
+    {
+     "no": 2,
+     "right": "Kadınları ve çocukları öldürme.",
+     "reference": "Buhârî 3014"
+    },
+    {
+     "no": 3,
+     "right": "Kadınları ve çocukları öldürme.",
+     "reference": "Buhârî 3015"
+    },
+    {
+     "no": 4,
+     "right": "Çocukları öldürme.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 5,
+     "right": "Müsle yapma.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Onlara hainlik etme.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 7,
+     "right": "Yaşlı, güçsüz kişiyi öldürme.",
+     "reference": "Muvatta (Mâlik) 21.3.10"
+    },
+    {
+     "no": 8,
+     "right": "Meyve ağaçlarını kesme, meskûn yerleri yıkma; bu, sivillerin geçimini korur.",
+     "reference": "Muvatta (Mâlik) 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "name": "Rahip / diğer inançların ibadet edeni",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Manastırları, kiliseleri, havraları ve içinde Allah'ın adının anıldığı mescitleri koru; Allah bazı insanları bazılarıyla savar.",
+     "reference": "Kur'an 22:40"
+    },
+    {
+     "no": 2,
+     "right": "Başkalarıyla inançları konusunda en güzel şekil dışında tartışma.",
+     "reference": "Kur'an 29:46"
+    },
+    {
+     "no": 3,
+     "right": "Hiç kimseyi dinde zorlama.",
+     "reference": "Kur'an 2:256"
+    },
+    {
+     "no": 4,
+     "right": "Başka inançlardan savaşmayanlara iyilik ve adaletle davran.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Hainlik etme.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Müsle yapma.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 7,
+     "right": "Savaşta rahipleri ve inzivada ibadete kendini adayanları kendi hallerine bırak.",
+     "reference": "Muvatta (Mâlik) 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "name": "Gayrimüslim vatandaş (zimmî)",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Onları dinde zorlama.",
+     "reference": "Kur'an 2:256"
+    },
+    {
+     "no": 2,
+     "right": "Ahit sahibine haksızlık etme, gücünün üstünde yük yükleme, malını rızası olmadan alma.",
+     "reference": "Ebû Dâvûd 3052"
+    },
+    {
+     "no": 3,
+     "right": "Anlaşmalarına saygı göster.",
+     "reference": "Buhârî 3052"
+    },
+    {
+     "no": 4,
+     "right": "Onları savun.",
+     "reference": "Buhârî 3052"
+    },
+    {
+     "no": 5,
+     "right": "Onlara güçlerinin üstünde vergi yükleme.",
+     "reference": "Buhârî 3052"
+    },
+    {
+     "no": 6,
+     "right": "Onlara iyilik ve adaletle davran.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 7,
+     "right": "Antlaşmalı bir kişiyi öldürme; öldüren cennetin kokusunu alamaz.",
+     "reference": "Buhârî 3166"
+    },
+    {
+     "no": 8,
+     "right": "Allah'ın koruduğu yerlerden olan ibadet yerlerini koru.",
+     "reference": "Kur'an 22:40"
+    },
+    {
+     "no": 9,
+     "right": "Verilen sözlere ve ahitlere saygı göster.",
+     "reference": "Buhârî 3174"
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "name": "Antlaşmalı (muâhid)",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Müslümanlarla antlaşması olan bir kişiyi öldürme; öldüren, kırk yıllık mesafeden duyulan cennet kokusunu alamaz.",
+     "reference": "Buhârî 3166"
+    },
+    {
+     "no": 2,
+     "right": "İnanç yüzünden sizinle savaşmayanlara iyilik ve adaletle davran.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 3,
+     "right": "İhanet etme, sözünü bozma.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Antlaşma haklarını kısıtlama veya rızasız alma.",
+     "reference": "Ebû Dâvûd 3052"
+    },
+    {
+     "no": 5,
+     "right": "Ahde saygı göster.",
+     "reference": "Buhârî 3174; Buhârî 3052"
+    },
+    {
+     "no": 6,
+     "right": "Karşı taraf barışa meylederse barışı kabul et.",
+     "reference": "Kur'an 8:61"
+    },
+    {
+     "no": 7,
+     "right": "Ateşkes sırasında karşı tarafa bile verilen sözlere saygı göster.",
+     "reference": "Buhârî 3174"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "name": "Güvence verilmiş ziyaretçi (müste'min)",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Karşı taraftan eman isteyen kişiye eman ver ki Allah'ın sözünü dinlesin, sonra onu güvende olacağı yere ulaştır.",
+     "reference": "Kur'an 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Eman sözüne ihanet etme.",
+     "reference": "Müslim 1731"
+    },
+    {
+     "no": 3,
+     "right": "Ahit altındaki kişiyi öldürme; öldüren cennetin kokusunu alamaz.",
+     "reference": "Buhârî 3166"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "name": "Ehl-i Kitap",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Haksızlık yapanlar dışında, onlarla ancak en güzel şekilde tartış.",
+     "reference": "Kur'an 29:46"
+    },
+    {
+     "no": 2,
+     "right": "Onların yemeğini sana helal say, senin helal yemeğini de onların yemesine izin ver.",
+     "reference": "Kur'an 5:5"
+    },
+    {
+     "no": 3,
+     "right": "Onların iffetli kadınlarıyla evlenirsen mehri öde.",
+     "reference": "Kur'an 5:5"
+    },
+    {
+     "no": 4,
+     "right": "Seninle din yüzünden savaşmadıkça onlara iyilik ve adaletle davran.",
+     "reference": "Kur'an 60:8"
+    },
+    {
+     "no": 5,
+     "right": "İbadet yerlerini koru.",
+     "reference": "Kur'an 22:40"
+    },
+    {
+     "no": 6,
+     "right": "Onları dinde zorlama.",
+     "reference": "Kur'an 2:256"
+    },
+    {
+     "no": 7,
+     "right": "Ahit altında onlara haksızlık etme.",
+     "reference": "Ebû Dâvûd 3052"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "name": "Casus veya muhbir",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Zandan sakın ve birbirinizin gizli hallerini araştırmayın.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Zandan sakın, kusur arama, casusluk yapma.",
+     "reference": "Buhârî 6064"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "name": "Münafık",
+   "group": "H",
+   "group_name": "Hukuk, yönetim ve savaş",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yeminini yalan da olsa, vahiy açıklayana kadar münafığa dışarıdan söylediğine göre muamele et.",
+     "reference": "Buhârî 4900; Müslim 2772"
+    },
+    {
+     "no": 2,
+     "right": "Münafığı öldürtme, ki insanlar \"Muhammed ashabını öldürüyor\" demesin.",
+     "reference": "Buhârî 4905"
+    },
+    {
+     "no": 3,
+     "right": "Selam veren kişiye \"mümin değilsin\" deme; önce doğrula.",
+     "reference": "Kur'an 4:94"
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "name": "Öğretmen",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Allah'ın derecelerini yükselttiği, ilim verilmiş kimselere saygı göster.",
+     "reference": "Kur'an 58:11"
+    },
+    {
+     "no": 2,
+     "right": "Ehli, huzur, rahmet ve cennete giden kolay bir yol ile ödüllendirilen ilim halkasına saygı göster.",
+     "reference": "Müslim 2699a"
+    },
+    {
+     "no": 3,
+     "right": "Öğrenci olarak Allah'tan ilmini artırmasını iste.",
+     "reference": "Kur'an 20:114"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "name": "Öğrenci",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sorarsa, sana verilen hidayetten öğrenciye öğret.",
+     "reference": "Kur'an 18:66"
+    },
+    {
+     "no": 2,
+     "right": "Önce sabır şartı koysan bile, konuları öğrenciye zamanında açıkla.",
+     "reference": "Kur'an 18:67-70"
+    },
+    {
+     "no": 3,
+     "right": "Kolaylıkla ve müjdeyle öğret; öğrenenleri kaçırma.",
+     "reference": "Buhârî 69"
+    },
+    {
+     "no": 4,
+     "right": "İsteyen öğrenci için ilmi yaz.",
+     "reference": "Buhârî 112"
+    },
+    {
+     "no": 5,
+     "right": "Öğrencinin hatasını azarlamadan, dövmeden ve sövmeden nazikçe düzelt.",
+     "reference": "Müslim 537a"
+    },
+    {
+     "no": 6,
+     "right": "Öğrenciler soru sorduğunda cevap ver.",
+     "reference": "Müslim 537a"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "name": "Doktor / hemşire",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Doktorun çalışmasına saygı göster; çünkü Allah her hastalığa bir tedavi yaratmıştır ve doktorun çalışması teşvik edilmiştir.",
+     "reference": "Buhârî 5678"
+    },
+    {
+     "no": 2,
+     "right": "Sadece hekimlikle tanınmadan tıp yapan kimseyi, tanınmış doktoru değil, sorumlu tut.",
+     "reference": "Ebû Dâvûd 4586"
+    },
+    {
+     "no": 3,
+     "right": "Doktora veya hemşireye saygı göster ve onlara zarar verme; çünkü bir Müslümanın kanı, malı ve namusu dokunulmazdır.",
+     "reference": "Müslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "name": "Hasta",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hastanın tedavi aramasına izin ver; çünkü her hastalığın bir tedavisi vardır.",
+     "reference": "Buhârî 5678"
+    },
+    {
+     "no": 2,
+     "right": "Hastanın tedavi aramasına izin ver; Allah ihtiyarlık dışında hiçbir hastalığı devasız yaratmamıştır.",
+     "reference": "Ebû Dâvûd 3855"
+    },
+    {
+     "no": 3,
+     "right": "Hastayı ziyaret et; bu, bir Müslümanın diğerinde beş hakkından biridir.",
+     "reference": "Buhârî 1240"
+    },
+    {
+     "no": 4,
+     "right": "Hastayı ziyaret et.",
+     "reference": "Buhârî 5649"
+    },
+    {
+     "no": 5,
+     "right": "Ziyarette hastanın üzerine elini koy ve rivayet edilen duayı oku.",
+     "reference": "Müslim 2191"
+    },
+    {
+     "no": 6,
+     "right": "Hastanın, hekimlikle tanınmayan biri tarafından tedavi edilmesine izin verme.",
+     "reference": "Ebû Dâvûd 4586"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "name": "Eczacı",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Eczacının işini meşru bir hizmet olarak tanı; çünkü her hastalık için yaratılmış bir tedavi vardır.",
+     "reference": "Buhârî 5678"
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "name": "Yazar / kâtip",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kâtibe veya şahitlere zarar verme.",
+     "reference": "Kur'an 2:282"
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "name": "Gazeteci / medya mensubu",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gazetecinin dokunulmaz olan kanına, malına ve namusuna saygı göster.",
+     "reference": "Müslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "name": "Sosyal medya kullanıcısı",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ona casusluk etme, gıybetini yapma; gıybet, ölü kardeşin etini yemeye benzetilmiştir.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Haberi paylaşmadan önce doğrula.",
+     "reference": "Kur'an 49:6"
+    },
+    {
+     "no": 3,
+     "right": "Onun hakkında hayır söyle ya da sus.",
+     "reference": "Buhârî 6018; Buhârî 6475"
+    },
+    {
+     "no": 4,
+     "right": "Zandan sakın; kusurlarını araştırma, ona casusluk etme.",
+     "reference": "Buhârî 6064"
+    },
+    {
+     "no": 5,
+     "right": "Gıybetini yapma, kusurlarını arama.",
+     "reference": "Ebû Dâvûd 4880"
+    },
+    {
+     "no": 6,
+     "right": "Dokunulmaz olan kanını, malını ve namusunu çiğneme.",
+     "reference": "Müslim 2564a"
+    },
+    {
+     "no": 7,
+     "right": "Ona dilinle ve eliyle zarar verme.",
+     "reference": "Buhârî 10"
+    },
+    {
+     "no": 8,
+     "right": "Duyduğunun hepsini anlatma.",
+     "reference": "Müslim 5"
+    },
+    {
+     "no": 9,
+     "right": "Ona küçük bir yalan bile söyleme.",
+     "reference": "Ebû Dâvûd 4991"
+    },
+    {
+     "no": 10,
+     "right": "Gerçek bir kusur olsa bile, hoşlanmayacağı şekilde yokluğunda onu anma.",
+     "reference": "Müslim 2589"
+    },
+    {
+     "no": 11,
+     "right": "Ciddi biçimde uyarılan söz taşımacılığı (nemime) yapma.",
+     "reference": "Müslim 105"
+    },
+    {
+     "no": 12,
+     "right": "Mağdurun hakkını aramasına izin ver ve yardım edebilecek birine yalnızca gerekeni açıkla.",
+     "reference": "Buhârî 5364"
+    },
+    {
+     "no": 13,
+     "right": "Namusu veya başka konuda ona yapılan haksızlığı gider ve ondan helallik dile.",
+     "reference": "Buhârî 2449"
+    },
+    {
+     "no": 14,
+     "right": "Ona yapılan haksızlıkları yalnızca ibadetle silinir sanma; onları düzelt.",
+     "reference": "Müslim 2581"
+    },
+    {
+     "no": 15,
+     "right": "Onunla tartışmalarda öfkene kapılma.",
+     "reference": "Buhârî 6116"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "name": "Çevrim içi yabancı",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hiç tanımadığın biri hakkında bile zandan, casusluktan ve gıybetten kaçın.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Haberi harekete geçmeden veya yaymadan önce doğrula.",
+     "reference": "Kur'an 49:6"
+    },
+    {
+     "no": 3,
+     "right": "Onun hakkında hayır söyle ya da sus.",
+     "reference": "Buhârî 6018; Buhârî 6475"
+    },
+    {
+     "no": 4,
+     "right": "Kusurlarını araştırma.",
+     "reference": "Buhârî 6064; Ebû Dâvûd 4880"
+    },
+    {
+     "no": 5,
+     "right": "Dokunulmaz olan kanını, malını ve namusunu çiğneme.",
+     "reference": "Müslim 2564a"
+    },
+    {
+     "no": 6,
+     "right": "Ona dilinle ve eliyle zarar verme.",
+     "reference": "Buhârî 10"
+    },
+    {
+     "no": 7,
+     "right": "Duyduğunun hepsini yayma.",
+     "reference": "Müslim 5"
+    },
+    {
+     "no": 8,
+     "right": "Ona küçük bir yalan bile söyleme.",
+     "reference": "Ebû Dâvûd 4991"
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "name": "Hatip / imam",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "İmamların hidayete ermesi için dua et; çünkü imam sorumludur.",
+     "reference": "Ebû Dâvûd 517"
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "name": "Müezzin",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Müezzine güven ve Allah'tan müezzinleri bağışlamasını iste.",
+     "reference": "Ebû Dâvûd 517"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "name": "Cami ziyaretçisi",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hata ederse ziyaretçiye nazikçe öğret; mescitler zikir, namaz ve Kur'an içindir.",
+     "reference": "Müslim 285"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "name": "Hacı",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hacıyı mukaddes Beyt'te güvende tut; oraya giren güvende olur.",
+     "reference": "Kur'an 3:97"
+    },
+    {
+     "no": 2,
+     "right": "Haccı müstehcen söz, günah ve kavgadan uzak kalsın diye hacıyı tahrik etme, onunla tartışma.",
+     "reference": "Kur'an 2:197"
+    },
+    {
+     "no": 3,
+     "right": "Müstehcenlik ve günah olmadan, ihlasla hac yapan hacıya saygı göster; çünkü o, yeni doğmuş çocuk gibi günahsız döner.",
+     "reference": "Buhârî 1521"
+    },
+    {
+     "no": 4,
+     "right": "Hacıyı engelleme ve cesaretini kırma; çünkü kabul olunmuş haccın karşılığı cennetten başkası değildir.",
+     "reference": "Buhârî 1773"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "name": "Nasihat eden",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Nasihat edenin samimi öğüdünü kabul et; çünkü din samimi öğüttür.",
+     "reference": "Müslim 55"
+    },
+    {
+     "no": 2,
+     "right": "Nasihat edenin selamını al.",
+     "reference": "Buhârî 1240"
+    },
+    {
+     "no": 3,
+     "right": "Nasihat eden hastalandığında onu ziyaret et.",
+     "reference": "Buhârî 1240"
+    },
+    {
+     "no": 4,
+     "right": "Nasihat edenin cenazesine katıl.",
+     "reference": "Buhârî 1240"
+    },
+    {
+     "no": 5,
+     "right": "Nasihat edenin davetlerine icabet et.",
+     "reference": "Buhârî 1240"
+    },
+    {
+     "no": 6,
+     "right": "Nasihat eden hapşırdığında ona dua et.",
+     "reference": "Buhârî 1240"
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "name": "İyilik eden (muhsin)",
+   "group": "I",
+   "group_name": "Eğitim, sağlık, medya",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "İyilik yapanları kınama veya onlardan şikâyet etme.",
+     "reference": "Kur'an 9:91"
+    },
+    {
+     "no": 2,
+     "right": "İyiliğe iyilikle karşılık ver; çünkü iyiliğin karşılığı iyiliktir.",
+     "reference": "Kur'an 55:60"
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "name": "Deve / at / eşek (binek hayvanları)",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bu dilsiz hayvanlar konusunda Allah'tan kork ve uygun olduklarında onlara bin.",
+     "reference": "Ebû Dâvûd 2548"
+    },
+    {
+     "no": 2,
+     "right": "Onları iyi besle.",
+     "reference": "Ebû Dâvûd 2548"
+    },
+    {
+     "no": 3,
+     "right": "Her canlıya iyilik et, örneğin susuz olana su ver.",
+     "reference": "Ebû Dâvûd 2550"
+    },
+    {
+     "no": 4,
+     "right": "Hayvanları spor için hedef olarak kullanma.",
+     "reference": "Müslim 1957"
+    },
+    {
+     "no": 5,
+     "right": "Bağlı bir hayvana ateş etme ya da ona zalimce davranma; bunu yapan lanetlenmiştir.",
+     "reference": "Müslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "name": "Sığır, koyun, keçi (çiftlik hayvanları)",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sütüyle size saf bir içecek veren hayvanlara özen göster.",
+     "reference": "Kur'an 16:66"
+    },
+    {
+     "no": 2,
+     "right": "Hayvanı yemsiz ve susuz kapatma; kişi bunun için cezalandırılır.",
+     "reference": "Buhârî 2365"
+    },
+    {
+     "no": 3,
+     "right": "Su vermek dahil, her canlıya iyi davran.",
+     "reference": "Ebû Dâvûd 2550"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "name": "Kesilecek hayvanlar",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Her işte ihsan üzere ol; kesim yaparken de iyi yap.",
+     "reference": "Müslim 1955"
+    },
+    {
+     "no": 2,
+     "right": "Bıçağı iyice bile ki hayvan rahat ölsün.",
+     "reference": "Müslim 1955"
+    },
+    {
+     "no": 3,
+     "right": "Canlıları hedef olarak kullanma veya onları eğlence için köşeye sıkıştırma.",
+     "reference": "Müslim 1957"
+    },
+    {
+     "no": 4,
+     "right": "Canlıları hedef olarak kullanma; bunu yapan lanetlenmiştir.",
+     "reference": "Müslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "name": "Köpek",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Susuz bir köpeğe iyilik et ve ona su ver; bir adam bunun için bağışlanmıştır.",
+     "reference": "Buhârî 2363"
+    },
+    {
+     "no": 2,
+     "right": "Susuz köpeğe su ver.",
+     "reference": "Buhârî 3467"
+    },
+    {
+     "no": 3,
+     "right": "Susuz köpeğe su ver.",
+     "reference": "Müslim 2245a"
+    },
+    {
+     "no": 4,
+     "right": "Her canlıya iyi davran; bunun karşılığı vardır.",
+     "reference": "Buhârî 2363"
+    },
+    {
+     "no": 5,
+     "right": "Tavuğu veya hayvanı hedef olarak kullanma.",
+     "reference": "Müslim 1957; Müslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "name": "Kedi",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kediyi bağlayıp ne yedirme ne de kendi yiyecek bulmasına izin verme.",
+     "reference": "Buhârî 3318"
+    },
+    {
+     "no": 2,
+     "right": "Kediyi aç bırakma, suyunu esirgeme.",
+     "reference": "Buhârî 2365"
+    },
+    {
+     "no": 3,
+     "right": "Her canlıya iyi davran; bunun karşılığı vardır.",
+     "reference": "Buhârî 2363"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "name": "Kuşlar",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yavrularını alarak anne kuşu üzme.",
+     "reference": "Ebû Dâvûd 5268"
+    },
+    {
+     "no": 2,
+     "right": "Yavruları anne kuşa geri ver.",
+     "reference": "Ebû Dâvûd 5268"
+    },
+    {
+     "no": 3,
+     "right": "Kuşları ok atma hedefi olarak kullanma.",
+     "reference": "Müslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "name": "Karıncalar ve böcekler",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Karınca yuvasını yakma.",
+     "reference": "Müslim 2241"
+    },
+    {
+     "no": 2,
+     "right": "Karıncaları ateşle cezalandırma; bu yalnızca ateşin Rabbine aittir.",
+     "reference": "Ebû Dâvûd 5268"
+    },
+    {
+     "no": 3,
+     "right": "Karıncalara zarar vermekten kaçın.",
+     "reference": "Kur'an 27:18"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "name": "Balıklar ve deniz canlıları",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Canlıları hedef edinme.",
+     "reference": "Müslim 1957"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "name": "Yabani hayvanlar",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "İhramlıyken kara avı avlama veya öldürme.",
+     "reference": "Kur'an 5:95"
+    },
+    {
+     "no": 2,
+     "right": "İhramlıyken avı kasten öldürürsen tazminat öde.",
+     "reference": "Kur'an 5:95"
+    },
+    {
+     "no": 3,
+     "right": "Hac sırasında kara avı avlama.",
+     "reference": "Kur'an 5:96"
+    },
+    {
+     "no": 4,
+     "right": "Mekke haremindeki avı kovalama.",
+     "reference": "Buhârî 1587; Buhârî 1834"
+    },
+    {
+     "no": 5,
+     "right": "Mekke haremindeki dikenli çalıları ve bitkileri kesme.",
+     "reference": "Buhârî 1587; Buhârî 1834"
+    },
+    {
+     "no": 6,
+     "right": "Canlı bir hayvanı eğlence için hedef olarak kullanma.",
+     "reference": "Buhârî 5515; Müslim 1958"
+    },
+    {
+     "no": 7,
+     "right": "Canlı hayvana müsle yapma.",
+     "reference": "Buhârî 5515"
+    },
+    {
+     "no": 8,
+     "right": "Karınca yuvasını yakma; ateşle azap yalnızca ateşin Rabbine aittir.",
+     "reference": "Ebû Dâvûd 5268; Buhârî 3019"
+    },
+    {
+     "no": 9,
+     "right": "Üzgün anne kuştan alınan yavruları geri ver.",
+     "reference": "Ebû Dâvûd 5268"
+    },
+    {
+     "no": 10,
+     "right": "Öldürmek helal olduğunda bunu en güzel şekilde yap ve hayvanı acı çektirmekten koru.",
+     "reference": "Müslim 1955"
+    },
+    {
+     "no": 11,
+     "right": "Hayvanlara haksızlık etme; hakları kıyamet gününde kendilerine verilecektir.",
+     "reference": "Müslim 2582"
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "name": "Dövüştürülen hayvanlar",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hayvanların yüzüne vurma.",
+     "reference": "Müslim 2116"
+    },
+    {
+     "no": 2,
+     "right": "Hayvanların yüzünü dağlama.",
+     "reference": "Müslim 2116"
+    },
+    {
+     "no": 3,
+     "right": "Canlı bir hayvanı atış hedefi olarak kullanma.",
+     "reference": "Buhârî 5515; Müslim 1958"
+    },
+    {
+     "no": 4,
+     "right": "Canlı hayvana müsle yapma.",
+     "reference": "Buhârî 5515"
+    },
+    {
+     "no": 5,
+     "right": "Hayvanı yakarak cezalandırma.",
+     "reference": "Ebû Dâvûd 5268"
+    },
+    {
+     "no": 6,
+     "right": "Kesim sırasında bile hayvanın acısını en aza indir.",
+     "reference": "Müslim 1955"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "name": "Genel olarak hayvanlar (tüm canlılar)",
+   "group": "J",
+   "group_name": "Hayvanlar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Her canlıya, örneğin su vererek, iyilik et; bunun karşılığı vardır.",
+     "reference": "Buhârî 2363; Müslim 2244"
+    },
+    {
+     "no": 2,
+     "right": "Hayvanı yedirmeden veya yemesine izin vermeden hapsetme.",
+     "reference": "Buhârî 3318; Müslim 2242"
+    },
+    {
+     "no": 3,
+     "right": "Her işte, kesim dahil, ihsan üzere ol; bıçağı bile ve hayvanı rahat ettir.",
+     "reference": "Müslim 1955"
+    },
+    {
+     "no": 4,
+     "right": "Canlı bir hayvanı hedef olarak kullanma.",
+     "reference": "Buhârî 5515; Müslim 1958"
+    },
+    {
+     "no": 5,
+     "right": "Hayvanlara müsle yapma.",
+     "reference": "Buhârî 5515"
+    },
+    {
+     "no": 6,
+     "right": "Hayvanları yakma.",
+     "reference": "Ebû Dâvûd 5268"
+    },
+    {
+     "no": 7,
+     "right": "Hayvanın yüzüne vurma.",
+     "reference": "Müslim 2116"
+    },
+    {
+     "no": 8,
+     "right": "Hayvanın yüzünü dağlama.",
+     "reference": "Müslim 2116"
+    },
+    {
+     "no": 9,
+     "right": "Üzgün annesinden alınan yavruları geri ver.",
+     "reference": "Ebû Dâvûd 5268"
+    },
+    {
+     "no": 10,
+     "right": "Hayvanlara haksızlık etme; hakları kıyamet gününde aralarında görülecektir.",
+     "reference": "Müslim 2582"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "name": "Yeryüzü",
+   "group": "K",
+   "group_name": "Çevre ve eşyalar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Düzene konulduktan sonra yeryüzünde bozgunculuk yapma.",
+     "reference": "Kur'an 7:56"
+    },
+    {
+     "no": 2,
+     "right": "Fesat yaymaya veya ekini ve hayvanları yok etmeye çalışma; Allah fesadı sevmez.",
+     "reference": "Kur'an 2:205"
+    },
+    {
+     "no": 3,
+     "right": "Karada ve denizde bozgunculuğa yol açan işler yapma.",
+     "reference": "Kur'an 30:41"
+    },
+    {
+     "no": 4,
+     "right": "Kaynakları israf etme.",
+     "reference": "Kur'an 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Ağaç veya ekin dik; bu, devam eden bir sadakadır.",
+     "reference": "Müslim 1552; Buhârî 2320"
+    },
+    {
+     "no": 6,
+     "right": "Kıyamet kopmak üzere olsa ve elinde bir fidan varsa onu dik.",
+     "reference": "Ahmed 12902"
+    },
+    {
+     "no": 7,
+     "right": "Yolları veya gölgeliklerdeki dinlenme yerlerini kirletme.",
+     "reference": "Müslim 269"
+    },
+    {
+     "no": 8,
+     "right": "Yollardan zararlı şeyleri kaldır.",
+     "reference": "Müslim 2618; Müslim 553"
+    },
+    {
+     "no": 9,
+     "right": "Yaratılışın dengesini koru ve onu bozma.",
+     "reference": "Kur'an 55:7-9"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "name": "Ağaçlar ve bitkiler",
+   "group": "K",
+   "group_name": "Çevre ve eşyalar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ağaç dik veya tohum ek; bundan bir insanın, kuşun ya da hayvanın yediği her şey sadakadır.",
+     "reference": "Buhârî 2320"
+    },
+    {
+     "no": 2,
+     "right": "Kıyamet kopmak üzere olsa bile bir fidan dik.",
+     "reference": "Ahmed 12902"
+    },
+    {
+     "no": 3,
+     "right": "Ekini yok etme; Allah fesat yaymayı sevmez.",
+     "reference": "Kur'an 2:205"
+    },
+    {
+     "no": 4,
+     "right": "Mekke haremindeki dikenli çalıları veya bitkileri kesme.",
+     "reference": "Buhârî 1587; Buhârî 1834"
+    },
+    {
+     "no": 5,
+     "right": "Medine haremindeki ağaçları kesme.",
+     "reference": "Buhârî 1867"
+    },
+    {
+     "no": 6,
+     "right": "Yeryüzünde bozgunculuk yapma.",
+     "reference": "Kur'an 7:56"
+    },
+    {
+     "no": 7,
+     "right": "Kaynakları israf etme.",
+     "reference": "Kur'an 7:31"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "name": "Su (nehirler, kuyular)",
+   "group": "K",
+   "group_name": "Çevre ve eşyalar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Meraları, suyu ve ateşi Müslümanlarla paylaş.",
+     "reference": "Ebû Dâvûd 3477"
+    },
+    {
+     "no": 2,
+     "right": "Başkalarının hayvanlarını otlatmasını engelleyen fazla suyu esirgeme.",
+     "reference": "Buhârî 2353"
+    },
+    {
+     "no": 3,
+     "right": "Susuz bir canlıya su ver; bunun karşılığı vardır.",
+     "reference": "Buhârî 2363; Müslim 2244"
+    },
+    {
+     "no": 4,
+     "right": "Yiyin için ama israf etmeyin.",
+     "reference": "Kur'an 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Durgun suya idrar yapıp sonra onda yıkanma.",
+     "reference": "Buhârî 239"
+    },
+    {
+     "no": 6,
+     "right": "Yollarda veya gölgelikli dinlenme yerlerinde def-i hacet yapma.",
+     "reference": "Müslim 269"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "name": "Hava ve kirlilik",
+   "group": "K",
+   "group_name": "Çevre ve eşyalar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yeryüzünde bozgunculuk yapma.",
+     "reference": "Kur'an 7:56"
+    },
+    {
+     "no": 2,
+     "right": "İnsanların kullandığı yolları veya gölgeleri kirletme.",
+     "reference": "Müslim 269"
+    },
+    {
+     "no": 3,
+     "right": "Müslümanların yolundan zararlı şeyleri kaldır.",
+     "reference": "Müslim 2618"
+    },
+    {
+     "no": 4,
+     "right": "Kaynakları israf etme.",
+     "reference": "Kur'an 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Kardeşine silah doğrultma.",
+     "reference": "Müslim 2617"
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "name": "Yollar",
+   "group": "K",
+   "group_name": "Çevre ve eşyalar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yollarda oturuyorsan yolun hakkını ver.",
+     "reference": "Buhârî 2465"
+    },
+    {
+     "no": 2,
+     "right": "Yolda gözünü haramdan sakın.",
+     "reference": "Buhârî 2465"
+    },
+    {
+     "no": 3,
+     "right": "Yolda başkalarına zarar verme.",
+     "reference": "Buhârî 2465"
+    },
+    {
+     "no": 4,
+     "right": "Yolda selamı al.",
+     "reference": "Buhârî 2465"
+    },
+    {
+     "no": 5,
+     "right": "Yolda iyiliği emret, kötülüğü yasakla.",
+     "reference": "Buhârî 2465"
+    },
+    {
+     "no": 6,
+     "right": "Yoldan rahatsız edici şeyleri kaldır.",
+     "reference": "Müslim 2618; Müslim 553"
+    },
+    {
+     "no": 7,
+     "right": "Geçit yollarında veya insanların dinlendiği gölgede def-i hacet yapma.",
+     "reference": "Müslim 269"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "name": "Kamusal alanlar ve parklar",
+   "group": "K",
+   "group_name": "Çevre ve eşyalar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Müslümanların yollarından rahatsız edici şeyleri kaldır.",
+     "reference": "Müslim 2618"
+    },
+    {
+     "no": 2,
+     "right": "Yoldan zararı kaldır.",
+     "reference": "Müslim 553"
+    },
+    {
+     "no": 3,
+     "right": "Umumi yollarda veya gölgede def-i hacet yapma.",
+     "reference": "Müslim 269"
+    },
+    {
+     "no": 4,
+     "right": "Umumi yerlerde başkalarına zarar verme.",
+     "reference": "Buhârî 2465"
+    },
+    {
+     "no": 5,
+     "right": "Bozgunculuk yapma.",
+     "reference": "Kur'an 7:56"
+    },
+    {
+     "no": 6,
+     "right": "İsraf etme.",
+     "reference": "Kur'an 7:31"
+    },
+    {
+     "no": 7,
+     "right": "Fesat yaymak için ekini veya hayvanları yok etme.",
+     "reference": "Kur'an 2:205"
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "name": "Cami (bina)",
+   "group": "K",
+   "group_name": "Çevre ve eşyalar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Mescitlerde Allah'tan başkasına dua etme; onlar O'na aittir.",
+     "reference": "Kur'an 72:18"
+    },
+    {
+     "no": 2,
+     "right": "Mescitleri yalnızca Allah'a ve ahiret gününe inanan müminler imar etsin.",
+     "reference": "Kur'an 9:18"
+    },
+    {
+     "no": 3,
+     "right": "Mescide tükürme; bu günahtır, kefareti onu gömmektir.",
+     "reference": "Buhârî 415; Müslim 553"
+    },
+    {
+     "no": 4,
+     "right": "Mescitleri idrar veya pislik için kullanma; onları zikir, namaz ve Kur'an için tut ve her pisliği yıka.",
+     "reference": "Müslim 285"
+    },
+    {
+     "no": 5,
+     "right": "Mahallelerde mescitler yap, onları temiz ve güzel kokulu tut.",
+     "reference": "Ebû Dâvûd 455"
+    },
+    {
+     "no": 6,
+     "right": "Mescidi süpür.",
+     "reference": "Buhârî 458"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "name": "Harem ve Medine hareminin kutsal alanı",
+   "group": "K",
+   "group_name": "Çevre ve eşyalar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Şeairi, haram ayları ve kurbanlıkları ihlal etme.",
+     "reference": "Kur'an 5:2"
+    },
+    {
+     "no": 2,
+     "right": "Mekke'ye emin bir sığınak gibi davran.",
+     "reference": "Kur'an 29:67"
+    },
+    {
+     "no": 3,
+     "right": "Haremdeki Mekke avını kovalama.",
+     "reference": "Buhârî 1587; Buhârî 1834"
+    },
+    {
+     "no": 4,
+     "right": "Mekke'nin dikenlerini ve otlarını kesme.",
+     "reference": "Buhârî 1587; Buhârî 1834"
+    },
+    {
+     "no": 5,
+     "right": "Mekke'de bulunan kayıp malı yalnızca ilan etmek için al.",
+     "reference": "Buhârî 1587; Buhârî 1834"
+    },
+    {
+     "no": 6,
+     "right": "Mekke'de savaşma.",
+     "reference": "Buhârî 1834"
+    },
+    {
+     "no": 7,
+     "right": "Medine haremindeki ağaçları kesme.",
+     "reference": "Buhârî 1867"
+    },
+    {
+     "no": 8,
+     "right": "Medine'de bidat çıkarma; bidat çıkaranın üzerinde Allah'ın, meleklerin ve bütün insanların laneti vardır.",
+     "reference": "Müslim 1370; Müslim 1366; Buhârî 1867"
+    },
+    {
+     "no": 9,
+     "right": "Medine'de bidatçıya barınak verme.",
+     "reference": "Müslim 1370; Müslim 1366"
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "name": "Gök, dağlar ve deniz (yaratılış)",
+   "group": "K",
+   "group_name": "Çevre ve eşyalar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ölçüde haddi aşma; adaletle tart.",
+     "reference": "Kur'an 55:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Düzene konulduktan sonra yeryüzünde bozgunculuk yapma.",
+     "reference": "Kur'an 7:56"
+    },
+    {
+     "no": 3,
+     "right": "Deniz avını helal rızık olarak al; ihramlıyken sınırlar vardır.",
+     "reference": "Kur'an 5:96"
+    },
+    {
+     "no": 4,
+     "right": "Hiçbir canlıyı ateşle cezalandırma; karıncalar bile Allah'ı tesbih eder.",
+     "reference": "Buhârî 3019; Ebû Dâvûd 5268"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "name": "Yiyecek ve mal",
+   "group": "K",
+   "group_name": "Çevre ve eşyalar",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Yiyecek ve malı israf etme; yiyin için ama israf etmeyin.",
+     "reference": "Kur'an 7:31"
+    },
+    {
+     "no": 2,
+     "right": "Savurganca harcama; savurganlar şeytanların kardeşleridir.",
+     "reference": "Kur'an 17:26-27"
+    },
+    {
+     "no": 3,
+     "right": "Allah'ın sevmediği israfla malı harcama.",
+     "reference": "Buhârî 1477"
+    },
+    {
+     "no": 4,
+     "right": "Yemeği paylaş; iki kişinin yemeği üç kişiye, üç kişinin yemeği dört kişiye yeter.",
+     "reference": "Buhârî 5392"
+    },
+    {
+     "no": 5,
+     "right": "Yemeği tam kullan: parmaklarını ve tabağı yala, çünkü bereketin nerede olduğunu bilmezsin.",
+     "reference": "Müslim 2033a"
+    },
+    {
+     "no": 6,
+     "right": "Malı haksızca alma veya yeme; yalnızca karşılıklı rızayla ticaret yap.",
+     "reference": "Kur'an 4:29"
+    },
+    {
+     "no": 7,
+     "right": "Malı yerinde harca ve akrabalardan, yoksullardan ve yolculardan esirgeme.",
+     "reference": "Kur'an 17:26"
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "name": "Kişinin kendisi (nefis)",
+   "group": "L",
+   "group_name": "Kişinin kendisi",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kendinizi öldürmeyin.",
+     "reference": "Kur'an 4:29"
+    },
+    {
+     "no": 2,
+     "right": "Kendinizi tehlikeye atıp helake sürüklemeyin.",
+     "reference": "Kur'an 2:195"
+    },
+    {
+     "no": 3,
+     "right": "Hiçbir yolla intihar etme; bu haramdır ve ciddi biçimde uyarılmıştır.",
+     "reference": "Buhârî 5778"
+    },
+    {
+     "no": 4,
+     "right": "Bir mümini haksız yere öldürme; bu büyük günahtır.",
+     "reference": "Kur'an 4:93"
+    },
+    {
+     "no": 5,
+     "right": "Nefsine hakkını ver: ibadet ile dinlenme arasında denge kur.",
+     "reference": "Ebû Dâvûd 1369"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "name": "Beden",
+   "group": "L",
+   "group_name": "Kişinin kendisi",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bedenine hakkını ver: dinlenmeden oruç tutup geceleri namaz kılma.",
+     "reference": "Buhârî 1975"
+    },
+    {
+     "no": 2,
+     "right": "Nefsine hakkını ver: oruç tut ve ağzını aç, namaz kıl ve uyu.",
+     "reference": "Ebû Dâvûd 1369"
+    },
+    {
+     "no": 3,
+     "right": "Kendini tehlikeye atıp helake sürükleme.",
+     "reference": "Kur'an 2:195"
+    },
+    {
+     "no": 4,
+     "right": "Şeytanın işinden olan pislik olan sarhoş edici şeylerden kaçın.",
+     "reference": "Kur'an 5:90"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "name": "Gözler",
+   "group": "L",
+   "group_name": "Kişinin kendisi",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gözünü haramdan sakın ve iffetini koru.",
+     "reference": "Kur'an 24:30"
+    },
+    {
+     "no": 2,
+     "right": "Harama bakma; göz bununla zina eder.",
+     "reference": "Buhârî 6243"
+    },
+    {
+     "no": 3,
+     "right": "Hakkında bilgin olmayan şeyin ardına düşme; göz sorguya çekilecektir.",
+     "reference": "Kur'an 17:36"
+    },
+    {
+     "no": 4,
+     "right": "Gözlerine hakkını ver: onlara dinlenme bırakmayacak şekilde bütün gece ibadetle uyanık kalma.",
+     "reference": "Buhârî 1975"
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "name": "Kulaklar ve dil",
+   "group": "L",
+   "group_name": "Kişinin kendisi",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bilgisiz şeyin ardına düşme; kulak, göz ve kalp sorguya çekilecektir.",
+     "reference": "Kur'an 17:36"
+    },
+    {
+     "no": 2,
+     "right": "Ya hayır söyle ya da sus.",
+     "reference": "Buhârî 6475; Buhârî 6018"
+    },
+    {
+     "no": 3,
+     "right": "Cennete girmek için çeneleriniz ile bacaklarınız arasındakini koru.",
+     "reference": "Buhârî 6474"
+    },
+    {
+     "no": 4,
+     "right": "Haram hakkında konuşma; bu, dilin zinasıdır.",
+     "reference": "Buhârî 6243"
+    },
+    {
+     "no": 5,
+     "right": "Dilinden ve elinden başkalarını emin kıl.",
+     "reference": "Buhârî 10"
+    },
+    {
+     "no": 6,
+     "right": "Gıybet etme.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Casusluk yapma.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Alay etme.",
+     "reference": "Kur'an 49:11"
+    },
+    {
+     "no": 9,
+     "right": "Lakaplarla hakaret etme.",
+     "reference": "Kur'an 49:11"
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "name": "Eller ve ayaklar",
+   "group": "L",
+   "group_name": "Kişinin kendisi",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Dilinle veya elinle başkalarına zarar verme.",
+     "reference": "Buhârî 10"
+    },
+    {
+     "no": 2,
+     "right": "Kendi ellerinizle kendinizi helake atmayın.",
+     "reference": "Kur'an 2:195"
+    },
+    {
+     "no": 3,
+     "right": "Haksız yere can alma.",
+     "reference": "Kur'an 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Başkalarının malını haksız yere alma.",
+     "reference": "Kur'an 4:29"
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "name": "Kalp",
+   "group": "L",
+   "group_name": "Kişinin kendisi",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Allah'a temiz bir kalple gel; yalnızca böyle gelen kurtulur.",
+     "reference": "Kur'an 26:88-89"
+    },
+    {
+     "no": 2,
+     "right": "Kalbini sağlam tut; çünkü onun sağlamlığı tüm bedenin sağlamlığını belirler.",
+     "reference": "Buhârî 52"
+    },
+    {
+     "no": 3,
+     "right": "Birbirinize haset etmeyin, nefret etmeyin, sırt çevirmeyin; takva buradadır.",
+     "reference": "Müslim 2564a"
+    },
+    {
+     "no": 4,
+     "right": "Zandan, kıskançlıktan ve nefretten sakın.",
+     "reference": "Buhârî 6064"
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "name": "Akıl",
+   "group": "L",
+   "group_name": "Kişinin kendisi",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Şeytanın işinden olan pislik olan sarhoş edici şeylerden kaçın.",
+     "reference": "Kur'an 5:90"
+    },
+    {
+     "no": 2,
+     "right": "Hiçbir sarhoş edici içme; her sarhoş edici hamrdır ve haramdır.",
+     "reference": "Müslim 2003a"
+    },
+    {
+     "no": 3,
+     "right": "Bu dünyada tövbe etmeden hamr içme, yoksa ahirette ondan mahrum kalırsın.",
+     "reference": "Buhârî 5575"
+    },
+    {
+     "no": 4,
+     "right": "Hakkında bilgin olmayan şeyin ardına düşme; kulak, göz ve akıl sorguya çekilecektir.",
+     "reference": "Kur'an 17:36"
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "name": "Zaman ve sağlık",
+   "group": "L",
+   "group_name": "Kişinin kendisi",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Zamanını imana, salih amellere, hakkı ve sabrı tavsiyeye harca.",
+     "reference": "Kur'an 103:1-3"
+    },
+    {
+     "no": 2,
+     "right": "İnsanların çoğunun kaybettiği iki nimet olan sağlığı ve boş zamanı israf etme.",
+     "reference": "Buhârî 6412"
+    },
+    {
+     "no": 3,
+     "right": "Bedenine ve nefsine dinlenme hakkını ver; onları aşırı yükleme.",
+     "reference": "Buhârî 1975; Ebû Dâvûd 1369"
+    },
+    {
+     "no": 4,
+     "right": "Kendinizi helak etmeyin.",
+     "reference": "Kur'an 2:195"
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "name": "Kişinin mahremiyeti ve onuru",
+   "group": "L",
+   "group_name": "Kişinin kendisi",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Casusluk yapma, kusur arama, gıybet etme.",
+     "reference": "Kur'an 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Başkalarıyla alay etme, onları kötüleme veya aşağılayıcı lakaplar takma.",
+     "reference": "Kur'an 49:11"
+    },
+    {
+     "no": 3,
+     "right": "İzin almadan ve selam vermeden evlere girme.",
+     "reference": "Kur'an 24:27"
+    },
+    {
+     "no": 4,
+     "right": "Zandan sakın; casusluk yapma, haset etme, nefret etme.",
+     "reference": "Buhârî 6064"
+    },
+    {
+     "no": 5,
+     "right": "Bir Müslümanın kanını, malını ve namusunu dokunulmaz say.",
+     "reference": "Müslim 2564a"
+    },
+    {
+     "no": 6,
+     "right": "Canı, malı ve namusu bu gün gibi mukaddes say.",
+     "reference": "Buhârî 1739"
+    },
+    {
+     "no": 7,
+     "right": "Müminler arasında edepsizliği yayma; bu cezalandırılır.",
+     "reference": "Kur'an 24:19"
+    },
+    {
+     "no": 8,
+     "right": "Bir Müslümana haksızlık etme, onu yüzüstü bırakma, onu hor görme.",
+     "reference": "Müslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "name": "İnsan hayatı",
+   "group": "L",
+   "group_name": "Kişinin kendisi",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bir kişiyi haksız yere öldürme; bu bütün insanlığı öldürmek gibidir, bir kişiyi kurtarmak da hepsini kurtarmak gibidir.",
+     "reference": "Kur'an 5:32"
+    },
+    {
+     "no": 2,
+     "right": "Allah'ın haram kıldığı canı hak olmadıkça öldürme.",
+     "reference": "Kur'an 6:151"
+    },
+    {
+     "no": 3,
+     "right": "Hukuki hak olmadıkça haram bir canı alma; yetkili mirasçıysan sınırları aşma.",
+     "reference": "Kur'an 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Bir mümini kasten öldürme; bunun cezası cehennemdir.",
+     "reference": "Kur'an 4:93"
+    },
+    {
+     "no": 5,
+     "right": "Canı, malı ve namusu mukaddes say.",
+     "reference": "Buhârî 1739"
+    },
+    {
+     "no": 6,
+     "right": "Bir Müslümanın kanını dokunulmaz say.",
+     "reference": "Müslim 2564a"
+    },
+    {
+     "no": 7,
+     "right": "Kendinizi öldürmeyin.",
+     "reference": "Kur'an 4:29"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    { "source": "/muslims-daily-essentials", "destination": "/essentials", "permanent": true },
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/courses.php", "destination": "/courses", "permanent": true },
+    { "source": "/about.php", "destination": "/about", "permanent": true },
+    { "source": "/contact.php", "destination": "/contact", "permanent": true },
+    { "source": "/resources.php", "destination": "/resources", "permanent": true },
+    { "source": "/registration.php", "destination": "/registration", "permanent": true },
+    { "source": "/volunteers.php", "destination": "/volunteers", "permanent": true },
+    { "source": "/live-quran-contemplation.php", "destination": "/live-quran-contemplation", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

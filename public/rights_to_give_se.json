@@ -1,0 +1,6773 @@
+{
+ "language": "se",
+ "language_name": "Swedish",
+ "title": "Rättigheter jag måste ge till den valda personen",
+ "note": "Välj en person; rights_to_give visar vad man är skyldig den personen, numrerat från 1, där varje punkt slutar med sin referens till Koranen eller hadith.",
+ "characters": [
+  {
+   "id": 1,
+   "name": "Allah (Hans rätt över människor)",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Dyrka Honom ensam.",
+     "reference": "Bukhari 2856; Koranen 51:56"
+    },
+    {
+     "no": 2,
+     "right": "Dyrka inget vid sidan av Honom.",
+     "reference": "Bukhari 2856"
+    },
+    {
+     "no": 3,
+     "right": "Tro på Honom tillsammans med Hans änglar, böcker och sändebud.",
+     "reference": "Koranen 2:285"
+    },
+    {
+     "no": 4,
+     "right": "Lyd och underkasta dig: säg \"vi hör och lyder\" och sök Hans förlåtelse.",
+     "reference": "Koranen 2:285"
+    },
+    {
+     "no": 5,
+     "right": "Skydda dig själv och din familj från Elden.",
+     "reference": "Koranen 66:6"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Profeten Muhammad (frid vare med honom)",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Älska honom mer än dina barn, dina föräldrar och alla människor.",
+     "reference": "Bukhari 15"
+    },
+    {
+     "no": 2,
+     "right": "Skicka välsignelser och fridshälsningar över honom.",
+     "reference": "Koranen 33:56"
+    },
+    {
+     "no": 3,
+     "right": "Lyd honom; att lyda honom är att lyda Allah.",
+     "reference": "Koranen 4:80"
+    },
+    {
+     "no": 4,
+     "right": "Följ honom om du älskar Allah.",
+     "reference": "Koranen 3:31"
+    },
+    {
+     "no": 5,
+     "right": "Godta hans dom i tvister och underkasta dig fullständigt utan motstånd.",
+     "reference": "Koranen 4:65"
+    },
+    {
+     "no": 6,
+     "right": "Ställ dig inte före Allah och Hans sändebud.",
+     "reference": "Koranen 49:1"
+    },
+    {
+     "no": 7,
+     "right": "Höj inte din röst över hans.",
+     "reference": "Koranen 49:2"
+    },
+    {
+     "no": 8,
+     "right": "Kränk eller skada honom inte.",
+     "reference": "Koranen 33:57; Koranen 33:53"
+    },
+    {
+     "no": 9,
+     "right": "Ge honom företräde framför dig själv; han har större anspråk på de troende än de har på sig själva.",
+     "reference": "Koranen 33:6"
+    },
+    {
+     "no": 10,
+     "right": "Tro på honom och på det som uppenbarades för honom.",
+     "reference": "Koranen 2:285"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Andra profeter och sändebud",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Tro på alla sändebud.",
+     "reference": "Koranen 2:285"
+    },
+    {
+     "no": 2,
+     "right": "Gör ingen skillnad mellan dem i tron.",
+     "reference": "Koranen 2:285; Koranen 4:152"
+    },
+    {
+     "no": 3,
+     "right": "Ställ inte en profet över en annan på ett sätt som förringar de andra.",
+     "reference": "Bukhari 3414"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Koranen",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lyssna uppmärksamt på den och var tyst när den reciteras.",
+     "reference": "Koranen 7:204"
+    },
+    {
+     "no": 2,
+     "right": "Recitera den långsamt och tydligt.",
+     "reference": "Koranen 73:4"
+    },
+    {
+     "no": 3,
+     "right": "Rör den bara i ett tillstånd av renhet.",
+     "reference": "Koranen 56:77-79"
+    },
+    {
+     "no": 4,
+     "right": "Begrunda dess verser.",
+     "reference": "Koranen 38:29"
+    },
+    {
+     "no": 5,
+     "right": "Handla efter den; försumma den inte.",
+     "reference": "Koranen 25:30"
+    },
+    {
+     "no": 6,
+     "right": "Håll fast vid den; Allah höjer vissa människor och sänker andra genom den.",
+     "reference": "Muslim 817"
+    },
+    {
+     "no": 7,
+     "right": "Följ Koranen.",
+     "reference": "Koranen 6:155"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Profetens hustrur",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Behandla dem som de troendes mödrar.",
+     "reference": "Koranen 33:6"
+    },
+    {
+     "no": 2,
+     "right": "Gifta dig inte med dem efter Profeten.",
+     "reference": "Koranen 33:53"
+    },
+    {
+     "no": 3,
+     "right": "Besvära inte Profeten eller hans hushåll.",
+     "reference": "Koranen 33:53"
+    },
+    {
+     "no": 4,
+     "right": "Be dem om saker endast bakom ett skynke.",
+     "reference": "Koranen 33:53"
+    },
+    {
+     "no": 5,
+     "right": "Kränk inte Profeten eller hans hustrur.",
+     "reference": "Koranen 33:57; Koranen 9:61"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Ahl al-Bayt (Profetens familj)",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Var medveten om Allah i fråga om dem.",
+     "reference": "Muslim 2408"
+    },
+    {
+     "no": 2,
+     "right": "Håll fast vid Allahs bok och Profetens hushåll.",
+     "reference": "Muslim 2408"
+    },
+    {
+     "no": 3,
+     "right": "Visa dem godhet som släktingar.",
+     "reference": "Koranen 42:23"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Följeslagarna",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Smäda eller förolämpa dem inte.",
+     "reference": "Bukhari 3673; Muslim 2540"
+    },
+    {
+     "no": 2,
+     "right": "Älska Ansar; att älska dem är ett tecken på tro och att hata dem ett tecken på hyckleri.",
+     "reference": "Bukhari 3783; Muslim 75"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Lärda (ulama)",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fråga dem när du inte vet.",
+     "reference": "Koranen 16:43"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Änglar (allmänt)",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Tro på dem som en av trons pelare.",
+     "reference": "Koranen 2:285"
+    },
+    {
+     "no": 2,
+     "right": "För inte in dålig lukt i moskén, eftersom änglarna störs av det som stör människor.",
+     "reference": "Muslim 564"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Jinn (troende)",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Använd inte ben eller dynga för istinja, eftersom det är mat och foder åt troende jinn.",
+     "reference": "Muslim 450"
+    },
+    {
+     "no": 2,
+     "right": "Lämna benen åt dem som mat; varje ben över vilket Allahs namn har nämnts blir kött åt dem.",
+     "reference": "Muslim 450"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Jinn (icke-troende) och shayateen",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Var på din vakt mot Iblis och hans anhängare, som ser människor medan människor inte ser dem.",
+     "reference": "Koranen 7:27"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "De troende döda (själar)",
+   "group": "A",
+   "group_name": "Allah, Profeten, Boken och det dolda",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Be om förlåtelse och barmhärtighet för dem.",
+     "reference": "Abu Dawud 3221; Koranen 59:10"
+    },
+    {
+     "no": 2,
+     "right": "Be begravningsbönen för dem.",
+     "reference": "Muslim 948"
+    },
+    {
+     "no": 3,
+     "right": "Be Allah att hålla dem stadiga efter begravningen.",
+     "reference": "Abu Dawud 3221"
+    },
+    {
+     "no": 4,
+     "right": "Ge fortlöpande välgörenhet vars belöning når dem.",
+     "reference": "Muslim 1631"
+    },
+    {
+     "no": 5,
+     "right": "Sprid nyttig kunskap i deras namn.",
+     "reference": "Muslim 1631"
+    },
+    {
+     "no": 6,
+     "right": "Fostra rättfärdiga barn som ber för dem.",
+     "reference": "Muslim 1631"
+    },
+    {
+     "no": 7,
+     "right": "Ge välgörenhet för deras räkning.",
+     "reference": "Bukhari 1388; Muslim 1004"
+    },
+    {
+     "no": 8,
+     "right": "Betala deras skulder, eftersom själen förblir bunden av skulden tills den är betald.",
+     "reference": "Tirmidhi 1078"
+    },
+    {
+     "no": 9,
+     "right": "Fasta för dem den fasta de var skyldiga.",
+     "reference": "Bukhari 1952; Muslim 1147"
+    },
+    {
+     "no": 10,
+     "right": "Utför en obligatorisk hajj eller en hajj de lovat för deras räkning.",
+     "reference": "Bukhari 1852"
+    },
+    {
+     "no": 11,
+     "right": "Uppfyll deras giltiga löften om lydnad.",
+     "reference": "Bukhari 6698; Muslim 1638"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Far",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gör gott mot honom.",
+     "reference": "Koranen 4:36; Koranen 17:23"
+    },
+    {
+     "no": 2,
+     "right": "Sänk ödmjukhetens vinge för honom av barmhärtighet.",
+     "reference": "Koranen 17:24"
+    },
+    {
+     "no": 3,
+     "right": "Be dua för honom.",
+     "reference": "Koranen 17:24"
+    },
+    {
+     "no": 4,
+     "right": "Gör honom glad och sök hans välbehag.",
+     "reference": "Tirmidhi 1899,1900"
+    },
+    {
+     "no": 5,
+     "right": "Försörj honom om han är i nöd och du kan.",
+     "reference": "Ibn Majah 2291"
+    },
+    {
+     "no": 6,
+     "right": "När han är gammal, ha tålamod med hans svaghet.",
+     "reference": "Muslim 2551a; Koranen 17:23"
+    },
+    {
+     "no": 7,
+     "right": "När han är gammal, hjälp honom med hans angelägenheter.",
+     "reference": "Muslim 2551a"
+    },
+    {
+     "no": 8,
+     "right": "När han är gammal, tjäna och ta hand om honom.",
+     "reference": "Muslim 2551a"
+    },
+    {
+     "no": 9,
+     "right": "Lyd honom i det som är rätt.",
+     "reference": "Bukhari 7257; Muslim 1840"
+    },
+    {
+     "no": 10,
+     "right": "Lyd honom inte i att sätta medhjälpare vid Allahs sida.",
+     "reference": "Koranen 31:15"
+    },
+    {
+     "no": 11,
+     "right": "Fortsätt att följa honom vänligt i denna värld även då.",
+     "reference": "Koranen 31:15"
+    },
+    {
+     "no": 12,
+     "right": "Olyda honom inte; det är en stor synd.",
+     "reference": "Bukhari 2654; Muslim 87"
+    },
+    {
+     "no": 13,
+     "right": "Efter hans död, be dua för honom.",
+     "reference": "Koranen 17:24"
+    },
+    {
+     "no": 14,
+     "right": "Efter hans död, be om förlåtelse för honom.",
+     "reference": "Koranen 17:24"
+    },
+    {
+     "no": 15,
+     "right": "Efter hans död, hedra hans vänner.",
+     "reference": "Muslim 2552b"
+    },
+    {
+     "no": 16,
+     "right": "Om han inte är muslim, hedra honom och behandla honom vänligt, men lyd honom inte i otro eller synd.",
+     "reference": "Koranen 31:15"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Mor",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gör gott mot henne och var tacksam mot henne.",
+     "reference": "Koranen 46:15; Koranen 31:14"
+    },
+    {
+     "no": 2,
+     "right": "Be dua för henne, i livet och efter hennes död.",
+     "reference": "Koranen 17:24"
+    },
+    {
+     "no": 3,
+     "right": "När hon är gammal, tjäna henne och försumma henne inte.",
+     "reference": "Muslim 2551"
+    },
+    {
+     "no": 4,
+     "right": "När hon är gammal, tjäna och ta hand om henne.",
+     "reference": "Muslim 2551"
+    },
+    {
+     "no": 5,
+     "right": "Lyd henne i det som är rätt, men inte i synd.",
+     "reference": "Bukhari 7257; Muslim 1840; Koranen 31:15"
+    },
+    {
+     "no": 6,
+     "right": "Även när hon befaller synd, fortsätt att behandla henne med vänlighet och milda ord.",
+     "reference": "Koranen 31:15"
+    },
+    {
+     "no": 7,
+     "right": "Avslå syndiga önskemål och behandla henne ändå väl.",
+     "reference": "Koranen 31:15"
+    },
+    {
+     "no": 8,
+     "right": "Om hon inte är muslim, behåll vänlighet och släktband med henne.",
+     "reference": "Bukhari 2620; Muslim 1003"
+    },
+    {
+     "no": 9,
+     "right": "Olyda henne inte; det är en stor synd.",
+     "reference": "Bukhari 2654; Muslim 87; Bukhari 2408"
+    },
+    {
+     "no": 10,
+     "right": "Ge henne företräde i gott sällskap; hon nämns tre gånger före fadern.",
+     "reference": "Bukhari 5971; Muslim 2548"
+    },
+    {
+     "no": 11,
+     "right": "Efter hennes död, ge välgörenhet för hennes räkning.",
+     "reference": "Bukhari 2756; Muslim 1004"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Farfar/morfar",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Visa honom respekt som en äldre; den som inte hedrar de äldre hör inte till oss.",
+     "reference": "Abu Dawud 4943"
+    },
+    {
+     "no": 2,
+     "right": "Håll kontakt med honom som släkting.",
+     "reference": "Koranen 4:1"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Farmor/mormor",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Håll kontakt med henne som släkting.",
+     "reference": "Koranen 4:1"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Styvmor",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gifta dig inte med din fars hustrur; de är förbjudna.",
+     "reference": "Koranen 4:22"
+    },
+    {
+     "no": 2,
+     "right": "Förtala henne inte.",
+     "reference": "Koranen 49:12"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Fosterfar (mjölkfar)",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gifta dig inte med hans döttrar; äktenskap med dem är förbjudet genom amning.",
+     "reference": "Bukhari 2645; Muslim 1444; Koranen 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Han är din mahram genom amning; gifta dig inte med honom.",
+     "reference": "Muslim 1445"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Föräldrar som inte är muslimer",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Håll vänligt sällskap med dem i denna värld.",
+     "reference": "Koranen 31:15"
+    },
+    {
+     "no": 2,
+     "right": "Lyd dem inte om de befaller shirk eller synd.",
+     "reference": "Koranen 29:8; Koranen 31:15"
+    },
+    {
+     "no": 3,
+     "right": "Besök dem och håll kontakten med dem.",
+     "reference": "Bukhari 2620; Muslim 1003"
+    },
+    {
+     "no": 4,
+     "right": "Lyd dem endast i det som är rätt.",
+     "reference": "Bukhari 7257; Muslim 1840"
+    },
+    {
+     "no": 5,
+     "right": "Be inte om förlåtelse för dem efter döden om de dog i otro.",
+     "reference": "Koranen 9:113"
+    },
+    {
+     "no": 6,
+     "right": "Bjud in dem till islam med mildhet.",
+     "reference": "Bukhari 2937; Koranen 16:125"
+    },
+    {
+     "no": 7,
+     "right": "Be om vägledning för dem.",
+     "reference": "Bukhari 2937; Koranen 16:125"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Äldre förälder i vård",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Säg inget irriterat ord till dem och skäll inte på dem.",
+     "reference": "Koranen 17:23"
+    },
+    {
+     "no": 2,
+     "right": "Tala till dem med hedrande ord.",
+     "reference": "Koranen 17:23"
+    },
+    {
+     "no": 3,
+     "right": "Sänk ödmjukhetens vinge för dem med barmhärtighet.",
+     "reference": "Koranen 17:24"
+    },
+    {
+     "no": 4,
+     "right": "Be om barmhärtighet för dem.",
+     "reference": "Koranen 17:24"
+    },
+    {
+     "no": 5,
+     "right": "Ge modern första plats i gott sällskap, sedan modern igen, sedan modern, sedan fadern.",
+     "reference": "Bukhari 5971; Muslim 2548"
+    },
+    {
+     "no": 6,
+     "right": "Tjäna dem och sträva efter deras behov; detta rankas högre än frivillig jihad.",
+     "reference": "Bukhari 3004; Muslim 2549"
+    },
+    {
+     "no": 7,
+     "right": "Hedra dem; att hedra föräldrar hör till de mest älskade gärningarna efter bön i rätt tid.",
+     "reference": "Bukhari 527; Muslim 85"
+    },
+    {
+     "no": 8,
+     "right": "Var tacksam mot dem.",
+     "reference": "Koranen 31:14"
+    },
+    {
+     "no": 9,
+     "right": "Försörj dem när de behöver det och du kan.",
+     "reference": "Koranen 2:215"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Son",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Skydda dem från Elden och svara för dem som en herde för sin hjord.",
+     "reference": "Bukhari 7138; Muslim 1829; Koranen 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Välj en rättfärdig make eller maka, som ett sätt att skydda framtida barn.",
+     "reference": "Bukhari 5090; Muslim 1466"
+    },
+    {
+     "no": 3,
+     "right": "Ange rätt far till barnet.",
+     "reference": "Koranen 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Ge ett tillåtet, gott namn.",
+     "reference": "Muslim 2132"
+    },
+    {
+     "no": 5,
+     "right": "Amma barnet i upp till två år.",
+     "reference": "Koranen 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Ge säker mat, omsorg och amning.",
+     "reference": "Koranen 2:233"
+    },
+    {
+     "no": 7,
+     "right": "Ge rimligt ekonomiskt underhåll.",
+     "reference": "Bukhari 5364; Muslim 1714"
+    },
+    {
+     "no": 8,
+     "right": "Visa barn barmhärtighet och tillgivenhet, till exempel genom att kyssa dem.",
+     "reference": "Bukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 9,
+     "right": "Var barmhärtig och mild mot barn, inte hård.",
+     "reference": "Bukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 10,
+     "right": "Fostra dem i tawhid och lär dem att be.",
+     "reference": "Bukhari 1358; Abu Dawud 495; Koranen 31:13"
+    },
+    {
+     "no": 11,
+     "right": "Var rättvis mellan barnen i gåvor och behandling.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 12,
+     "right": "Be dua för deras vägledning.",
+     "reference": "Koranen 25:74"
+    },
+    {
+     "no": 13,
+     "right": "Förbanna dem aldrig i vrede.",
+     "reference": "Muslim 3009"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Dotter",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Skydda dem från Elden och svara för dem som en herde för sin hjord.",
+     "reference": "Bukhari 7138; Muslim 1829; Koranen 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Välj en rättfärdig make eller maka, som ett sätt att skydda framtida barn.",
+     "reference": "Bukhari 5090; Muslim 1466"
+    },
+    {
+     "no": 3,
+     "right": "Ange rätt far till barnet.",
+     "reference": "Koranen 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Ge ett tillåtet, gott namn.",
+     "reference": "Muslim 2132"
+    },
+    {
+     "no": 5,
+     "right": "Amma barnet i upp till två år.",
+     "reference": "Koranen 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Ge säker mat, omsorg och amning.",
+     "reference": "Koranen 2:233"
+    },
+    {
+     "no": 7,
+     "right": "Ge rimligt ekonomiskt underhåll.",
+     "reference": "Bukhari 5364; Muslim 1714"
+    },
+    {
+     "no": 8,
+     "right": "Visa barn barmhärtighet och tillgivenhet, till exempel genom att kyssa dem.",
+     "reference": "Bukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 9,
+     "right": "Var barmhärtig och mild mot barn, inte hård.",
+     "reference": "Bukhari 5997; Muslim 2318"
+    },
+    {
+     "no": 10,
+     "right": "Fostra dem i tawhid och lär dem att be.",
+     "reference": "Bukhari 1358; Abu Dawud 495; Koranen 31:13"
+    },
+    {
+     "no": 11,
+     "right": "Var rättvis mellan barnen i gåvor och behandling.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 12,
+     "right": "Be dua för deras vägledning.",
+     "reference": "Koranen 25:74"
+    },
+    {
+     "no": 13,
+     "right": "Förbanna dem aldrig i vrede.",
+     "reference": "Muslim 3009"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Ofött barn",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Döda inte barn av rädsla för fattigdom.",
+     "reference": "Koranen 6:151; Koranen 17:31"
+    },
+    {
+     "no": 2,
+     "right": "Skjut upp straffet för en gravid kvinna tills hon har fött och avvänjt barnet.",
+     "reference": "Muslim 1695"
+    },
+    {
+     "no": 3,
+     "right": "Ge underhåll åt en gravid frånskild kvinna till förlossningen.",
+     "reference": "Koranen 65:6"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Nyfött barn",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge tahnik: gnid en tuggad dadel i hans mun.",
+     "reference": "Bukhari 5467; Muslim 2145"
+    },
+    {
+     "no": 2,
+     "right": "Ge honom namn på sjunde dagen.",
+     "reference": "Abu Dawud 2838; Tirmidhi 1522; Nasa'i 4220"
+    },
+    {
+     "no": 3,
+     "right": "Utför hans aqiqah, eftersom varje barn är pantsatt för den.",
+     "reference": "Abu Dawud 2838; Tirmidhi 1522; Nasa'i 4220"
+    },
+    {
+     "no": 4,
+     "right": "Omskär ett pojkbarn; det hör till fitrah-sedvanorna.",
+     "reference": "Bukhari 5889; Muslim 257"
+    },
+    {
+     "no": 5,
+     "right": "Ta ansvar för hans uppfostran, som en herde för sin hjord.",
+     "reference": "Bukhari 893; Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Sök skydd för honom hos Allah.",
+     "reference": "Bukhari 3371"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Ammat spädbarn",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt honom ammas i två hela år om amningen ska fullföljas.",
+     "reference": "Koranen 2:233"
+    },
+    {
+     "no": 2,
+     "right": "Ge den ammande modern mat och kläder på ett rättvist sätt.",
+     "reference": "Koranen 2:233"
+    },
+    {
+     "no": 3,
+     "right": "Om modern är frånskild, ge henne lön för amningen.",
+     "reference": "Koranen 65:6"
+    },
+    {
+     "no": 4,
+     "right": "Rådgör med varandra och kom överens om avvänjningen.",
+     "reference": "Koranen 2:233"
+    },
+    {
+     "no": 5,
+     "right": "Anlita en annan amma om modern inte kan amma.",
+     "reference": "Koranen 65:6"
+    },
+    {
+     "no": 6,
+     "right": "Var inte snål: ge rimligt underhåll när modern ber om det.",
+     "reference": "Bukhari 5364; Muslim 1714"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Litet barn",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Visa honom barmhärtighet, tillgivenhet och kyssar.",
+     "reference": "Bukhari 5997"
+    },
+    {
+     "no": 2,
+     "right": "Behandla honom med den ömhet en mor visar sitt barn.",
+     "reference": "Bukhari 5999"
+    },
+    {
+     "no": 3,
+     "right": "Amma honom i upp till två hela år när du vill fullfölja amningen.",
+     "reference": "Koranen 2:233; Koranen 46:15"
+    },
+    {
+     "no": 4,
+     "right": "Ge honom mat och kläder i rimlig mån.",
+     "reference": "Koranen 2:233; Koranen 65:7"
+    },
+    {
+     "no": 5,
+     "right": "Fostra honom i den naturliga religionen och vänd honom inte bort från den.",
+     "reference": "Bukhari 1385; Bukhari 1358"
+    },
+    {
+     "no": 6,
+     "right": "Skydda honom från Elden genom uppfostran och vägledning.",
+     "reference": "Koranen 66:6"
+    },
+    {
+     "no": 7,
+     "right": "Ge honom en aqiqah på sjunde dagen.",
+     "reference": "Bukhari 5472; Abu Dawud 2838"
+    },
+    {
+     "no": 8,
+     "right": "Ge honom ett bra namn på sjunde dagen.",
+     "reference": "Abu Dawud 2838"
+    },
+    {
+     "no": 9,
+     "right": "Behandla honom lika med hans syskon i gåvor och tillgivenhet.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 10,
+     "right": "Ha tålamod när han kissar på dig och städa lugnt.",
+     "reference": "Bukhari 6002"
+    },
+    {
+     "no": 11,
+     "right": "Bär honom.",
+     "reference": "Bukhari 516; Muslim 543"
+    },
+    {
+     "no": 12,
+     "right": "Förbanna honom inte.",
+     "reference": "Muslim 3009"
+    },
+    {
+     "no": 13,
+     "right": "Låt honom leka.",
+     "reference": "Bukhari 6130"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Barn i skolåldern",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Befall honom att be vid sju års ålder.",
+     "reference": "Abu Dawud 495"
+    },
+    {
+     "no": 2,
+     "right": "Skilj hans säng från syskonens vid tio års ålder.",
+     "reference": "Abu Dawud 495"
+    },
+    {
+     "no": 3,
+     "right": "Tillrättavisa honom för att han försummar bönen vid tio års ålder.",
+     "reference": "Abu Dawud 495"
+    },
+    {
+     "no": 4,
+     "right": "Skydda honom från Elden genom undervisning och uppfostran.",
+     "reference": "Koranen 66:6"
+    },
+    {
+     "no": 5,
+     "right": "Vägled honom, liksom en herde är ansvarig för sin hjord.",
+     "reference": "Bukhari 893; Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Befall din familj att be och håll själv fast vid det.",
+     "reference": "Koranen 20:132"
+    },
+    {
+     "no": 7,
+     "right": "Lär honom tawhid.",
+     "reference": "Koranen 31:13-19"
+    },
+    {
+     "no": 8,
+     "right": "Lär honom gott uppförande och respekt.",
+     "reference": "Koranen 31:13-19"
+    },
+    {
+     "no": 9,
+     "right": "Lär honom kunskap, eftersom det är en plikt att söka den.",
+     "reference": "Ibn Majah 224"
+    },
+    {
+     "no": 10,
+     "right": "Lär honom bordsskick vänligt, t.ex. att äta med höger hand och av det som är nära dig.",
+     "reference": "Bukhari 5376; Muslim 2022"
+    },
+    {
+     "no": 11,
+     "right": "Behandla honom med vänlighet och tålamod.",
+     "reference": "Bukhari 6038; Muslim 2309"
+    },
+    {
+     "no": 12,
+     "right": "Hälsa honom med salam.",
+     "reference": "Bukhari 6247; Muslim 2168"
+    },
+    {
+     "no": 13,
+     "right": "Slå honom inte i ansiktet.",
+     "reference": "Muslim 2612"
+    },
+    {
+     "no": 14,
+     "right": "Träna honom gradvis i fasta på en nivå han klarar.",
+     "reference": "Bukhari 1960; Muslim 1136"
+    },
+    {
+     "no": 15,
+     "right": "Behandla honom lika med hans syskon.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Tonåring / ungdom",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Vägled honom i tron och skydda honom från Elden.",
+     "reference": "Koranen 66:6"
+    },
+    {
+     "no": 2,
+     "right": "Lär honom tawhid och gott uppförande med mildhet.",
+     "reference": "Koranen 31:13; Koranen 31:17-19"
+    },
+    {
+     "no": 3,
+     "right": "Befall honom att be och hjälp honom att hålla fast vid det.",
+     "reference": "Koranen 20:132"
+    },
+    {
+     "no": 4,
+     "right": "Bemöt honom milt.",
+     "reference": "Koranen 3:159"
+    },
+    {
+     "no": 5,
+     "right": "Rådfråga honom.",
+     "reference": "Koranen 3:159"
+    },
+    {
+     "no": 6,
+     "right": "Lyssna på hans åsikt.",
+     "reference": "Koranen 37:102"
+    },
+    {
+     "no": 7,
+     "right": "Avråd honom från skadliga drömmar eller risker utan misstänksamhet.",
+     "reference": "Koranen 12:5"
+    },
+    {
+     "no": 8,
+     "right": "Erkänn och respektera honom som en troende ung person.",
+     "reference": "Koranen 18:13"
+    },
+    {
+     "no": 9,
+     "right": "Uppmuntra hans gudstjänst i ungdomen, vilket ger skugga på Domedagen.",
+     "reference": "Bukhari 660"
+    },
+    {
+     "no": 10,
+     "right": "Lär honom att bevara Allahs gränser så att Allah bevarar honom.",
+     "reference": "Tirmidhi 2516"
+    },
+    {
+     "no": 11,
+     "right": "Respektera hans privatliv; be om lov innan du går in.",
+     "reference": "Koranen 24:58-59"
+    },
+    {
+     "no": 12,
+     "right": "Spionera inte på honom och misstänk honom inte utan orsak.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 13,
+     "right": "Var uppmärksam på vilka hans vänner är, eftersom en man följer sin väns religion.",
+     "reference": "Abu Dawud 4833; Tirmidhi 2378"
+    },
+    {
+     "no": 14,
+     "right": "Behandla honom rättvist bland hans syskon.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 15,
+     "right": "Förbanna honom inte i vrede.",
+     "reference": "Muslim 3009"
+    },
+    {
+     "no": 16,
+     "right": "Ge honom råd och hjälp honom att gifta sig när han kan.",
+     "reference": "Bukhari 5066; Muslim 1400"
+    },
+    {
+     "no": 17,
+     "right": "Tvinga dem inte att gifta sig; sök deras samtycke.",
+     "reference": "Bukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 18,
+     "right": "Ge honom verkligt ansvar.",
+     "reference": "Bukhari 4469"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Adopterat barn",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt honom behålla sin riktige fars namn och börd; kalla honom vid faderns namn.",
+     "reference": "Bukhari 4782; Koranen 33:5"
+    },
+    {
+     "no": 2,
+     "right": "Behandla honom inte juridiskt som en riktig son; adoption skapar inte släktskap.",
+     "reference": "Koranen 33:4"
+    },
+    {
+     "no": 3,
+     "right": "Om hans far är okänd, behandla honom som en broder i religionen och en skyddsling.",
+     "reference": "Koranen 33:5"
+    },
+    {
+     "no": 4,
+     "right": "Tillskriv honom inte felaktigt någon som inte är hans far.",
+     "reference": "Bukhari 6766; Muslim 63"
+    },
+    {
+     "no": 5,
+     "right": "Visa honom vänlighet och omsorg.",
+     "reference": "Bukhari 5304"
+    },
+    {
+     "no": 6,
+     "right": "Ge honom en frivillig gåva eller ett legat i stället för arv.",
+     "reference": "Koranen 33:6"
+    },
+    {
+     "no": 7,
+     "right": "Iaktta hijab inför honom som inför andra människor, eftersom adoption inte gör honom till mahram.",
+     "reference": "Bukhari 5088; Muslim 1453"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "name": "Övergivet (hittat) barn",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Rädda hans liv; att rädda ett liv är som att rädda hela mänskligheten.",
+     "reference": "Koranen 5:32"
+    },
+    {
+     "no": 2,
+     "right": "Hjälp honom efter bästa förmåga, eftersom det är en plikt att hjälpa till i det goda.",
+     "reference": "Koranen 5:2"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Barn fött utanför äktenskap",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt honom inte bära sina föräldrars synd.",
+     "reference": "Koranen 6:164; Koranen 17:15"
+    },
+    {
+     "no": 2,
+     "right": "Skyll inte på honom för någon annans gärning.",
+     "reference": "Koranen 35:18; Koranen 53:38"
+    },
+    {
+     "no": 3,
+     "right": "Behandla honom som född i den naturliga religionen.",
+     "reference": "Bukhari 1385; Muslim 2658"
+    },
+    {
+     "no": 4,
+     "right": "Förlöjliga honom inte och förolämpa honom inte med öknamn.",
+     "reference": "Koranen 49:11"
+    },
+    {
+     "no": 5,
+     "right": "Bevara hans rätt till liv och amning.",
+     "reference": "Muslim 1695"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Föräldralöst barn (utan far)",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Skydda hans egendom och ät inte upp den orättmätigt.",
+     "reference": "Koranen 4:10; Koranen 4:2; Koranen 6:152; Koranen 17:34"
+    },
+    {
+     "no": 2,
+     "right": "Förtryck honom inte och driv inte bort honom.",
+     "reference": "Koranen 93:9; Koranen 107:1-2"
+    },
+    {
+     "no": 3,
+     "right": "Tala vänligt till honom.",
+     "reference": "Koranen 4:8"
+    },
+    {
+     "no": 4,
+     "right": "Hedra den föräldralöse och var vänlig mot honom.",
+     "reference": "Koranen 89:17"
+    },
+    {
+     "no": 5,
+     "right": "Sköt hans angelägenheter till hans bästa.",
+     "reference": "Koranen 2:220"
+    },
+    {
+     "no": 6,
+     "right": "Visa honom vänlighet tillsammans med föräldrar och släktingar.",
+     "reference": "Koranen 2:83; Koranen 4:36"
+    },
+    {
+     "no": 7,
+     "right": "Ge honom mat även när maten är dyr.",
+     "reference": "Koranen 76:8"
+    },
+    {
+     "no": 8,
+     "right": "Ta hand om honom ekonomiskt.",
+     "reference": "Bukhari 5304; Bukhari 6005"
+    },
+    {
+     "no": 9,
+     "right": "Förbruka inte hans egendom; det hör till de förödande synderna.",
+     "reference": "Bukhari 2766; Muslim 89"
+    },
+    {
+     "no": 10,
+     "right": "Lämna inte hans egendom hos en svag eller olämplig förmyndare.",
+     "reference": "Muslim 1826"
+    },
+    {
+     "no": 11,
+     "right": "Sluta behandla honom som föräldralös efter puberteten.",
+     "reference": "Abu Dawud 2873"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Det föräldralösa barnets förmyndare",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt en fattig förmyndare ta ett rimligt belopp.",
+     "reference": "Koranen 4:6"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "name": "Barn med funktionsnedsättning",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Skyll inte på honom och lägg inte på honom en börda han inte kan bära; det finns ingen skuld hos den blinde, den halte eller den sjuke.",
+     "reference": "Koranen 24:61; Koranen 48:17"
+    },
+    {
+     "no": 2,
+     "right": "Rynka inte pannan åt honom och avvisa honom inte.",
+     "reference": "Koranen 80:1-10"
+    },
+    {
+     "no": 3,
+     "right": "Betrakta honom som jämbördig i värde; Allah ser på hjärtan och gärningar, inte kroppar.",
+     "reference": "Muslim 2564"
+    },
+    {
+     "no": 4,
+     "right": "Var barmhärtig mot honom, eftersom den som inte är barmhärtig inte blir visad barmhärtighet.",
+     "reference": "Bukhari 5997"
+    },
+    {
+     "no": 5,
+     "right": "Behandla honom vänligt och gör inte narr av honom, eftersom hån är förbjudet.",
+     "reference": "Koranen 49:11"
+    },
+    {
+     "no": 6,
+     "right": "Befria honom från plikter han inte kan utföra.",
+     "reference": "Koranen 9:91"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "name": "Barn i krigszon",
+   "group": "B",
+   "group_name": "Föräldrar, far- och morföräldrar, barn",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Döda honom inte.",
+     "reference": "Bukhari 3014; Muslim 1744"
+    },
+    {
+     "no": 2,
+     "right": "Döda honom inte i strid; håll dig inom stridens gränser.",
+     "reference": "Koranen 2:190"
+    },
+    {
+     "no": 3,
+     "right": "Skydda honom, eftersom det är förbjudet att orättmätigt ta ett liv.",
+     "reference": "Koranen 6:151; Koranen 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Skilj honom inte från hans mor om han tas till fånga.",
+     "reference": "Tirmidhi 1566"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Make",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Vägra inte närhet utan en giltig orsak enligt Shariah, hälsa eller skada.",
+     "reference": "Bukhari 5193"
+    },
+    {
+     "no": 2,
+     "right": "Fasta inte frivilligt medan han är närvarande utan hans tillåtelse.",
+     "reference": "Bukhari 5195; Muslim 1026"
+    },
+    {
+     "no": 3,
+     "right": "Släpp inte in någon som han rimligen invänder mot i hans hem utan hans tillåtelse.",
+     "reference": "Bukhari 5195; Muslim 1026"
+    },
+    {
+     "no": 4,
+     "right": "Vakta hans hem och egendom, eftersom du är ansvarig för dem.",
+     "reference": "Bukhari 5200; Muslim 1829"
+    },
+    {
+     "no": 5,
+     "right": "Vårda makens hem och egendom som ett förtroende.",
+     "reference": "Bukhari 5200; Muslim 1829"
+    },
+    {
+     "no": 6,
+     "right": "Ta hand om barnen på ett hedervärt sätt.",
+     "reference": "Bukhari 5200; Muslim 1829"
+    },
+    {
+     "no": 7,
+     "right": "Behandla din make eller maka vänligt, även när du ogillar något hos dem.",
+     "reference": "Koranen 4:19"
+    },
+    {
+     "no": 8,
+     "right": "Avslöja inte äktenskapets privata intimiteter för andra.",
+     "reference": "Muslim 1437"
+    },
+    {
+     "no": 9,
+     "right": "När en tvist blir allvarlig, sök en pålitlig förlikningsman; två skiljedomare, en från vardera familjen.",
+     "reference": "Koranen 4:35"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Hustru",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Betala hennes mahr; den är uteslutande hennes rätt, och ta den inte utan hennes äkta samtycke.",
+     "reference": "Koranen 4:4"
+    },
+    {
+     "no": 2,
+     "right": "Ge henne mat, kläder, bostad och grundläggande behov på ett hedervärt sätt.",
+     "reference": "Muslim 1218; Koranen 65:7; Koranen 65:6"
+    },
+    {
+     "no": 3,
+     "right": "Försörj i rimlig mån, utan slöseri eller snålhet.",
+     "reference": "Bukhari 5364; Muslim 1714"
+    },
+    {
+     "no": 4,
+     "right": "Ge henne mat när du äter och kläder när du klär dig själv.",
+     "reference": "Abu Dawud 2142"
+    },
+    {
+     "no": 5,
+     "right": "Slå henne inte i ansiktet.",
+     "reference": "Abu Dawud 2142"
+    },
+    {
+     "no": 6,
+     "right": "Förolämpa henne inte.",
+     "reference": "Abu Dawud 2142"
+    },
+    {
+     "no": 7,
+     "right": "Överge henne inte annat än inom hemmet.",
+     "reference": "Abu Dawud 2142"
+    },
+    {
+     "no": 8,
+     "right": "Försumma inte hennes rättigheter genom överdriven extra gudstjänst.",
+     "reference": "Bukhari 5199"
+    },
+    {
+     "no": 9,
+     "right": "Skada henne inte.",
+     "reference": "Koranen 65:6; Koranen 2:231"
+    },
+    {
+     "no": 10,
+     "right": "Hjälp din familj att upprätta bönen och lära sig det de behöver veta.",
+     "reference": "Koranen 66:6"
+    },
+    {
+     "no": 11,
+     "right": "Om du har mer än en hustru, var rättvis mellan dem.",
+     "reference": "Abu Dawud 2133"
+    },
+    {
+     "no": 12,
+     "right": "Delta i hushållsarbetet.",
+     "reference": "Bukhari 676"
+    },
+    {
+     "no": 13,
+     "right": "Behandla henne rättvist och vänligt, även när du ogillar något hos henne.",
+     "reference": "Koranen 4:19"
+    },
+    {
+     "no": 14,
+     "right": "Avslöja inte äktenskapets privata intimiteter för andra.",
+     "reference": "Muslim 1437"
+    },
+    {
+     "no": 15,
+     "right": "När en tvist blir allvarlig, sök en pålitlig förlikningsman; två skiljedomare, en från vardera familjen.",
+     "reference": "Koranen 4:35"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "name": "Andra, tredje, fjärde hustrun",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Behandla alla dina hustrur lika rättvist, annars gifta dig med bara en.",
+     "reference": "Koranen 4:3"
+    },
+    {
+     "no": 2,
+     "right": "Lämna henne inte som i limbo när du inte kan vara helt rättvis i känslor.",
+     "reference": "Koranen 4:129"
+    },
+    {
+     "no": 3,
+     "right": "Gynna inte en hustru på bekostnad av en annan.",
+     "reference": "Abu Dawud 2133"
+    },
+    {
+     "no": 4,
+     "right": "Ge henne en lika stor del av nätterna.",
+     "reference": "Abu Dawud 2135"
+    },
+    {
+     "no": 5,
+     "right": "Ge henne mat och kläder på ett passande sätt.",
+     "reference": "Muslim 1218; Koranen 2:233"
+    },
+    {
+     "no": 6,
+     "right": "Lev med henne vänligt.",
+     "reference": "Koranen 4:19"
+    },
+    {
+     "no": 7,
+     "right": "Låt henne nöja sig genom överenskommelse och avstå från sin dag om hon vill.",
+     "reference": "Bukhari 5212; Koranen 4:128"
+    },
+    {
+     "no": 8,
+     "right": "Behandla henne rättvist på resa genom att dra lott.",
+     "reference": "Bukhari 2593; Muslim 2445"
+    },
+    {
+     "no": 9,
+     "right": "Ge en ny brud hennes extra nätter, och återgå sedan till lika turordning.",
+     "reference": "Bukhari 5213; Muslim 1461"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "name": "Fästman / fästmö",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fria inte över deras förlovning förrän den upphör eller tillstånd ges.",
+     "reference": "Bukhari 5142"
+    },
+    {
+     "no": 2,
+     "right": "Gör inga öppna frieri under väntetiden; använd endast indirekta antydningar.",
+     "reference": "Koranen 2:235"
+    },
+    {
+     "no": 3,
+     "right": "Var ärlig mot dem; den som bedrar hör inte till oss.",
+     "reference": "Muslim 101"
+    },
+    {
+     "no": 4,
+     "right": "Ge ärliga råd om friaren.",
+     "reference": "Muslim 1480"
+    },
+    {
+     "no": 5,
+     "right": "Låt dem se på varandra före äktenskapet, inom gränser.",
+     "reference": "Abu Dawud 2082; Tirmidhi 1087"
+    },
+    {
+     "no": 6,
+     "right": "Se annars på dem endast med sänkta blickar.",
+     "reference": "Koranen 24:30"
+    },
+    {
+     "no": 7,
+     "right": "Var inte ensam med dem före avtalet.",
+     "reference": "Bukhari 5233; Muslim 1341"
+    },
+    {
+     "no": 8,
+     "right": "Be om hennes samtycke; tvinga henne inte.",
+     "reference": "Bukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 9,
+     "right": "Involvera hennes wali.",
+     "reference": "Abu Dawud 2085; Tirmidhi 1101; Ibn Majah 1881"
+    },
+    {
+     "no": 10,
+     "right": "Ge brudgåvan som en gåva.",
+     "reference": "Koranen 4:4"
+    },
+    {
+     "no": 11,
+     "right": "Håll dina löften till dem.",
+     "reference": "Koranen 5:1; Koranen 17:34"
+    },
+    {
+     "no": 12,
+     "right": "Råd dem att be istikhara.",
+     "reference": "Bukhari 1166"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Brud",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Be en tidigare gift kvinna om hennes samtycke före äktenskapet.",
+     "reference": "Bukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 2,
+     "right": "Sök en jungfrus tillåtelse före äktenskapet.",
+     "reference": "Bukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 3,
+     "right": "Betrakta en jungfrus tystnad som hennes samtycke.",
+     "reference": "Bukhari 5136"
+    },
+    {
+     "no": 4,
+     "right": "Ge henne en wali, eftersom äktenskapet kräver en för att vara giltigt.",
+     "reference": "Abu Dawud 2085; Tirmidhi 1101; Ibn Majah 1881"
+    },
+    {
+     "no": 5,
+     "right": "Om ingen lämplig wali finns, låt härskaren eller domaren fungera som wali.",
+     "reference": "Abu Dawud 2083; Tirmidhi 1102; Ibn Majah 1879"
+    },
+    {
+     "no": 6,
+     "right": "Hindra inte en lämplig man som hon accepterar utan giltig orsak.",
+     "reference": "Koranen 2:232"
+    },
+    {
+     "no": 7,
+     "right": "Ge henne mahr; den är enbart hennes och måste ges frivilligt.",
+     "reference": "Koranen 4:4"
+    },
+    {
+     "no": 8,
+     "right": "Ta inget av hennes mahr utan hennes fria, frivilliga samtycke.",
+     "reference": "Koranen 4:4; Koranen 4:20"
+    },
+    {
+     "no": 9,
+     "right": "Om ingen mahr bestämdes, ge henne en mahr likt den hos kvinnor i hennes familj.",
+     "reference": "Abu Dawud 2114; Tirmidhi 1145; Nasa'i 3354"
+    },
+    {
+     "no": 10,
+     "right": "Om du skiljer dig från henne före fullbordandet utan bestämd mahr, ge henne en rimlig gåva.",
+     "reference": "Koranen 2:236"
+    },
+    {
+     "no": 11,
+     "right": "Om du skiljer dig från henne före fullbordandet med bestämd mahr, ge henne hälften av den.",
+     "reference": "Koranen 2:237"
+    },
+    {
+     "no": 12,
+     "right": "Uppfyll de giltiga villkor som överenskommits i avtalet.",
+     "reference": "Bukhari 2721; Muslim 1418"
+    },
+    {
+     "no": 13,
+     "right": "Hedra äktenskapet som ett fast förbund och behandla henne vänligt.",
+     "reference": "Koranen 4:21; Koranen 4:19"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "name": "Frånskild kvinna",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Genomför skilsmässan med heder; använd den aldrig för att skada henne.",
+     "reference": "Koranen 2:231"
+    },
+    {
+     "no": 2,
+     "right": "Driv inte ut henne ur hemmet under en återkallbar iddah.",
+     "reference": "Koranen 65:1"
+    },
+    {
+     "no": 3,
+     "right": "Ge henne bostad under en återkallbar iddah; försörj henne om hon är gravid.",
+     "reference": "Koranen 65:6; Koranen 2:233"
+    },
+    {
+     "no": 4,
+     "right": "Om hon är gravid, ge henne underhåll och bostad till förlossningen.",
+     "reference": "Koranen 65:6"
+    },
+    {
+     "no": 5,
+     "right": "Efter fullbordandet, betala hela den överenskomna mahren.",
+     "reference": "Koranen 4:20; Koranen 2:229"
+    },
+    {
+     "no": 6,
+     "right": "Om du skiljer dig från henne före fullbordandet med bestämd mahr, ge henne hälften.",
+     "reference": "Koranen 2:237"
+    },
+    {
+     "no": 7,
+     "right": "Ge henne en skilsmässogåva.",
+     "reference": "Koranen 2:241; Koranen 2:236"
+    },
+    {
+     "no": 8,
+     "right": "Låt hennes egna pengar, lön och egendom förbli hennes.",
+     "reference": "Koranen 4:32"
+    },
+    {
+     "no": 9,
+     "right": "Ta inte tillbaka det du gav henne, utom vid khul' med hennes samtycke.",
+     "reference": "Koranen 4:20; Koranen 2:229"
+    },
+    {
+     "no": 10,
+     "right": "Ta tillbaka henne endast för försoning, inte för att skada henne.",
+     "reference": "Koranen 2:228; Koranen 2:231"
+    },
+    {
+     "no": 11,
+     "right": "Hindra henne inte från att gifta om sig efter hennes iddah.",
+     "reference": "Koranen 2:232"
+    },
+    {
+     "no": 12,
+     "right": "Betala rättvist underhåll för den ammande modern och barnet; skada ingen av dem på grund av barnet.",
+     "reference": "Koranen 2:233"
+    },
+    {
+     "no": 13,
+     "right": "Skiljas med vänlighet; skada eller förtryck henne inte.",
+     "reference": "Koranen 2:229"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "name": "Frånskild make",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt honom ta tillbaka sin hustru under en återkallbar iddah utan nytt avtal.",
+     "reference": "Koranen 2:228"
+    },
+    {
+     "no": 2,
+     "right": "Låt honom ta tillbaka henne eller släppa henne med vänlighet.",
+     "reference": "Koranen 65:2; Koranen 2:229"
+    },
+    {
+     "no": 3,
+     "right": "Skada inte fadern på grund av hans barn; besluta om avvänjning och omvårdnad genom ömsesidigt samråd.",
+     "reference": "Koranen 2:233"
+    },
+    {
+     "no": 4,
+     "right": "Låt honom gifta sig med en annan kvinna (upp till fyra, rättvist), men inte med kvinnor som är förbjudna för honom.",
+     "reference": "Koranen 4:3; Koranen 4:23"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "name": "Änka",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt henne bo kvar i hemmet där hon bodde när hennes man dog tills iddah är över.",
+     "reference": "Abu Dawud 2300; Tirmidhi 1204; Nasa'i 3529"
+    },
+    {
+     "no": 2,
+     "right": "Ge henne en åttondel om han lämnade barn, en fjärdedel om han inte gjorde det.",
+     "reference": "Koranen 4:12"
+    },
+    {
+     "no": 3,
+     "right": "Betala dödsboets skulder, inklusive obetald mahr, innan arvet delas.",
+     "reference": "Koranen 4:12"
+    },
+    {
+     "no": 4,
+     "right": "Om han dog före fullbordandet utan bestämd mahr, ge henne en jämförbar mahr.",
+     "reference": "Abu Dawud 2114; Tirmidhi 1145; Nasa'i 3354"
+    },
+    {
+     "no": 5,
+     "right": "Om han dog före fullbordandet utan bestämd mahr, låt henne ärva.",
+     "reference": "Abu Dawud 2114; Tirmidhi 1145; Nasa'i 3354"
+    },
+    {
+     "no": 6,
+     "right": "Pressa henne inte att ge tillbaka något av det du gav henne, till exempel hennes mahr.",
+     "reference": "Koranen 4:19"
+    },
+    {
+     "no": 7,
+     "right": "Ärv henne inte som egendom och hindra henne inte från att gifta sig.",
+     "reference": "Koranen 4:19"
+    },
+    {
+     "no": 8,
+     "right": "Efter iddah, låt henne gifta sig med vem hon vill.",
+     "reference": "Koranen 2:234"
+    },
+    {
+     "no": 9,
+     "right": "Fria endast indirekt till henne under iddah, aldrig uttryckligen.",
+     "reference": "Koranen 2:235"
+    },
+    {
+     "no": 10,
+     "right": "Lämna ett testamente som ger henne ett års försörjning och bostad där hon lämnar frivilligt; en fråga med mansukh/ikhtilaf.",
+     "reference": "Koranen 2:240"
+    },
+    {
+     "no": 11,
+     "right": "Sträva efter att försörja änkor; de som gör det är som de som strävar på Allahs väg.",
+     "reference": "Bukhari 5353; Muslim 2982"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Änkeman",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge honom hälften av hans hustrus kvarlåtenskap om hon inte lämnade något barn, en fjärdedel om hon gjorde det.",
+     "reference": "Koranen 4:12"
+    },
+    {
+     "no": 2,
+     "right": "Hjälp honom; de som tar hand om de behövande belönas.",
+     "reference": "Bukhari 6006"
+    },
+    {
+     "no": 3,
+     "right": "Låt honom gifta om sig; han får inte gifta sig med kvinnor som är förbjudna för honom.",
+     "reference": "Koranen 4:23"
+    },
+    {
+     "no": 4,
+     "right": "Behandla honom med värdighet och såra honom inte med skvaller.",
+     "reference": "Koranen 49:11-12"
+    },
+    {
+     "no": 5,
+     "right": "Skydda hans äganderätt; ta den inte orättmätigt.",
+     "reference": "Koranen 4:29"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "name": "Kvinna som söker khul'",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt henne söka khul' när hon har en bestående motvilja och fruktar att inte kunna uppfylla sin makes rättigheter.",
+     "reference": "Bukhari 5273"
+    },
+    {
+     "no": 2,
+     "right": "Tillåt henne att betala ersättning för sin frigörelse.",
+     "reference": "Koranen 2:229"
+    },
+    {
+     "no": 3,
+     "right": "Tvinga inte fram ersättning genom hot eller utnyttjande; den måste vara fritt överenskommen.",
+     "reference": "Koranen 4:19"
+    },
+    {
+     "no": 4,
+     "right": "Ta inte ersättning som överstiger den mahr hon fick.",
+     "reference": "Bukhari 5273; Ibn Majah 2056"
+    },
+    {
+     "no": 5,
+     "right": "Skada henne inte för att pressa ut betalning; det är otillåtet.",
+     "reference": "Koranen 4:19"
+    },
+    {
+     "no": 6,
+     "right": "Om du vägrar, låt henne föra ärendet till en domare.",
+     "reference": "Bukhari 5273"
+    },
+    {
+     "no": 7,
+     "right": "Ge henne underhåll och bostad medan hon är gravid.",
+     "reference": "Koranen 65:6"
+    },
+    {
+     "no": 8,
+     "right": "Upphäv inte hennes barns vårdnad och underhåll som pris för khul'.",
+     "reference": "Koranen 2:233"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Svärmor",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gifta dig inte med din hustrus mor; hon är för alltid förbjuden för dig.",
+     "reference": "Koranen 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Behandla henne med vänlighet och goda seder, som en del av att upprätthålla släktband.",
+     "reference": "Bukhari 5985; Muslim 2555"
+    },
+    {
+     "no": 3,
+     "right": "Lev med hustruns familj i gott sällskap och tala väl om dem.",
+     "reference": "Koranen 2:83"
+    },
+    {
+     "no": 4,
+     "right": "Tala gott om henne eller var tyst.",
+     "reference": "Bukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Hälsa på, besök och hjälp henne utan misstänksamhet; hon är en mahram.",
+     "reference": "Koranen 4:23"
+    },
+    {
+     "no": 6,
+     "right": "Förolämpa eller förtala henne inte.",
+     "reference": "Koranen 49:11-12"
+    },
+    {
+     "no": 7,
+     "right": "Samarbeta med henne i rättfärdighet, inte i synd.",
+     "reference": "Koranen 5:2"
+    },
+    {
+     "no": 8,
+     "right": "Upprätthåll släktband med henne; den som bryter dem kommer inte in i Paradiset.",
+     "reference": "Bukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 9,
+     "right": "Om hon är fattig, ge henne välgörenhet, som räknas som både välgörenhet och släktband.",
+     "reference": "Tirmidhi 658; Nasa'i 2582"
+    },
+    {
+     "no": 10,
+     "right": "Skada henne inte genom falsk anklagelse.",
+     "reference": "Koranen 24:23"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "name": "Svärfar",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gifta dig inte med din makes far.",
+     "reference": "Koranen 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Behandla honom som för alltid förbjuden för dig, liksom han är för sin sons hustru.",
+     "reference": "Koranen 4:23"
+    },
+    {
+     "no": 3,
+     "right": "Behandla honom med vänlighet och upprätthåll släktband.",
+     "reference": "Bukhari 5985; Muslim 2555"
+    },
+    {
+     "no": 4,
+     "right": "Umgås med honom utan misstänksamhet som en mahram.",
+     "reference": "Koranen 24:31"
+    },
+    {
+     "no": 5,
+     "right": "Förolämpa eller förtala honom inte.",
+     "reference": "Koranen 49:11-12"
+    },
+    {
+     "no": 6,
+     "right": "Behandla honom rättvist i varje tvist.",
+     "reference": "Koranen 4:58"
+    },
+    {
+     "no": 7,
+     "right": "Skada honom inte; en muslim är den från vars händer och tunga andra är trygga.",
+     "reference": "Bukhari 10; Muslim 40"
+    },
+    {
+     "no": 8,
+     "right": "Hedra honom som en äldre.",
+     "reference": "Tirmidhi 1919"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "name": "Måg / svärdotter",
+   "group": "C",
+   "group_name": "Äktenskap",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gifta dig inte med din sons hustru; hon är för alltid förbjuden.",
+     "reference": "Koranen 4:23"
+    },
+    {
+     "no": 2,
+     "right": "Gifta dig inte med din hustrus dotter när äktenskapet med modern har fullbordats.",
+     "reference": "Koranen 4:23"
+    },
+    {
+     "no": 3,
+     "right": "Behandla din svärdotter som en mahram.",
+     "reference": "Koranen 4:23; Koranen 24:31"
+    },
+    {
+     "no": 4,
+     "right": "Tala vänligt till de nya svärföräldrarna och bemöt dem med gemenskap.",
+     "reference": "Koranen 2:83"
+    },
+    {
+     "no": 5,
+     "right": "Håll goda band med släktingar och bryt inte med dem.",
+     "reference": "Bukhari 5985; Muslim 2555"
+    },
+    {
+     "no": 6,
+     "right": "Förtala eller förolämpa dem inte.",
+     "reference": "Koranen 49:11-12"
+    },
+    {
+     "no": 7,
+     "right": "Skada dem inte; en muslim är den från vars händer och tunga andra är trygga.",
+     "reference": "Bukhari 10; Muslim 40"
+    },
+    {
+     "no": 8,
+     "right": "Behandla dem rättvist och ge varje familj sitt.",
+     "reference": "Koranen 4:58"
+    },
+    {
+     "no": 9,
+     "right": "Hjälp dem i goda gärningar.",
+     "reference": "Koranen 5:2"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "name": "Bror",
+   "group": "D",
+   "group_name": "Utökad familj",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Stifta fred mellan de troende, som är bröder.",
+     "reference": "Koranen 49:10"
+    },
+    {
+     "no": 2,
+     "right": "Gör inte din bror orätt och överge honom inte.",
+     "reference": "Bukhari 2442; Muslim 2580"
+    },
+    {
+     "no": 3,
+     "right": "Hjälp din bror i hans nöd; den som hjälper sin brors behov, honom hjälper Allah.",
+     "reference": "Bukhari 2442; Muslim 2580"
+    },
+    {
+     "no": 4,
+     "right": "Låt honom ärva dig om du dör utan barn eller föräldrar.",
+     "reference": "Koranen 4:176"
+    },
+    {
+     "no": 5,
+     "right": "Ge en bror hans andel, två mot en jämfört med systrar.",
+     "reference": "Koranen 4:176"
+    },
+    {
+     "no": 6,
+     "right": "Håll kontakt med honom; bryt inte släktbanden.",
+     "reference": "Bukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 7,
+     "right": "Undvik honom inte mer än tre dagar.",
+     "reference": "Bukhari 6077; Muslim 2560"
+    },
+    {
+     "no": 8,
+     "right": "Önska honom det du önskar dig själv.",
+     "reference": "Bukhari 13; Muslim 45"
+    },
+    {
+     "no": 9,
+     "right": "Avundas, hata eller spionera inte på honom.",
+     "reference": "Bukhari 6064"
+    },
+    {
+     "no": 10,
+     "right": "Förtala honom inte.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 11,
+     "right": "Försörj en bror i nöd om du kan och han är fattig.",
+     "reference": "Nasa'i 2582"
+    },
+    {
+     "no": 12,
+     "right": "Gör en rättvis uppgörelse i tvister mellan bröder.",
+     "reference": "Koranen 49:9-10"
+    },
+    {
+     "no": 13,
+     "right": "Bryt inte ditt löfte till honom.",
+     "reference": "Koranen 5:1"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "name": "Syster",
+   "group": "D",
+   "group_name": "Utökad familj",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Fostra henne väl och ha tålamod med henne.",
+     "reference": "Tirmidhi 1916"
+    },
+    {
+     "no": 2,
+     "right": "Ge henne hälften av en brors arvsandel.",
+     "reference": "Koranen 4:176"
+    },
+    {
+     "no": 3,
+     "right": "Bryt inte banden med henne.",
+     "reference": "Bukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 4,
+     "right": "Förtala eller anklaga henne inte falskt.",
+     "reference": "Koranen 24:4"
+    },
+    {
+     "no": 5,
+     "right": "Försörj henne om hon är fattig och i nöd.",
+     "reference": "Nasa'i 2582"
+    },
+    {
+     "no": 6,
+     "right": "Gift inte bort henne utan hennes samtycke.",
+     "reference": "Bukhari 5136; Muslim 1419"
+    },
+    {
+     "no": 7,
+     "right": "Ge henne den mahr hon har rätt till och ta den inte.",
+     "reference": "Koranen 4:4"
+    },
+    {
+     "no": 8,
+     "right": "Var rättvis mellan söner och döttrar i gåvor; gynna inte söner.",
+     "reference": "Bukhari 2587; Muslim 1623"
+    },
+    {
+     "no": 9,
+     "right": "Behandla henne som en jämbördig motsvarighet till män.",
+     "reference": "Abu Dawud 236; Tirmidhi 113"
+    },
+    {
+     "no": 10,
+     "right": "Följ henne när hon reser.",
+     "reference": "Bukhari 1862; Muslim 1341"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "name": "Tvilling / syskon i allmänhet",
+   "group": "D",
+   "group_name": "Utökad familj",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Avundas honom eller henne inte.",
+     "reference": "Koranen 12:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Stifta fred bland syskon, ty de troende är bröder.",
+     "reference": "Koranen 49:10"
+    },
+    {
+     "no": 3,
+     "right": "Bryt inte släktbanden.",
+     "reference": "Bukhari 5984; Muslim 2556"
+    },
+    {
+     "no": 4,
+     "right": "Hata eller avundas inte honom eller henne.",
+     "reference": "Bukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Undvik inte ett syskon mer än tre nätter.",
+     "reference": "Bukhari 6077; Muslim 2560"
+    },
+    {
+     "no": 6,
+     "right": "Ge syskon deras arvsandel så som den är fastställd i Koranen.",
+     "reference": "Koranen 4:11-12; Koranen 4:176"
+    },
+    {
+     "no": 7,
+     "right": "Förlåt ett syskons oförrätter.",
+     "reference": "Koranen 12:92"
+    },
+    {
+     "no": 8,
+     "right": "Hjälp varandra i det goda.",
+     "reference": "Koranen 5:2"
+    },
+    {
+     "no": 9,
+     "right": "Skvallra inte och spionera inte på varandra.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 10,
+     "right": "Håll löften mellan syskon.",
+     "reference": "Koranen 5:1"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "name": "Farbror (amm)",
+   "group": "D",
+   "group_name": "Utökad familj",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Behandla honom med den respekt som en far förtjänar.",
+     "reference": "Muslim 983"
+    },
+    {
+     "no": 2,
+     "right": "Upprätthåll släktbanden med honom och bryt dem inte.",
+     "reference": "Bukhari 5984; Koranen 47:22"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "name": "Faster",
+   "group": "D",
+   "group_name": "Utökad familj",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Upprätthåll släktbanden med henne och bryt dem inte.",
+     "reference": "Bukhari 5984; Koranen 47:22"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "name": "Morbror (khal)",
+   "group": "D",
+   "group_name": "Utökad familj",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Upprätthåll släktbanden med honom och bryt dem inte.",
+     "reference": "Bukhari 5984; Koranen 47:22"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "name": "Moster (khala)",
+   "group": "D",
+   "group_name": "Utökad familj",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Behandla henne som en mor, särskilt när det gäller vårdnad.",
+     "reference": "Abu Dawud 2278"
+    },
+    {
+     "no": 2,
+     "right": "Behandla henne vänligt, särskilt när man inte har någon mor; det är en bot för en svår synd.",
+     "reference": "Tirmidhi 1904"
+    },
+    {
+     "no": 3,
+     "right": "Upprätthåll banden med henne och bryt dem aldrig.",
+     "reference": "Bukhari 5984; Koranen 47:22"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "name": "Kusin",
+   "group": "D",
+   "group_name": "Utökad familj",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bryt inte släktbanden med honom eller henne.",
+     "reference": "Bukhari 5984"
+    },
+    {
+     "no": 2,
+     "right": "Ge honom eller henne företräde som blodsfrände framför andra troende i arv.",
+     "reference": "Koranen 8:75; Koranen 33:6"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "name": "Brorson/systerson och brorsdotter/systerdotter",
+   "group": "D",
+   "group_name": "Utökad familj",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Upprätthåll släktbanden med dem och bryt dem inte.",
+     "reference": "Bukhari 5984; Koranen 47:22"
+    },
+    {
+     "no": 2,
+     "right": "Ge dem företräde som blodsfränder framför andra troende i arv.",
+     "reference": "Koranen 8:75; Koranen 33:6"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "name": "Släktingar (alla anhöriga)",
+   "group": "D",
+   "group_name": "Utökad familj",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Håll kontakt med släktingar; att bryta den är en stor synd.",
+     "reference": "Bukhari 5984; Muslim 2556; Koranen 47:22-23"
+    },
+    {
+     "no": 2,
+     "right": "Hedra din avlidne fars nära och vänner.",
+     "reference": "Muslim 2552"
+    },
+    {
+     "no": 3,
+     "right": "Håll kontakten som gudstjänst för Allahs skull, inte bara för vänlighet man fått.",
+     "reference": "Koranen 4:1; Koranen 13:21"
+    },
+    {
+     "no": 4,
+     "right": "Fortsätt hålla kontakten även när släktingar bryter den.",
+     "reference": "Bukhari 5991"
+    },
+    {
+     "no": 5,
+     "right": "Ge välgörenhet till en behövande släkting; det räknas som välgörenhet och släktband.",
+     "reference": "Tirmidhi 658; Nasa'i 2582; Ibn Majah 1844"
+    },
+    {
+     "no": 6,
+     "right": "Ge välgörenhet till en släkting, vilket räknas dubbelt.",
+     "reference": "Tirmidhi 658; Nasa'i 2582; Ibn Majah 1844"
+    },
+    {
+     "no": 7,
+     "right": "Försona släktingar när en tvist uppstår.",
+     "reference": "Koranen 49:10"
+    },
+    {
+     "no": 8,
+     "right": "Hälsa först på en släkting när ni möts, även efter en tvist.",
+     "reference": "Bukhari 6077; Muslim 2560"
+    },
+    {
+     "no": 9,
+     "right": "Håll kontakt med en icke-muslimsk släkting genom tillåten vänlighet, utan att lyda dem i synd.",
+     "reference": "Bukhari 2620; Muslim 1003; Koranen 60:8"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "name": "Granne bredvid",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Var vänlig mot grannar; vänlighet mot dem är påbjuden.",
+     "reference": "Koranen 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Ge grannars rättigheter stor vikt.",
+     "reference": "Bukhari 6014; Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Behandla din granne väl, vilket är en del av tron.",
+     "reference": "Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Skada inte din granne.",
+     "reference": "Bukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Gör inte din granne otrygg genom din skada.",
+     "reference": "Bukhari 6016; Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Spionera inte på grannen och titta inte in i hans hem.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Spela inte in grannens samtal.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Förtala inte grannen och avslöja inte hans privata angelägenheter.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Lägg till extra buljong när du lagar mat.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Se efter dina grannar när du lagar mat.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Förringa inte en gåva till en granne, även en liten.",
+     "reference": "Bukhari 2566; Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Gör inte en icke-muslimsk granne orätt, skada honom inte och se inte ned på honom.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Visa en icke-muslimsk granne sedvanlig vänlighet och handla rättvist mot honom.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Skicka mat till en icke-muslimsk granne också.",
+     "reference": "Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Ge företräde åt den närmaste grannen, sedan nästa närmaste.",
+     "reference": "Bukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "name": "Granne längre bort",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Var vänlig mot grannar; vänlighet mot dem är påbjuden.",
+     "reference": "Koranen 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Ge grannars rättigheter stor vikt.",
+     "reference": "Bukhari 6014; Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Behandla din granne väl, vilket är en del av tron.",
+     "reference": "Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Skada inte din granne.",
+     "reference": "Bukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Gör inte din granne otrygg genom din skada.",
+     "reference": "Bukhari 6016; Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Spionera inte på grannen och titta inte in i hans hem.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Spela inte in grannens samtal.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Förtala inte grannen och avslöja inte hans privata angelägenheter.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Lägg till extra buljong när du lagar mat.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Se efter dina grannar när du lagar mat.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Förringa inte en gåva till en granne, även en liten.",
+     "reference": "Bukhari 2566; Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Gör inte en icke-muslimsk granne orätt, skada honom inte och se inte ned på honom.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Visa en icke-muslimsk granne sedvanlig vänlighet och handla rättvist mot honom.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Skicka mat till en icke-muslimsk granne också.",
+     "reference": "Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Ge företräde åt den närmaste grannen, sedan nästa närmaste.",
+     "reference": "Bukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "name": "Icke-muslimsk granne",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Var vänlig mot grannar; vänlighet mot dem är påbjuden.",
+     "reference": "Koranen 4:36"
+    },
+    {
+     "no": 2,
+     "right": "Ge grannars rättigheter stor vikt.",
+     "reference": "Bukhari 6014; Muslim 2624"
+    },
+    {
+     "no": 3,
+     "right": "Behandla din granne väl, vilket är en del av tron.",
+     "reference": "Muslim 47"
+    },
+    {
+     "no": 4,
+     "right": "Skada inte din granne.",
+     "reference": "Bukhari 6018; Muslim 47"
+    },
+    {
+     "no": 5,
+     "right": "Gör inte din granne otrygg genom din skada.",
+     "reference": "Bukhari 6016; Muslim 46"
+    },
+    {
+     "no": 6,
+     "right": "Spionera inte på grannen och titta inte in i hans hem.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Spela inte in grannens samtal.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Förtala inte grannen och avslöja inte hans privata angelägenheter.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 9,
+     "right": "Lägg till extra buljong när du lagar mat.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 10,
+     "right": "Se efter dina grannar när du lagar mat.",
+     "reference": "Muslim 2625"
+    },
+    {
+     "no": 11,
+     "right": "Förringa inte en gåva till en granne, även en liten.",
+     "reference": "Bukhari 2566; Muslim 1030"
+    },
+    {
+     "no": 12,
+     "right": "Gör inte en icke-muslimsk granne orätt, skada honom inte och se inte ned på honom.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 13,
+     "right": "Visa en icke-muslimsk granne sedvanlig vänlighet och handla rättvist mot honom.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 14,
+     "right": "Skicka mat till en icke-muslimsk granne också.",
+     "reference": "Tirmidhi 1943"
+    },
+    {
+     "no": 15,
+     "right": "Ge företräde åt den närmaste grannen, sedan nästa närmaste.",
+     "reference": "Bukhari 2259"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "name": "Gäst",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hedra honom generöst.",
+     "reference": "Bukhari 6019; Bukhari 6135; Muslim 48"
+    },
+    {
+     "no": 2,
+     "right": "Ge honom en särskilt god måltid under ett dygn.",
+     "reference": "Bukhari 6135; Abu Dawud 3748"
+    },
+    {
+     "no": 3,
+     "right": "Ta emot honom i tre dagar; allt därutöver räknas som välgörenhet.",
+     "reference": "Bukhari 6019; Bukhari 6135; Abu Dawud 3748"
+    },
+    {
+     "no": 4,
+     "right": "Välkomna och hälsa honom.",
+     "reference": "Koranen 51:24-27"
+    },
+    {
+     "no": 5,
+     "right": "Besvara hans hälsning.",
+     "reference": "Koranen 51:24-27"
+    },
+    {
+     "no": 6,
+     "right": "Servera honom mat villigt och erbjud den med artighet.",
+     "reference": "Koranen 51:26-27"
+    },
+    {
+     "no": 7,
+     "right": "Ge gästen vad han har rätt till, annars kan han ta det av dig.",
+     "reference": "Bukhari 2461; Bukhari 6137; Muslim 1727"
+    },
+    {
+     "no": 8,
+     "right": "Säg något gott eller var tyst i hans närvaro.",
+     "reference": "Muslim 48; Bukhari 6019"
+    },
+    {
+     "no": 9,
+     "right": "Var god mot gästen.",
+     "reference": "Muslim 48; Bukhari 6019"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "name": "Värd",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Stanna inte så länge att du blir en börda för värden.",
+     "reference": "Bukhari 6135; Abu Dawud 3748"
+    },
+    {
+     "no": 2,
+     "right": "Kräv inte gästfrihet utöver tre dagar; det är välgörenhet, inte en skyldighet.",
+     "reference": "Bukhari 6019; Bukhari 6135"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "name": "Resenär (ibn al-sabil)",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge honom hans del av zakatmedlen.",
+     "reference": "Koranen 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Ge honom av sina tillgångar som en del av rättfärdigheten.",
+     "reference": "Koranen 2:177"
+    },
+    {
+     "no": 3,
+     "right": "Var vänlig mot den behövande resenären.",
+     "reference": "Koranen 4:36"
+    },
+    {
+     "no": 4,
+     "right": "Ge överskottsproviant till honom om han inte har någon.",
+     "reference": "Muslim 1728"
+    },
+    {
+     "no": 5,
+     "right": "Ta emot honom i ett dygn med en bättre måltid, upp till tre dagar.",
+     "reference": "Bukhari 6135; Abu Dawud 3748"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "name": "Främling / nykomling",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hälsa honom och besvara hans hälsning.",
+     "reference": "Koranen 51:25"
+    },
+    {
+     "no": 2,
+     "right": "Behandla honom vänligt; versen omfattar grannar nära och långt borta samt resenärer.",
+     "reference": "Koranen 4:36"
+    },
+    {
+     "no": 3,
+     "right": "Hedra honom som gäst.",
+     "reference": "Bukhari 6019; Muslim 48"
+    },
+    {
+     "no": 4,
+     "right": "Förtryck honom inte.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Önska honom det du själv vill ha.",
+     "reference": "Bukhari 13"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "name": "Medmuslim",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hälsa på honom när du möter honom.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 2,
+     "right": "Ta emot hans inbjudan.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 3,
+     "right": "Ge honom uppriktigt råd när han ber om det.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 4,
+     "right": "Säg \"Allah förbarme sig över dig\" när han nyser och prisar Allah.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 5,
+     "right": "Besök honom när han är sjuk.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 6,
+     "right": "Följ hans begravning när han dör.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 7,
+     "right": "Skapa fred mellan bröder i tron.",
+     "reference": "Koranen 49:10"
+    },
+    {
+     "no": 8,
+     "right": "Var hans allierade, uppmana till det goda och förbjud det onda.",
+     "reference": "Koranen 9:71"
+    },
+    {
+     "no": 9,
+     "right": "Förtryck honom inte.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 10,
+     "right": "Överlämna honom inte åt en förtryckare.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 11,
+     "right": "Lätta hans nöd.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 12,
+     "right": "Tillgodose hans behov.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 13,
+     "right": "Dölj hans fel.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 14,
+     "right": "Önska honom det du önskar dig själv.",
+     "reference": "Bukhari 13"
+    },
+    {
+     "no": 15,
+     "right": "Gör honom inte orätt, överge honom inte och se inte ner på honom.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 16,
+     "right": "Betrakta hans blod, egendom och heder som okränkbara.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 17,
+     "right": "Hjälp honom och rekommendera honom när han ber om hjälp.",
+     "reference": "Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "name": "Vän",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Grunda din vänskap på gudsfruktan, för nära vänskap blir fiendskap på domens dag, utom bland de rättfärdiga.",
+     "reference": "Koranen 43:67"
+    },
+    {
+     "no": 2,
+     "right": "Var hans allierade, uppmana till det goda och förbjud det onda.",
+     "reference": "Koranen 9:71"
+    },
+    {
+     "no": 3,
+     "right": "Önska honom det du önskar dig själv.",
+     "reference": "Bukhari 13"
+    },
+    {
+     "no": 4,
+     "right": "Förtryck honom inte och överge honom inte åt en förtryckare.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Tillgodose hans behov.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 6,
+     "right": "Lätta hans nöd.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 7,
+     "right": "Dölj hans fel.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 8,
+     "right": "Hälsa på honom.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 9,
+     "right": "Ta emot hans inbjudan.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 10,
+     "right": "Ge honom råd.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 11,
+     "right": "Besök honom när han är sjuk.",
+     "reference": "Muslim 2162b"
+    },
+    {
+     "no": 12,
+     "right": "Hjälp honom när han ber om det.",
+     "reference": "Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "name": "Fiende / motståndare",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Var rättvis mot honom även när du ogillar honom; låt inte hat driva dig till orättvisa.",
+     "reference": "Koranen 5:8"
+    },
+    {
+     "no": 2,
+     "right": "Samarbeta inte i aggression och låt inte fientlighet mot en grupp få dig att överskrida gränserna.",
+     "reference": "Koranen 5:2"
+    },
+    {
+     "no": 3,
+     "right": "Visa vänlighet och rättvisa mot dem som inte har bekämpat dig på grund av religionen eller drivit ut dig.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 4,
+     "right": "Ge skydd åt den som ber om tillflykt, låt honom höra budskapet och för honom sedan i säkerhet.",
+     "reference": "Koranen 9:6"
+    },
+    {
+     "no": 5,
+     "right": "Döda inte kvinnor och barn i krig.",
+     "reference": "Bukhari 3015"
+    },
+    {
+     "no": 6,
+     "right": "Förtryck honom inte; förtryck blir mörker på uppståndelsens dag.",
+     "reference": "Bukhari 2447"
+    },
+    {
+     "no": 7,
+     "right": "Ge fången mat av vänlighet, utan att vänta dig belöning eller tack.",
+     "reference": "Koranen 76:8-9"
+    },
+    {
+     "no": 8,
+     "right": "Frige fången.",
+     "reference": "Bukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "name": "Muslimsk minoritet i ett land",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hjälp dem i religiösa frågor om de ber om det, utom mot ett folk som är bundet av ett fördrag.",
+     "reference": "Koranen 8:72"
+    },
+    {
+     "no": 2,
+     "right": "Håll fast vid varandra och splittras inte; ge enighet och ömsesidigt stöd.",
+     "reference": "Koranen 3:103"
+    },
+    {
+     "no": 3,
+     "right": "Stöd dem såsom delarna i en byggnad stärker varandra.",
+     "reference": "Bukhari 6026"
+    },
+    {
+     "no": 4,
+     "right": "Gör inte en muslimsk broder orätt och överge honom inte åt en missdådare.",
+     "reference": "Bukhari 2442; Muslim 2580"
+    },
+    {
+     "no": 5,
+     "right": "Betrakta deras liv, egendom och heder som heliga.",
+     "reference": "Bukhari 1739"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "name": "De troende som en enda gemenskap",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Försona de troende, som är bröder.",
+     "reference": "Koranen 49:10"
+    },
+    {
+     "no": 2,
+     "right": "Gör inte narr av dem och förolämpa dem inte med kränkande öknamn.",
+     "reference": "Koranen 49:11"
+    },
+    {
+     "no": 3,
+     "right": "Undvik överdriven misstänksamhet, spionerande och förtal.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 4,
+     "right": "Gör inte en medmuslim orätt och överge honom inte åt en missdådare.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 5,
+     "right": "Tillgodose din brors behov.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 6,
+     "right": "Lätta en muslims nöd.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 7,
+     "right": "Dölj en muslims fel.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 8,
+     "right": "Avundas, hata eller vänd inte ryggen åt varandra.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 9,
+     "right": "Se inte ner på en muslim.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 10,
+     "right": "Betrakta en muslims blod, egendom och heder som okränkbara.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 11,
+     "right": "Undvik misstänksamhet, spionerande, svartsjuka och att bryta relationer.",
+     "reference": "Bukhari 6064"
+    },
+    {
+     "no": 12,
+     "right": "Betrakta deras liv, egendom och heder som heliga.",
+     "reference": "Bukhari 1739"
+    },
+    {
+     "no": 13,
+     "right": "Hjälp varandra som delarna i en byggnad.",
+     "reference": "Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "name": "Medpassagerare på en resa",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sänk blicken på vägen och på samlingsplatsen.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 2,
+     "right": "Avstå från att skada andra.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 3,
+     "right": "Besvara hälsningar.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 4,
+     "right": "Uppmana till det goda och förbjud det onda.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 5,
+     "right": "Hjälp honom med hans riddjur eller bagage; det är en välgärning.",
+     "reference": "Bukhari 2989"
+    },
+    {
+     "no": 6,
+     "right": "Få inte någon annan att resa sig från sin plats för att sätta dig där.",
+     "reference": "Bukhari 6269"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "name": "Människor i en kö / på offentlig plats",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Samarbeta i det goda och samarbeta inte i det onda.",
+     "reference": "Koranen 5:2"
+    },
+    {
+     "no": 2,
+     "right": "Få inte någon annan att resa sig från sin plats för att sätta dig i den.",
+     "reference": "Bukhari 6269"
+    },
+    {
+     "no": 3,
+     "right": "Avstå från att skada andra på allmänna platser.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 4,
+     "right": "Besvara hälsningar på offentliga platser.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Avstå från att skada andra på vägen.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 6,
+     "right": "Döm rättvist mellan människor offentligt.",
+     "reference": "Bukhari 2989"
+    },
+    {
+     "no": 7,
+     "right": "Hjälp andra offentligt.",
+     "reference": "Bukhari 2989"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "name": "Invånare på en gata/i en stad",
+   "group": "E",
+   "group_name": "Grannar och samhälle",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ta bort skadliga saker från muslimernas vägar.",
+     "reference": "Muslim 2618a"
+    },
+    {
+     "no": 2,
+     "right": "Ta bort en törnig gren från vägen; det ger Allahs tack och förlåtelse.",
+     "reference": "Muslim 1914"
+    },
+    {
+     "no": 3,
+     "right": "Ta bort ett skadligt föremål från vägen; det är en välgärning.",
+     "reference": "Bukhari 2989"
+    },
+    {
+     "no": 4,
+     "right": "Uträtta inte dina behov på människors vägar eller i deras skugga.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 5,
+     "right": "Ge gatan dess rättigheter: sänk blicken.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 6,
+     "right": "Ge gatan dess rättigheter: gör ingen skada.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 7,
+     "right": "Ge gatan dess rättigheter: besvara hälsningar.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 8,
+     "right": "Ge gatan dess rättigheter: uppmana till det goda.",
+     "reference": "Bukhari 2465; Muslim 2121a"
+    },
+    {
+     "no": 9,
+     "right": "Skada inte din granne; håll honom trygg från ditt onda, för den vars granne inte är trygg från det tror inte på riktigt.",
+     "reference": "Bukhari 6016"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "name": "Fattig (faqir)",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge zakat åt de fattiga, som är den första kategorin som har rätt till den.",
+     "reference": "Koranen 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Avsätt en bestämd del av din egendom åt tiggaren och den utsatte.",
+     "reference": "Koranen 51:19"
+    },
+    {
+     "no": 3,
+     "right": "Ta zakat från de rika och ge den tillbaka till deras fattiga.",
+     "reference": "Bukhari 1496"
+    },
+    {
+     "no": 4,
+     "right": "Ta hand om de fattiga och försörj dem.",
+     "reference": "Bukhari 5353"
+    },
+    {
+     "no": 5,
+     "right": "Visa inte bort den som ber om hjälp.",
+     "reference": "Koranen 93:10"
+    },
+    {
+     "no": 6,
+     "right": "Ge de hungriga mat.",
+     "reference": "Bukhari 5373"
+    },
+    {
+     "no": 7,
+     "right": "Ge ditt överskott av proviant till den som inte har någon.",
+     "reference": "Muslim 1728"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "name": "Behövande (miskin)",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge zakat åt de behövande, som är utpekade mottagare.",
+     "reference": "Koranen 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Ge de behövande deras del av din egendom.",
+     "reference": "Koranen 51:19; Koranen 70:24-25"
+    },
+    {
+     "no": 3,
+     "right": "Uppmana till att ge de behövande mat; att försumma det är ett tecken på att man förnekar domen.",
+     "reference": "Koranen 107:1-3"
+    },
+    {
+     "no": 4,
+     "right": "Ta hand om de behövande och försörj dem.",
+     "reference": "Bukhari 6007"
+    },
+    {
+     "no": 5,
+     "right": "Ge fången, den föräldralöse och den behövande mat för Allahs skull.",
+     "reference": "Koranen 76:8-9"
+    },
+    {
+     "no": 6,
+     "right": "Upptäck och hjälp dem som är för värdiga för att be; de tigger inte.",
+     "reference": "Koranen 2:273"
+    },
+    {
+     "no": 7,
+     "right": "Ge de hungriga mat.",
+     "reference": "Bukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "name": "Tiggare som ber om hjälp",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Driv inte bort den som ber.",
+     "reference": "Koranen 93:10"
+    },
+    {
+     "no": 2,
+     "right": "Ge den som ber en bestämd del av din egendom.",
+     "reference": "Koranen 51:19"
+    },
+    {
+     "no": 3,
+     "right": "Ge den som ber och den utsatte en fast del.",
+     "reference": "Koranen 70:24-25"
+    },
+    {
+     "no": 4,
+     "right": "Ge de hungriga mat.",
+     "reference": "Bukhari 5373"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "name": "Utsatt person (mahrum)",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge den utsatte som inte ber en bestämd del av din egendom.",
+     "reference": "Koranen 51:19"
+    },
+    {
+     "no": 2,
+     "right": "Ge den som ber och den utsatte en fast del.",
+     "reference": "Koranen 70:24-25"
+    },
+    {
+     "no": 3,
+     "right": "Ta reda på och hjälp dem som avhåller sig från att tigga.",
+     "reference": "Koranen 2:273"
+    },
+    {
+     "no": 4,
+     "right": "Ge ditt överskott av varor till dem som inte har några.",
+     "reference": "Muslim 1728"
+    },
+    {
+     "no": 5,
+     "right": "Förespråka för den som ber om hjälp.",
+     "reference": "Bukhari 6026"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "name": "Hemlös person",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge zakat åt de fattiga, de behövande och den strandade resenären.",
+     "reference": "Koranen 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Ge överskottsproviant eller ett riddjur till den som inte har något.",
+     "reference": "Muslim 1728"
+    },
+    {
+     "no": 3,
+     "right": "Ge de hungriga mat.",
+     "reference": "Bukhari 5373"
+    },
+    {
+     "no": 4,
+     "right": "Betala zakat av din egendom till de fattiga.",
+     "reference": "Bukhari 1496"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "name": "Flykting / på flykt inom landet",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge skydd åt den som söker tillflykt och för honom sedan till en trygg plats.",
+     "reference": "Koranen 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Välkomna dem som utvandrar till er och ge dem företräde framför er själva, även i nöd.",
+     "reference": "Koranen 59:9"
+    },
+    {
+     "no": 3,
+     "right": "Hjälp de troende som söker hjälp i religionen, utom mot ett folk som är bundet av ett fördrag.",
+     "reference": "Koranen 8:72"
+    },
+    {
+     "no": 4,
+     "right": "Var vänlig och rättvis mot dem som inte bekämpade dig eller drev ut dig.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Ge fången och den behövande mat för Allahs skull.",
+     "reference": "Koranen 76:8-9"
+    },
+    {
+     "no": 6,
+     "right": "Ge de hungriga mat.",
+     "reference": "Bukhari 5373"
+    },
+    {
+     "no": 7,
+     "right": "Förtryck inte; förtryck är mörker på uppståndelsens dag.",
+     "reference": "Bukhari 2447"
+    },
+    {
+     "no": 8,
+     "right": "Överge inte en muslim åt en missdådare; tillgodose hans behov.",
+     "reference": "Bukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "name": "Asylsökande",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge skydd åt den som ber om det, så att han kan höra Guds ord.",
+     "reference": "Koranen 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Följ honom sedan till en säker plats; han förblir trygg tills han kommer hem.",
+     "reference": "Koranen 9:6"
+    },
+    {
+     "no": 3,
+     "right": "Hedra ett skydd som beviljats av även den ringaste muslimen; det binder alla muslimer.",
+     "reference": "Muslim 1370"
+    },
+    {
+     "no": 4,
+     "right": "Välkomna dem som kommer till den muslimska gemenskapen och ge dem företräde framför ditt eget behov.",
+     "reference": "Koranen 59:9"
+    },
+    {
+     "no": 5,
+     "right": "Hedra det skydd som en muslim har beviljat; svik det inte.",
+     "reference": "Muslim 1370"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "name": "Hungrig person",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge mat åt den hungrige.",
+     "reference": "Bukhari 5373"
+    },
+    {
+     "no": 2,
+     "right": "Uppmana till att ge de fattiga mat.",
+     "reference": "Koranen 107:3"
+    },
+    {
+     "no": 3,
+     "right": "Ge de fattiga, den föräldralöse och fången mat för Guds skull, utan att vänta dig tack.",
+     "reference": "Koranen 76:8-9"
+    },
+    {
+     "no": 4,
+     "right": "Ge en människa mat under en hungersnöd.",
+     "reference": "Koranen 90:14-16"
+    },
+    {
+     "no": 5,
+     "right": "Var inte mätt medan din granne är hungrig.",
+     "reference": "Al-Adab al-Mufrad 112"
+    },
+    {
+     "no": 6,
+     "right": "Ge de hungriga mat för Guds skull; Gud kommer att säga på domens dag att Han var hungrig och inte fick mat.",
+     "reference": "Muslim 2569"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "name": "Sjuk person",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Besök de sjuka; det är en muslims rätt.",
+     "reference": "Bukhari 1240; Muslim 2162"
+    },
+    {
+     "no": 2,
+     "right": "Säg \"Ingen fara; må det vara en rening, om Allah vill\", som ett hopp och inte som en garanti.",
+     "reference": "Bukhari 7470"
+    },
+    {
+     "no": 3,
+     "right": "Be sju gånger om hans tillfrisknande.",
+     "reference": "Abu Dawud 3106"
+    },
+    {
+     "no": 4,
+     "right": "Läs den bön som lärts ut för de sjuka.",
+     "reference": "Bukhari 5743; Muslim 2191"
+    },
+    {
+     "no": 5,
+     "right": "Påminn patienten milt om belöningen för tålamod, om det kan trösta honom.",
+     "reference": "Bukhari 5641,5642; Muslim 2573"
+    },
+    {
+     "no": 6,
+     "right": "Besök även en sjuk icke-muslim.",
+     "reference": "Bukhari 1356"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "name": "Person med funktionsnedsättning",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Klandra eller begränsa inte de blinda, funktionshindrade eller sjuka, inte heller när det gäller att äta med andra i hemmen.",
+     "reference": "Koranen 24:61"
+    },
+    {
+     "no": 2,
+     "right": "Klandra dem inte för att de stannar kvar från striden.",
+     "reference": "Koranen 48:17"
+    },
+    {
+     "no": 3,
+     "right": "Se inte ner på dem: hjälp och försörjning kommer genom de svaga i gemenskapen.",
+     "reference": "Bukhari 2896"
+    },
+    {
+     "no": 4,
+     "right": "Belasta inte funktionshindrade över deras förmåga; de är ansvariga endast i den mån de kan.",
+     "reference": "Koranen 64:16"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "name": "Blind person",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Visa inte bort honom och bortse inte från honom till förmån för en rik person.",
+     "reference": "Koranen 80:1-10"
+    },
+    {
+     "no": 2,
+     "right": "Klandra eller begränsa inte de blinda när de äter med andra.",
+     "reference": "Koranen 24:61"
+    },
+    {
+     "no": 3,
+     "right": "Klandra inte de blinda för att de stannar kvar från striden.",
+     "reference": "Koranen 48:17"
+    },
+    {
+     "no": 4,
+     "right": "Visa respekt för de blinda för deras prövning; tålamod med blindhet belönas med Paradiset.",
+     "reference": "Bukhari 5653"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "name": "Döv / stum person",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Godta hans tecken på samtycke som ett svar.",
+     "reference": "Bukhari 2746"
+    },
+    {
+     "no": 2,
+     "right": "Klandra eller begränsa inte personer med funktionsnedsättning.",
+     "reference": "Koranen 24:61"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "name": "Person med psykisk sjukdom",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Överlämna inte hans egendom åt den som inte kan sköta den.",
+     "reference": "Koranen 4:5"
+    },
+    {
+     "no": 2,
+     "right": "Ge honom mat och kläder av hans egen egendom.",
+     "reference": "Koranen 4:5"
+    },
+    {
+     "no": 3,
+     "right": "Tala vänligt och ordentligt till honom.",
+     "reference": "Koranen 4:5"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "name": "Äldre person",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Visa respekt för de äldre.",
+     "reference": "Tirmidhi 1919"
+    },
+    {
+     "no": 2,
+     "right": "Hedra åldriga föräldrar.",
+     "reference": "Koranen 17:23-24"
+    },
+    {
+     "no": 3,
+     "right": "Säg inte ett hårt ord till dem; tala respektfullt, var ödmjuk och be om barmhärtighet för dem.",
+     "reference": "Koranen 17:23-24"
+    },
+    {
+     "no": 4,
+     "right": "Förringa inte de svaga: försörjning och hjälp kommer genom dem.",
+     "reference": "Bukhari 2896"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "name": "Döende person",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Säg bara gott i hans närvaro, eftersom änglarna säger amen.",
+     "reference": "Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "name": "Avliden",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Följ begravningsprocessionen; det är en muslims rätt över en annan.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 2,
+     "right": "Säg bara gott och be en bön i den dödes närvaro.",
+     "reference": "Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "name": "Sörjande familj",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Säg bara goda ord inför den drabbade.",
+     "reference": "Muslim 919"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "name": "Person i skuld (gäldenär)",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge en insolvent gäldenär tid tills det går bättre för honom.",
+     "reference": "Koranen 2:280"
+    },
+    {
+     "no": 2,
+     "right": "Efterskänk skulden, vilket är ännu bättre.",
+     "reference": "Koranen 2:280"
+    },
+    {
+     "no": 3,
+     "right": "Ge zakat åt en gäldenär som inte kan betala tillbaka.",
+     "reference": "Koranen 9:60"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "name": "Fånge",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge fångar mat, även när maten är dyrbar för dig.",
+     "reference": "Koranen 76:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Frige fången som en ynnest eller mot lösen när kriget är slut.",
+     "reference": "Koranen 47:4"
+    },
+    {
+     "no": 3,
+     "right": "Hjälp till att befria fången: använd zakat till lösen eller frigivning.",
+     "reference": "Koranen 9:60"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "name": "Person som konverterar till islam",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge honom en del av zakaten för att vinna hans hjärta.",
+     "reference": "Koranen 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Belasta honom inte över hans förmåga; Allah belastar ingen själ över dess kapacitet.",
+     "reference": "Koranen 2:286"
+    },
+    {
+     "no": 3,
+     "right": "Kräv hajj av honom endast om han är i stånd till det.",
+     "reference": "Koranen 3:97"
+    },
+    {
+     "no": 4,
+     "right": "Ge honom hopp om ånger; låt honom inte förtvivla över Allahs barmhärtighet för tidigare synder.",
+     "reference": "Koranen 39:53"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "name": "Offer för orättvisa",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hjälp och försvara honom.",
+     "reference": "Koranen 4:75"
+    },
+    {
+     "no": 2,
+     "right": "Gör honom inte orätt och överlämna honom inte åt en missdådare.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 3,
+     "right": "Tillgodose hans behov och lätta hans nöd.",
+     "reference": "Bukhari 2442"
+    },
+    {
+     "no": 4,
+     "right": "Dölj hans fel.",
+     "reference": "Bukhari 2442; Muslim 2590"
+    },
+    {
+     "no": 5,
+     "right": "Upprätthåll rättvisan även mot dig själv eller dina släktingar, så att hans sak får en rättvis prövning.",
+     "reference": "Koranen 4:135"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "name": "Brottsoffer",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt honom välja vedergällning vid dödande, eller benådning mot rättvis blodspenning.",
+     "reference": "Koranen 2:178"
+    },
+    {
+     "no": 2,
+     "right": "Ge arvingarna till en person som dödats orättvist rätt att söka rättvisa, inom gränser.",
+     "reference": "Koranen 17:33"
+    },
+    {
+     "no": 3,
+     "right": "Var rättvis i hans fall, som domare eller vittne.",
+     "reference": "Koranen 4:135; Koranen 5:8"
+    },
+    {
+     "no": 4,
+     "right": "Lämna honom inte åt en missdådare; hjälp honom med hans behov.",
+     "reference": "Bukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "name": "Gärningsman / anklagad",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Döm honom rättvist, även om du ogillar honom.",
+     "reference": "Koranen 5:8"
+    },
+    {
+     "no": 2,
+     "right": "Döm honom rättvist även mot ditt eget intresse eller dina närmaste.",
+     "reference": "Koranen 4:135"
+    },
+    {
+     "no": 3,
+     "right": "Grunda domen på säker kunskap, inte på antaganden.",
+     "reference": "Koranen 17:36"
+    },
+    {
+     "no": 4,
+     "right": "Dölj hans fel.",
+     "reference": "Bukhari 2442; Muslim 2590"
+    },
+    {
+     "no": 5,
+     "right": "Fråga den som erkänner om hans sinnesstämning före straffet; kontrollera erkännandet.",
+     "reference": "Bukhari 6815"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "name": "Ångerfull syndare",
+   "group": "F",
+   "group_name": "Behövande, fattiga, utsatta",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt honom inte förtvivla: Allah förlåter alla synder.",
+     "reference": "Koranen 39:53"
+    },
+    {
+     "no": 2,
+     "right": "Dölj hans synder och avslöja dem inte; Allah döljer felen hos den vars fel döljs.",
+     "reference": "Muslim 2590"
+    },
+    {
+     "no": 3,
+     "right": "Avslöja eller utpeka honom inte; att offentliggöra synder är ett oförrätt.",
+     "reference": "Bukhari 6069"
+    },
+    {
+     "no": 4,
+     "right": "Täck över hans fel, så som Allah kommer att täcka över dina.",
+     "reference": "Bukhari 2442"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "name": "Anställd",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Betala hans lön innan hans svett har torkat.",
+     "reference": "Ibn Majah 2443"
+    },
+    {
+     "no": 2,
+     "right": "Betala full lön; Allah står emot den som tar ut fullt arbete men håller inne lönen.",
+     "reference": "Bukhari 2227"
+    },
+    {
+     "no": 3,
+     "right": "Dela din mat och dina kläder med honom.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Ge honom inte arbete över hans förmåga.",
+     "reference": "Bukhari 30; Muslim 1661; Koranen 2:286"
+    },
+    {
+     "no": 5,
+     "right": "Hjälp honom om han får en tung uppgift.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 6,
+     "right": "Förtryck honom inte.",
+     "reference": "Muslim 2564"
+    },
+    {
+     "no": 7,
+     "right": "Behandla honom milt.",
+     "reference": "Bukhari 6038; Muslim 2328"
+    },
+    {
+     "no": 8,
+     "right": "Slå honom inte; Islam betraktar det som ett allvarligt oförrätt.",
+     "reference": "Muslim 1657"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "name": "Arbetsgivare",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Var stark och pålitlig i ditt arbete.",
+     "reference": "Koranen 28:26"
+    },
+    {
+     "no": 2,
+     "right": "Uppfyll det avtal du har gått med på.",
+     "reference": "Koranen 5:1"
+    },
+    {
+     "no": 3,
+     "right": "Hantera det som anförtrotts dig ärligt och pålitligt.",
+     "reference": "Bukhari 33; Koranen 4:58"
+    },
+    {
+     "no": 4,
+     "right": "Utför det tilldelade arbetet väl och uppfyll överenskomna villkor.",
+     "reference": "Koranen 5:1"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "name": "Hushållsarbetare / hembiträde",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge honom eller henne mat och kläder på samma sätt som dig själv.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 2,
+     "right": "Ge honom eller henne inte uppgifter över hans eller hennes krafter.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 3,
+     "right": "Hjälp till om arbetet är tungt.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Behandla honom eller henne som en bror eller syster i tron.",
+     "reference": "Bukhari 30"
+    },
+    {
+     "no": 5,
+     "right": "Om han lagar maten, låt honom sätta sig med eller ge honom en del av den.",
+     "reference": "Bukhari 5460; Muslim 1663"
+    },
+    {
+     "no": 6,
+     "right": "Förlåt fel många gånger.",
+     "reference": "Abu Dawud 5164"
+    },
+    {
+     "no": 7,
+     "right": "Visa vänlighet, även mot dem som står under din vård.",
+     "reference": "Koranen 4:36; Koranen 2:195"
+    },
+    {
+     "no": 8,
+     "right": "Betala lön fullt ut och i tid.",
+     "reference": "Ibn Majah 2443; Bukhari 2227"
+    },
+    {
+     "no": 9,
+     "right": "Slå honom eller henne inte; botgöringen är att frige en slav.",
+     "reference": "Muslim 1657"
+    },
+    {
+     "no": 10,
+     "right": "Anklaga honom eller henne inte falskeligen.",
+     "reference": "Bukhari 6858"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "name": "Tjänare / slav",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge honom det du själv äter och kläd honom som du själv klär dig.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 2,
+     "right": "Belasta honom inte över hans förmåga.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 3,
+     "right": "Hjälp honom om han får tungt arbete.",
+     "reference": "Bukhari 30; Muslim 1661"
+    },
+    {
+     "no": 4,
+     "right": "Behandla honom som en bror under din myndighet.",
+     "reference": "Bukhari 30"
+    },
+    {
+     "no": 5,
+     "right": "Var vänlig mot dem som står under din vård.",
+     "reference": "Koranen 4:36"
+    },
+    {
+     "no": 6,
+     "right": "Ge en skriftlig frihetsöverenskommelse åt en slav som ber om det och som har gott i sig.",
+     "reference": "Koranen 24:33"
+    },
+    {
+     "no": 7,
+     "right": "Ge honom av egendomen när du beviljar frihetsöverenskommelsen.",
+     "reference": "Koranen 24:33"
+    },
+    {
+     "no": 8,
+     "right": "Frige en slav som botgöring för att ha slagit honom.",
+     "reference": "Muslim 1657"
+    },
+    {
+     "no": 9,
+     "right": "Anklaga honom inte falskeligen; anklagaren blir piskad på uppståndelsens dag.",
+     "reference": "Bukhari 6858"
+    },
+    {
+     "no": 10,
+     "right": "Förlåt hans fel många gånger.",
+     "reference": "Abu Dawud 5164"
+    },
+    {
+     "no": 11,
+     "right": "Ge en del av zakaten till frigörandet av slavar.",
+     "reference": "Koranen 9:60"
+    },
+    {
+     "no": 12,
+     "right": "Frige fångar.",
+     "reference": "Bukhari 3046"
+    },
+    {
+     "no": 13,
+     "right": "Sälj inte en fri man som slav; Allah fördömer det.",
+     "reference": "Bukhari 2227"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "name": "Förare (taxi, buss)",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Håll avtal, inklusive överenskommelser om färdavgifter.",
+     "reference": "Koranen 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Betala full lön till en anställd arbetare.",
+     "reference": "Bukhari 2227"
+    },
+    {
+     "no": 3,
+     "right": "Betala innan hans svett har torkat.",
+     "reference": "Ibn Majah 2443"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "name": "Bonde",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Håll dina avtal med honom.",
+     "reference": "Koranen 5:1"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "name": "Hantverkare / arbetare",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Betala hans lön fullt ut; Allah står emot den som anställer en arbetare, tar ut allt arbete och inte betalar honom.",
+     "reference": "Bukhari 2227"
+    },
+    {
+     "no": 2,
+     "right": "Betala honom genast, innan hans svett har torkat.",
+     "reference": "Ibn Majah 2443"
+    },
+    {
+     "no": 3,
+     "right": "Belasta honom inte med arbete över hans förmåga.",
+     "reference": "Koranen 2:286"
+    },
+    {
+     "no": 4,
+     "right": "Hedra hans ärliga kroppsarbete: den bästa maten är den man tjänar med sina egna händer.",
+     "reference": "Bukhari 2072"
+    },
+    {
+     "no": 5,
+     "right": "Erkänn hans skicklighet och ärlighet: en stark och pålitlig arbetare är den bäste att anställa.",
+     "reference": "Koranen 28:26"
+    },
+    {
+     "no": 6,
+     "right": "Anlita en kunnig arbetare och lita på honom med uppdraget.",
+     "reference": "Bukhari 2263"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "name": "Säljare",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Handla med honom endast med ömsesidigt samtycke, utan att orättmätigt ta hans egendom.",
+     "reference": "Koranen 4:29"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "name": "Köpare",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt honom behålla eller lämna tillbaka varorna tills parterna skiljs åt.",
+     "reference": "Bukhari 2079; Bukhari 2113"
+    },
+    {
+     "no": 2,
+     "right": "Var sanningsenlig mot honom om brister och egenskaper; lögn tar bort välsignelsen från försäljningen.",
+     "reference": "Bukhari 2079"
+    },
+    {
+     "no": 3,
+     "right": "Berätta för honom om varje brist; sälj inte en defekt vara utan att säga det.",
+     "reference": "Ibn Majah 2246"
+    },
+    {
+     "no": 4,
+     "right": "Bedra honom inte om varorna.",
+     "reference": "Muslim 102; Abu Dawud 3452"
+    },
+    {
+     "no": 5,
+     "right": "Ta hans egendom endast genom handel med hans eget samtycke.",
+     "reference": "Koranen 4:29"
+    },
+    {
+     "no": 6,
+     "right": "Skydda honom från ocker: handel är tillåten och ränta (riba) är förbjuden.",
+     "reference": "Koranen 2:275"
+    },
+    {
+     "no": 7,
+     "right": "Ge honom ärliga vikter; fusk med mått och vikt är fördömt.",
+     "reference": "Koranen 83:1-3"
+    },
+    {
+     "no": 8,
+     "right": "Behandla honom förekommande i affären.",
+     "reference": "Bukhari 2076"
+    },
+    {
+     "no": 9,
+     "right": "Håll de överenskomna villkoren för försäljningen.",
+     "reference": "Tirmidhi 1352"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "name": "Affärspartner",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Håll de överenskomna villkoren mellan dig och honom.",
+     "reference": "Tirmidhi 1352; Koranen 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Gör honom inte orätt; många kompanjoner gör det.",
+     "reference": "Koranen 38:24"
+    },
+    {
+     "no": 3,
+     "right": "Ta inte hans egendom orättmätigt.",
+     "reference": "Koranen 4:29"
+    },
+    {
+     "no": 4,
+     "right": "Handla ärligt med honom och undvik bedrägeri, eftersom han är en medmuslim.",
+     "reference": "Muslim 102"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "name": "Förvaltare / vårdare",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Håll de överenskomna förpliktelserna gentemot honom.",
+     "reference": "Koranen 5:1"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "name": "Långivare / borgenär",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Skriv ner skulden för en bestämd tid, med en rättvis skrivare.",
+     "reference": "Koranen 2:282"
+    },
+    {
+     "no": 2,
+     "right": "Låt vittnen intyga skulden, eller ge pant när ingen skrivare finns.",
+     "reference": "Koranen 2:282; Koranen 2:283"
+    },
+    {
+     "no": 3,
+     "right": "Handla rättvist mot honom när han ber om sina pengar.",
+     "reference": "Bukhari 2306; Bukhari 2390; Muslim 1601"
+    },
+    {
+     "no": 4,
+     "right": "Dröj inte med att betala tillbaka till honom när du kan betala; att dröja när man kan betala är orättvisa.",
+     "reference": "Bukhari 2287"
+    },
+    {
+     "no": 5,
+     "right": "Betala tillbaka till honom väl och generöst; de bästa är de som betalar tillbaka bäst.",
+     "reference": "Bukhari 2306; Muslim 1601"
+    },
+    {
+     "no": 6,
+     "right": "Låt honom ta en pant som säkerhet när det behövs.",
+     "reference": "Koranen 2:283"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "name": "Låntagare",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge honom mer tid om han har det svårt, och förlåt honom.",
+     "reference": "Koranen 2:280"
+    },
+    {
+     "no": 2,
+     "right": "Ta inte ut ett tillägg av honom för lånet.",
+     "reference": "Koranen 2:275"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "name": "Hyresgäst",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Håll avtalets överenskomna villkor med honom.",
+     "reference": "Tirmidhi 1352; Koranen 5:1"
+    },
+    {
+     "no": 2,
+     "right": "Gör honom inte orätt och ta inte hans egendom orättvist.",
+     "reference": "Koranen 4:29"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "name": "Entreprenör / byggare",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Betala honom hans överenskomna lön fullt ut; Allah står emot den som tar ut fullt arbete och håller inne lönen.",
+     "reference": "Bukhari 2227"
+    },
+    {
+     "no": 2,
+     "right": "Betala honom genast, innan hans svett har torkat.",
+     "reference": "Ibn Majah 2443"
+    },
+    {
+     "no": 3,
+     "right": "Håll avtalets överenskomna villkor; de binder båda sidor.",
+     "reference": "Tirmidhi 1352; Koranen 5:1"
+    },
+    {
+     "no": 4,
+     "right": "Anställ honom för hans skicklighet och pålitlighet.",
+     "reference": "Bukhari 2263; Koranen 28:26"
+    },
+    {
+     "no": 5,
+     "right": "Hedra hans ärliga inkomst av egna händer, som är den bästa maten.",
+     "reference": "Bukhari 2072"
+    },
+    {
+     "no": 6,
+     "right": "Ta inte betalt av honom orättvist; handla med honom genom ömsesidigt samtycke.",
+     "reference": "Koranen 4:29"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "name": "Kund i en butik",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge honom ärligt mått och vikt; de som ger mindre är fördömda.",
+     "reference": "Koranen 83:1-3"
+    },
+    {
+     "no": 2,
+     "right": "Bedra honom inte i de varor som säljs.",
+     "reference": "Muslim 102; Abu Dawud 3452"
+    },
+    {
+     "no": 3,
+     "right": "Upplys honom om brister.",
+     "reference": "Ibn Majah 2246"
+    },
+    {
+     "no": 4,
+     "right": "Låt honom behålla eller lämna tillbaka varorna tills ni skiljs åt.",
+     "reference": "Bukhari 2079; Bukhari 2113"
+    },
+    {
+     "no": 5,
+     "right": "Var sanningsenlig mot honom om egenskaper och brister; en försäljning är välsignad endast när båda är sanningsenliga.",
+     "reference": "Bukhari 2079"
+    },
+    {
+     "no": 6,
+     "right": "Var förekommande mot honom.",
+     "reference": "Bukhari 2076"
+    },
+    {
+     "no": 7,
+     "right": "Håll försäljningens villkor.",
+     "reference": "Tirmidhi 1352; Koranen 5:1"
+    },
+    {
+     "no": 8,
+     "right": "Ta hans pengar endast genom handel med hans samtycke.",
+     "reference": "Koranen 4:29"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "name": "Den som hittar borttappad egendom",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt honom behålla ett förlorat får som han hittar.",
+     "reference": "Bukhari 2436; Muslim 1722a"
+    },
+    {
+     "no": 2,
+     "right": "Låt föremålet bli hans efter ett år utan att någon gör anspråk på det, men du behåller ditt anspråk om du senare dyker upp.",
+     "reference": "Muslim 1722a; Muslim 1722b"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "name": "Zakatinsamlare",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge insamlaren hans utpekade del av zakatmedlen som en av de åtta kategorierna.",
+     "reference": "Koranen 9:60"
+    },
+    {
+     "no": 2,
+     "right": "Ge honom hans del av zakatmedlen för hans arbete som insamlare.",
+     "reference": "Koranen 9:60"
+    },
+    {
+     "no": 3,
+     "right": "Granska hans räkenskaper rättvist.",
+     "reference": "Bukhari 1500; Bukhari 6979"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "name": "Mottagare av waqf",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge avkastningen till de grupper som stiftaren pekade ut.",
+     "reference": "Bukhari 2737"
+    },
+    {
+     "no": 2,
+     "right": "Sälj, skänk eller ärv inte den donerade egendomen, så att förmånstagarnas nytta blir bestående.",
+     "reference": "Bukhari 2737"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "name": "Arvinge",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge en son dubbelt så mycket som en dotters andel.",
+     "reference": "Koranen 4:11"
+    },
+    {
+     "no": 2,
+     "right": "Ge en ensam dotter hälften; ge två eller fler döttrar två tredjedelar att dela på.",
+     "reference": "Koranen 4:11"
+    },
+    {
+     "no": 3,
+     "right": "Ge varje förälder en sjättedel om den döde lämnade barn efter sig.",
+     "reference": "Koranen 4:11"
+    },
+    {
+     "no": 4,
+     "right": "Ge en mor en tredjedel om det inte finns några barn och inga syskon; en sjättedel om syskon finns.",
+     "reference": "Koranen 4:11"
+    },
+    {
+     "no": 5,
+     "right": "Ge en make hälften eller en fjärdedel.",
+     "reference": "Koranen 4:12"
+    },
+    {
+     "no": 6,
+     "right": "Ge en hustru en fjärdedel eller en åttondel.",
+     "reference": "Koranen 4:12"
+    },
+    {
+     "no": 7,
+     "right": "Ge ett enda syskon i kalala en sjättedel; ge två eller fler en tredjedel att dela på.",
+     "reference": "Koranen 4:12"
+    },
+    {
+     "no": 8,
+     "right": "Ge en syster till en barnlös avliden utan föräldrar hälften; ge två systrar två tredjedelar; en bror tar allt från en syster.",
+     "reference": "Koranen 4:176"
+    },
+    {
+     "no": 9,
+     "right": "Ge först de fasta andelarna till de berättigade arvingarna; ge resten till den närmaste manliga släktingen.",
+     "reference": "Bukhari 6746"
+    },
+    {
+     "no": 10,
+     "right": "Gör inget testamente till en arvinge, så att arvingarna behåller sina fasta andelar.",
+     "reference": "Abu Dawud 2870; Tirmidhi 2120; Ibn Majah 2713"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "name": "Testator (den som skriver testamente)",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Tillåt honom att testamentera upp till en tredjedel; en tredjedel är redan mycket.",
+     "reference": "Bukhari 2742; Muslim 1628"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "name": "Slav som söker frihet (mukatab)",
+   "group": "G",
+   "group_name": "Pengar, arbete och handel",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gå med på hans avtal om att köpa sig fri när du ser gott i honom.",
+     "reference": "Koranen 24:33"
+    },
+    {
+     "no": 2,
+     "right": "Ge honom något av Allahs egendom för att hjälpa honom att betala.",
+     "reference": "Koranen 24:33"
+    },
+    {
+     "no": 3,
+     "right": "Ge honom en del av zakaten, eftersom frigörande av slavar är en av kategorierna.",
+     "reference": "Koranen 9:60"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "name": "Härskare / ledare",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lyd honom i det som är gott, tillsammans med Allah och Sändebudet.",
+     "reference": "Koranen 4:59"
+    },
+    {
+     "no": 2,
+     "right": "Lyd honom i det du gillar eller ogillar, men inte i olydnad mot Allah.",
+     "reference": "Bukhari 7144"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "name": "Medborgare / undersåte",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lämna tillbaka det som anförtrotts till sina ägare.",
+     "reference": "Koranen 4:58"
+    },
+    {
+     "no": 2,
+     "right": "Döm rättvist mellan människor.",
+     "reference": "Koranen 4:58"
+    },
+    {
+     "no": 3,
+     "right": "Ta hand om dem som står under dig som deras väktare, med vetskap om att du är ansvarig inför dem.",
+     "reference": "Bukhari 893; Muslim 1829"
+    },
+    {
+     "no": 4,
+     "right": "Bedra inte dina undersåtar; styr dem ärligt.",
+     "reference": "Bukhari 7151"
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "name": "Part i en rättstvist",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Styr rättvist för honom.",
+     "reference": "Koranen 4:58"
+    },
+    {
+     "no": 2,
+     "right": "Döm honom utan att hat eller favorisering påverkar domen.",
+     "reference": "Koranen 5:8"
+    },
+    {
+     "no": 3,
+     "right": "Ge inte någon annan hans rätt på grund av skickligt tal.",
+     "reference": "Bukhari 2680"
+    },
+    {
+     "no": 4,
+     "right": "Avge ett rättvist vittnesmål i hans sak, även mot släktingar, rika eller fattiga.",
+     "reference": "Koranen 4:135"
+    },
+    {
+     "no": 5,
+     "right": "Köp inte en dom och skydda honom från en köpt dom.",
+     "reference": "Abu Dawud 3580"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "name": "Vittne",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Skada inte skrivaren eller vittnena.",
+     "reference": "Koranen 2:282"
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "name": "Soldat",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Uppmana soldaterna att frukta Allah och behandla de muslimer som är med dem väl.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 2,
+     "right": "Ta väl hand om en krigares anhöriga, så att hans familj blir omhändertagen.",
+     "reference": "Bukhari 2843"
+    },
+    {
+     "no": 3,
+     "right": "När belägrade fiender ber om Allahs dom, lova den inte; avgör med ditt eget omdöme.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Förbered och stärk soldaterna för försvar och ge dem medel och träning.",
+     "reference": "Koranen 8:60"
+    },
+    {
+     "no": 5,
+     "right": "Godta fred om fienden är benägen till det, så att soldaterna slipper onödig strid.",
+     "reference": "Koranen 8:61"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "name": "Fientlig stridande",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bekämpa endast dem som bekämpar dig och överskrid inte gränserna.",
+     "reference": "Koranen 2:190"
+    },
+    {
+     "no": 2,
+     "right": "Var inte trolös och bryt inte löften mot fienden.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 3,
+     "right": "Stympa inte fiendens döda.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Stjäl inte från krigsbytet; ta endast det som är rättmätigt.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 5,
+     "right": "Döda inte deras barn.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Avrätta inte människor genom att bränna dem med eld; endast Allah straffar med eld.",
+     "reference": "Bukhari 3016; Bukhari 3017"
+    },
+    {
+     "no": 7,
+     "right": "Godta fred om fienden är benägen till det.",
+     "reference": "Koranen 8:61"
+    },
+    {
+     "no": 8,
+     "right": "Visa vänlighet och rättvisa mot dem som inte bekämpar dig på grund av tron.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 9,
+     "right": "Säg inte till den som erbjuder fred eller hälsar dig att han inte är en troende bara för världslig vinning; kontrollera först.",
+     "reference": "Koranen 4:94"
+    },
+    {
+     "no": 10,
+     "right": "Ge belägrade fiender som ber om det ett löfte som befälhavaren kan hålla, och håll det.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 11,
+     "right": "Fäll inte fruktbärande träd och förstör inte bebodda platser.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "name": "Krigsfånge",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge fångar mat, även av din egen nöd; detta prisas som rättfärdigt.",
+     "reference": "Koranen 76:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Frige fångar som en ynnest eller mot lösen när kriget är slut.",
+     "reference": "Koranen 47:4"
+    },
+    {
+     "no": 3,
+     "right": "Frige fången, ge de hungriga mat, besök de sjuka.",
+     "reference": "Bukhari 3046"
+    },
+    {
+     "no": 4,
+     "right": "Straffa inte fångar genom att bränna dem med eld.",
+     "reference": "Bukhari 3016; Bukhari 3017"
+    },
+    {
+     "no": 5,
+     "right": "Döda inte kvinnor och barn i krig.",
+     "reference": "Bukhari 3014; Bukhari 3015"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "name": "Icke-stridande (kvinnor, barn, äldre)",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bekämpa endast dem som bekämpar dig; överträd inte gränserna.",
+     "reference": "Koranen 2:190"
+    },
+    {
+     "no": 2,
+     "right": "Döda inte kvinnor och barn.",
+     "reference": "Bukhari 3014"
+    },
+    {
+     "no": 3,
+     "right": "Döda inte kvinnor och barn.",
+     "reference": "Bukhari 3015"
+    },
+    {
+     "no": 4,
+     "right": "Döda inte barn.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 5,
+     "right": "Stympa inte.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Var inte trolös mot dem.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 7,
+     "right": "Döda inte den gamle och svage.",
+     "reference": "Muwatta Malik 21.3.10"
+    },
+    {
+     "no": 8,
+     "right": "Fäll inte fruktträd och förstör inte bebodda platser, vilket skyddar civilas försörjning.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "name": "Munk / dyrkare av andra religioner",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Skydda kloster, kyrkor, synagogor och moskéer, där Allahs namn nämns och Allah håller tillbaka vissa människor genom andra.",
+     "reference": "Koranen 22:40"
+    },
+    {
+     "no": 2,
+     "right": "Gräl inte med andra om deras tro annat än på bästa sätt.",
+     "reference": "Koranen 29:46"
+    },
+    {
+     "no": 3,
+     "right": "Tvinga ingen i religionen.",
+     "reference": "Koranen 2:256"
+    },
+    {
+     "no": 4,
+     "right": "Visa vänlighet och rättvisa mot icke-stridande av andra religioner.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Var inte trolös.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 6,
+     "right": "Stympa inte.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 7,
+     "right": "Låt munkar och de som ägnar sig åt gudstjänst i avskildhet vara ifred i krig.",
+     "reference": "Muwatta Malik 21.3.10"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "name": "Icke-muslimsk medborgare (dhimmi)",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Tvinga dem inte i religionen.",
+     "reference": "Koranen 2:256"
+    },
+    {
+     "no": 2,
+     "right": "Gör inte en fördragsslutande orätt, belasta honom inte över hans förmåga och ta inte hans egendom utan hans samtycke.",
+     "reference": "Abu Dawud 3052"
+    },
+    {
+     "no": 3,
+     "right": "Hedra deras avtal.",
+     "reference": "Bukhari 3052"
+    },
+    {
+     "no": 4,
+     "right": "Försvara dem.",
+     "reference": "Bukhari 3052"
+    },
+    {
+     "no": 5,
+     "right": "Beskatta dem inte över deras förmåga.",
+     "reference": "Bukhari 3052"
+    },
+    {
+     "no": 6,
+     "right": "Visa dem vänlighet och rättvisa.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 7,
+     "right": "Döda inte en person som omfattas av ett fördrag; den som gör det kommer inte att känna Paradisets doft.",
+     "reference": "Bukhari 3166"
+    },
+    {
+     "no": 8,
+     "right": "Skydda deras gudstjänstplatser, som hör till dem Allah skyddar.",
+     "reference": "Koranen 22:40"
+    },
+    {
+     "no": 9,
+     "right": "Hedra löften och förbund.",
+     "reference": "Bukhari 3174"
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "name": "Fördragspartner (mu'ahid)",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Döda inte en person som har ett fördrag med muslimerna; den som gör det kommer inte att känna Paradisets doft, som känns från fyrtio års avstånd.",
+     "reference": "Bukhari 3166"
+    },
+    {
+     "no": 2,
+     "right": "Visa vänlighet och rättvisa mot dem som inte bekämpar dig på grund av tron.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 3,
+     "right": "Svik inte och bryt inte löften.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 4,
+     "right": "Förkorta inte eller ta inte fördragets rättigheter utan samtycke.",
+     "reference": "Abu Dawud 3052"
+    },
+    {
+     "no": 5,
+     "right": "Hedra förbundet.",
+     "reference": "Bukhari 3174; Bukhari 3052"
+    },
+    {
+     "no": 6,
+     "right": "Godta fred om den andra sidan är benägen till det.",
+     "reference": "Koranen 8:61"
+    },
+    {
+     "no": 7,
+     "right": "Hedra löften även mot den andra sidan under ett eldupphör.",
+     "reference": "Bukhari 3174"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "name": "Skyddad besökare (musta'min)",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge skydd åt en person från den andra sidan som ber om det, så att han kan höra Allahs ord, och följ honom sedan till hans trygga plats.",
+     "reference": "Koranen 9:6"
+    },
+    {
+     "no": 2,
+     "right": "Svik inte ett säkerhetslöfte.",
+     "reference": "Muslim 1731"
+    },
+    {
+     "no": 3,
+     "right": "Döda inte en person under förbund; den som gör det kommer inte att känna Paradisets doft.",
+     "reference": "Bukhari 3166"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "name": "Skriftens folk",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gräl inte med dem annat än på bästa sätt, utom med dem som handlar orättfärdigt.",
+     "reference": "Koranen 29:46"
+    },
+    {
+     "no": 2,
+     "right": "Betrakta deras mat som tillåten för dig, och låt dem äta din tillåtna mat.",
+     "reference": "Koranen 5:5"
+    },
+    {
+     "no": 3,
+     "right": "Betala mahr om du gifter dig med deras dygdiga kvinnor.",
+     "reference": "Koranen 5:5"
+    },
+    {
+     "no": 4,
+     "right": "Visa dem vänlighet och rättvisa om de inte bekämpar dig på grund av tron.",
+     "reference": "Koranen 60:8"
+    },
+    {
+     "no": 5,
+     "right": "Skydda deras gudstjänstplatser.",
+     "reference": "Koranen 22:40"
+    },
+    {
+     "no": 6,
+     "right": "Tvinga dem inte i religionen.",
+     "reference": "Koranen 2:256"
+    },
+    {
+     "no": 7,
+     "right": "Gör dem inte orätt under ett förbund.",
+     "reference": "Abu Dawud 3052"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "name": "Spion eller angivare",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Undvik misstänksamhet och spionera inte på varandra.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Akta dig för misstänksamhet, leta inte efter fel och spionera inte.",
+     "reference": "Bukhari 6064"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "name": "Hycklare",
+   "group": "H",
+   "group_name": "Lag, styre och krig",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bemöt en hycklare utifrån vad han utåt säger, även när hans ed är falsk, tills uppenbarelsen klargör det.",
+     "reference": "Bukhari 4900; Muslim 2772"
+    },
+    {
+     "no": 2,
+     "right": "Låt inte döda en hycklare, så att folk inte säger att Muhammad dödar sina följeslagare.",
+     "reference": "Bukhari 4905"
+    },
+    {
+     "no": 3,
+     "right": "Säg inte till den som erbjuder fredshälsningen att han inte är en troende; kontrollera först.",
+     "reference": "Koranen 4:94"
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "name": "Lärare",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hedra dem som fått kunskap, som Allah höjer i rang.",
+     "reference": "Koranen 58:11"
+    },
+    {
+     "no": 2,
+     "right": "Hedra undervisningscirkeln, vars deltagare belönas med ro, barmhärtighet och en lättad väg till Paradiset.",
+     "reference": "Muslim 2699a"
+    },
+    {
+     "no": 3,
+     "right": "Be som lärande Allah att öka din kunskap.",
+     "reference": "Koranen 20:114"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "name": "Elev",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Undervisa en elev som ber om det, av den vägledning du har fått.",
+     "reference": "Koranen 18:66"
+    },
+    {
+     "no": 2,
+     "right": "Förklara saker för eleven i god tid, även om du först ställde ett villkor om tålamod.",
+     "reference": "Koranen 18:67-70"
+    },
+    {
+     "no": 3,
+     "right": "Undervisa med lätthet och goda nyheter, och driv inte bort de lärande.",
+     "reference": "Bukhari 69"
+    },
+    {
+     "no": 4,
+     "right": "Skriv ner kunskap åt en elev som ber om det.",
+     "reference": "Bukhari 112"
+    },
+    {
+     "no": 5,
+     "right": "Rätta en elevs misstag milt, utan att skälla, slå eller smäda.",
+     "reference": "Muslim 537a"
+    },
+    {
+     "no": 6,
+     "right": "Svara eleverna när de ställer frågor.",
+     "reference": "Muslim 537a"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "name": "Läkare / sjuksköterska",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Hedra läkarens arbete, ty Allah skapade en behandling för varje sjukdom och läkarens arbete uppmuntras.",
+     "reference": "Bukhari 5678"
+    },
+    {
+     "no": 2,
+     "right": "Håll ansvarig endast den som utövar medicin utan att vara känd som utövare, inte en erkänd läkare.",
+     "reference": "Abu Dawud 4586"
+    },
+    {
+     "no": 3,
+     "right": "Respektera läkaren eller sjuksköterskan och skada dem inte, ty en muslims blod, egendom och heder är okränkbara.",
+     "reference": "Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "name": "Patient",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Låt patienten söka behandling, ty varje sjukdom har en behandling.",
+     "reference": "Bukhari 5678"
+    },
+    {
+     "no": 2,
+     "right": "Låt de sjuka söka behandling; Allah har inte skapat en sjukdom utan botemedel, utom ålderdom.",
+     "reference": "Abu Dawud 3855"
+    },
+    {
+     "no": 3,
+     "right": "Besök de sjuka, vilket är en av en muslims fem rättigheter över en annan.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 4,
+     "right": "Besök de sjuka.",
+     "reference": "Bukhari 5649"
+    },
+    {
+     "no": 5,
+     "right": "Lägg en hand på patienten och läs den överlämnade bönen vid besöket.",
+     "reference": "Muslim 2191"
+    },
+    {
+     "no": 6,
+     "right": "Låt inte patienten behandlas av någon som inte är känd som utövare.",
+     "reference": "Abu Dawud 4586"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "name": "Apotekare",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Erkänn apotekarens arbete som en legitim tjänst, ty varje sjukdom har en skapad behandling.",
+     "reference": "Bukhari 5678"
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "name": "Skribent / skrivare",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Skada inte skrivaren eller vittnena.",
+     "reference": "Koranen 2:282"
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "name": "Journalist / mediaperson",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Respektera journalistens blod, egendom och heder, som är okränkbara.",
+     "reference": "Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "name": "Användare av sociala medier",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Spionera inte på honom och förtala honom inte; förtal liknas vid att äta sin döde brors kött.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Kontrollera nyheter innan du delar dem.",
+     "reference": "Koranen 49:6"
+    },
+    {
+     "no": 3,
+     "right": "Tala väl om honom eller var tyst.",
+     "reference": "Bukhari 6018; Bukhari 6475"
+    },
+    {
+     "no": 4,
+     "right": "Akta dig för misstänksamhet; leta inte efter hans fel och spionera inte på honom.",
+     "reference": "Bukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Förtala honom inte och jaga inte hans fel.",
+     "reference": "Abu Dawud 4880"
+    },
+    {
+     "no": 6,
+     "right": "Kränk inte hans blod, egendom eller heder, som är okränkbara.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 7,
+     "right": "Skada honom inte med tunga eller händer.",
+     "reference": "Bukhari 10"
+    },
+    {
+     "no": 8,
+     "right": "Återberätta inte allt du hör.",
+     "reference": "Muslim 5"
+    },
+    {
+     "no": 9,
+     "right": "Ljug inte för honom, inte ens en liten lögn.",
+     "reference": "Abu Dawud 4991"
+    },
+    {
+     "no": 10,
+     "right": "Nämn honom inte i hans frånvaro på ett sätt han skulle ogilla, inte ens om det är ett verkligt fel.",
+     "reference": "Muslim 2589"
+    },
+    {
+     "no": 11,
+     "right": "Ägna dig inte åt skvaller, som det varnas starkt för.",
+     "reference": "Muslim 105"
+    },
+    {
+     "no": 12,
+     "right": "Låt en drabbad söka upprättelse och avslöja endast det som behövs för någon som kan hjälpa.",
+     "reference": "Bukhari 5364"
+    },
+    {
+     "no": 13,
+     "right": "Gör rätt för varje oförrätt som begåtts mot honom i hans heder eller på annat sätt, och be honom om förlåtelse.",
+     "reference": "Bukhari 2449"
+    },
+    {
+     "no": 14,
+     "right": "Förlita dig inte enbart på gudstjänst för att utplåna orätt mot honom; gör det rätt.",
+     "reference": "Muslim 2581"
+    },
+    {
+     "no": 15,
+     "right": "Ge inte vika för ilska i diskussioner med honom.",
+     "reference": "Bukhari 6116"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "name": "Främling på nätet",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Undvik misstänksamhet, spionerande och förtal, även om någon du aldrig har träffat.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Kontrollera nyheter innan du handlar efter dem eller sprider dem.",
+     "reference": "Koranen 49:6"
+    },
+    {
+     "no": 3,
+     "right": "Tala väl om honom eller var tyst.",
+     "reference": "Bukhari 6018; Bukhari 6475"
+    },
+    {
+     "no": 4,
+     "right": "Leta inte efter hans fel.",
+     "reference": "Bukhari 6064; Abu Dawud 4880"
+    },
+    {
+     "no": 5,
+     "right": "Kränk inte hans blod, egendom eller heder, som är okränkbara.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 6,
+     "right": "Skada honom inte med tunga eller händer.",
+     "reference": "Bukhari 10"
+    },
+    {
+     "no": 7,
+     "right": "Sprid inte allt du hör.",
+     "reference": "Muslim 5"
+    },
+    {
+     "no": 8,
+     "right": "Ljug inte för honom, inte ens en liten lögn.",
+     "reference": "Abu Dawud 4991"
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "name": "Talare / imam",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Be att Allah vägleder imamerna, ty imamen bär ansvar.",
+     "reference": "Abu Dawud 517"
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "name": "Muezzin",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Lita på muezzinen och be Allah förlåta muezzinerna.",
+     "reference": "Abu Dawud 517"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "name": "Moskébesökare",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Undervisa en besökare milt om han begår ett misstag; moskéer är till för åkallan, bön och Koranen.",
+     "reference": "Muslim 285"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "name": "Pilgrim (hajji)",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Håll pilgrimen trygg i det heliga huset; den som går in där är trygg.",
+     "reference": "Koranen 3:97"
+    },
+    {
+     "no": 2,
+     "right": "Provocera inte och gräl inte med en pilgrim, så att hans pilgrimsfärd förblir fri från oanständigt tal, orätt och gräl.",
+     "reference": "Koranen 2:197"
+    },
+    {
+     "no": 3,
+     "right": "Respektera en pilgrim som utför hajj uppriktigt, utan oanständighet eller synd, ty han återvänder fri från synder som ett nyfött barn.",
+     "reference": "Bukhari 1521"
+    },
+    {
+     "no": 4,
+     "right": "Hindra eller avskräck inte en pilgrim, ty en antagen hajj har ingen mindre belöning än Paradiset.",
+     "reference": "Bukhari 1773"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "name": "Rådgivare",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ta emot rådgivarens uppriktiga råd, ty religionen är uppriktigt råd.",
+     "reference": "Muslim 55"
+    },
+    {
+     "no": 2,
+     "right": "Besvara rådgivarens hälsningar.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 3,
+     "right": "Besök rådgivaren när han är sjuk.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 4,
+     "right": "Följ rådgivarens begravning.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 5,
+     "right": "Ta emot rådgivarens inbjudningar.",
+     "reference": "Bukhari 1240"
+    },
+    {
+     "no": 6,
+     "right": "Välsigna rådgivaren när han nyser.",
+     "reference": "Bukhari 1240"
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "name": "Den som gör gott (muhsin)",
+   "group": "I",
+   "group_name": "Utbildning, hälsa, media",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Klandra inte och klaga inte på dem som gör gott.",
+     "reference": "Koranen 9:91"
+    },
+    {
+     "no": 2,
+     "right": "Löna gott med gott, ty belöningen för godhet är godhet.",
+     "reference": "Koranen 55:60"
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "name": "Kamel / häst / åsna (riddjur)",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Frukta Allah när det gäller dessa stumma djur och rid dem när de är i skick.",
+     "reference": "Abu Dawud 2548"
+    },
+    {
+     "no": 2,
+     "right": "Ge dem god föda.",
+     "reference": "Abu Dawud 2548"
+    },
+    {
+     "no": 3,
+     "right": "Visa vänlighet mot varje levande varelse, t.ex. ge vatten åt en törstig.",
+     "reference": "Abu Dawud 2550"
+    },
+    {
+     "no": 4,
+     "right": "Använd inte djur som måltavlor för sport.",
+     "reference": "Muslim 1957"
+    },
+    {
+     "no": 5,
+     "right": "Skjut inte på och behandla inte ett fastbundet djur grymt; den som gör det är förbannad.",
+     "reference": "Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "name": "Boskap, får, getter (husdjur)",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ta hand om boskap, som ger dig en ren dryck i sin mjölk.",
+     "reference": "Koranen 16:66"
+    },
+    {
+     "no": 2,
+     "right": "Stäng inte in ett djur utan mat eller vatten; en människa straffas för detta.",
+     "reference": "Bukhari 2365"
+    },
+    {
+     "no": 3,
+     "right": "Var vänlig mot varje levande varelse, även genom att ge vatten.",
+     "reference": "Abu Dawud 2550"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "name": "Djur för slakt",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Gör allt med fullkomlighet; när du slaktar, gör det väl.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 2,
+     "right": "Slipa kniven så att djuret dör utan onödigt lidande.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 3,
+     "right": "Använd inte levande varelser som måltavlor och ställ dem inte i en fälla för sportens skull.",
+     "reference": "Muslim 1957"
+    },
+    {
+     "no": 4,
+     "right": "Använd inte levande varelser som måltavlor; den som gör det är förbannad.",
+     "reference": "Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "name": "Hund",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Var vänlig mot en törstig hund och ge den vatten; en man blev förlåten för detta.",
+     "reference": "Bukhari 2363"
+    },
+    {
+     "no": 2,
+     "right": "Ge en törstig hund vatten.",
+     "reference": "Bukhari 3467"
+    },
+    {
+     "no": 3,
+     "right": "Ge en törstig hund vatten.",
+     "reference": "Muslim 2245a"
+    },
+    {
+     "no": 4,
+     "right": "Var vänlig mot varje levande varelse; det ger belöning.",
+     "reference": "Bukhari 2363"
+    },
+    {
+     "no": 5,
+     "right": "Använd inte en höna eller ett djur som måltavla.",
+     "reference": "Muslim 1957; Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "name": "Katt",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Binda inte fast en katt utan att ge den mat eller låta den söka föda.",
+     "reference": "Bukhari 3318"
+    },
+    {
+     "no": 2,
+     "right": "Låt inte en katt svälta och undanhåll inte vatten från den.",
+     "reference": "Bukhari 2365"
+    },
+    {
+     "no": 3,
+     "right": "Var vänlig mot varje levande varelse; det ger belöning.",
+     "reference": "Bukhari 2363"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "name": "Fåglar",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Oroa inte en fågelmor genom att ta hennes ungar.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 2,
+     "right": "Lämna tillbaka ungarna till fågelmodern.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 3,
+     "right": "Använd inte fåglar som måltavlor för bågskytte.",
+     "reference": "Muslim 1958"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "name": "Myror och insekter",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Bränn inte ett myrsamhälle.",
+     "reference": "Muslim 2241"
+    },
+    {
+     "no": 2,
+     "right": "Straffa inte myror med eld; det tillkommer endast eldens Herre.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 3,
+     "right": "Undvik att skada myror.",
+     "reference": "Koranen 27:18"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "name": "Fiskar och havsdjur",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Använd inte levande varelser som måltavlor.",
+     "reference": "Muslim 1957"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "name": "Vilda djur",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Jaga eller döda inte landvilt under ihram.",
+     "reference": "Koranen 5:95"
+    },
+    {
+     "no": 2,
+     "right": "Betala skadestånd om du uppsåtligen dödar vilt under ihram.",
+     "reference": "Koranen 5:95"
+    },
+    {
+     "no": 3,
+     "right": "Jaga inte landvilt under pilgrimsfärden.",
+     "reference": "Koranen 5:96"
+    },
+    {
+     "no": 4,
+     "right": "Jaga inte vilt i Makkas fristad.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Skär inte av törnbuskarna och växterna i Makkas fristad.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 6,
+     "right": "Använd inte ett levande djur som måltavla för sport.",
+     "reference": "Bukhari 5515; Muslim 1958"
+    },
+    {
+     "no": 7,
+     "right": "Stympa inte ett levande djur.",
+     "reference": "Bukhari 5515"
+    },
+    {
+     "no": 8,
+     "right": "Bränn inte ett myrsamhälle; straff med eld tillkommer endast eldens Herre.",
+     "reference": "Abu Dawud 5268; Bukhari 3019"
+    },
+    {
+     "no": 9,
+     "right": "Lämna tillbaka ungar som tagits från en förtvivlad fågelmor.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 10,
+     "right": "När dödande är tillåtet, gör det på bästa sätt och skona djuret från lidande.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 11,
+     "right": "Gör inte djur orätt; deras rättigheter kommer att ges dem på uppståndelsens dag.",
+     "reference": "Muslim 2582"
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "name": "Djur i strid",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Slå inte djur i ansiktet.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 2,
+     "right": "Brännmärk inte djur i ansiktet.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 3,
+     "right": "Använd inte ett levande djur som skjutmål.",
+     "reference": "Bukhari 5515; Muslim 1958"
+    },
+    {
+     "no": 4,
+     "right": "Stympa inte ett levande djur.",
+     "reference": "Bukhari 5515"
+    },
+    {
+     "no": 5,
+     "right": "Straffa inte ett djur genom att bränna det.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 6,
+     "right": "Håll ett djurs lidande minimalt även vid slakt.",
+     "reference": "Muslim 1955"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "name": "Djur i allmänhet (alla varelser)",
+   "group": "J",
+   "group_name": "Djur",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Visa vänlighet, t.ex. ge vatten, åt varje levande varelse; det ger belöning.",
+     "reference": "Bukhari 2363; Muslim 2244"
+    },
+    {
+     "no": 2,
+     "right": "Stäng inte in ett djur utan att ge det mat eller låta det söka föda.",
+     "reference": "Bukhari 3318; Muslim 2242"
+    },
+    {
+     "no": 3,
+     "right": "Gör allt med fullkomlighet, även slakt; slipa kniven och skona djuret.",
+     "reference": "Muslim 1955"
+    },
+    {
+     "no": 4,
+     "right": "Använd inte ett levande djur som måltavla.",
+     "reference": "Bukhari 5515; Muslim 1958"
+    },
+    {
+     "no": 5,
+     "right": "Stympa inte djur.",
+     "reference": "Bukhari 5515"
+    },
+    {
+     "no": 6,
+     "right": "Bränn inte djur.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 7,
+     "right": "Slå inte ett djur i ansiktet.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 8,
+     "right": "Brännmärk inte ett djur i ansiktet.",
+     "reference": "Muslim 2116"
+    },
+    {
+     "no": 9,
+     "right": "Lämna tillbaka ungar som tagits från sin förtvivlade mor.",
+     "reference": "Abu Dawud 5268"
+    },
+    {
+     "no": 10,
+     "right": "Gör inte djur orätt; deras rättigheter kommer att göras upp mellan dem på uppståndelsens dag.",
+     "reference": "Muslim 2582"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "name": "Jorden",
+   "group": "K",
+   "group_name": "Miljö och ting",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sprid inte fördärv på jorden efter att den har ställts i ordning.",
+     "reference": "Koranen 7:56"
+    },
+    {
+     "no": 2,
+     "right": "Sträva inte efter att sprida ofog eller förstöra grödor och boskap; Allah ogillar ofog.",
+     "reference": "Koranen 2:205"
+    },
+    {
+     "no": 3,
+     "right": "Gör inga gärningar som sprider fördärv på land och till havs.",
+     "reference": "Koranen 30:41"
+    },
+    {
+     "no": 4,
+     "right": "Slösa inte med resurser.",
+     "reference": "Koranen 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Plantera träd eller grödor; det är en fortlöpande välgärning.",
+     "reference": "Muslim 1552; Bukhari 2320"
+    },
+    {
+     "no": 6,
+     "right": "Plantera även om Timmen är över dig och du håller en planta i handen.",
+     "reference": "Ahmad 12902"
+    },
+    {
+     "no": 7,
+     "right": "Smutsa inte ner vägar eller skuggiga viloplatser.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 8,
+     "right": "Ta bort skadliga saker från vägar.",
+     "reference": "Muslim 2618; Muslim 553"
+    },
+    {
+     "no": 9,
+     "right": "Bevara skapelsens balans och rubba den inte.",
+     "reference": "Koranen 55:7-9"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "name": "Träd och växter",
+   "group": "K",
+   "group_name": "Miljö och ting",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Plantera ett träd eller så ett frö; vad en människa, fågel eller ett djur äter av det är en välgärning.",
+     "reference": "Bukhari 2320"
+    },
+    {
+     "no": 2,
+     "right": "Plantera en planta även om Timmen står för dörren.",
+     "reference": "Ahmad 12902"
+    },
+    {
+     "no": 3,
+     "right": "Förstör inte grödor; Allah ogillar att ofog sprids.",
+     "reference": "Koranen 2:205"
+    },
+    {
+     "no": 4,
+     "right": "Skär inte av törnbuskar eller växter i Makkas fristad.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Fäll inte träd i Madinas fristad.",
+     "reference": "Bukhari 1867"
+    },
+    {
+     "no": 6,
+     "right": "Sprid inte fördärv på jorden.",
+     "reference": "Koranen 7:56"
+    },
+    {
+     "no": 7,
+     "right": "Slösa inte med resurser.",
+     "reference": "Koranen 7:31"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "name": "Vatten (floder, brunnar)",
+   "group": "K",
+   "group_name": "Miljö och ting",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Dela betesmark, vatten och eld med muslimerna.",
+     "reference": "Abu Dawud 3477"
+    },
+    {
+     "no": 2,
+     "right": "Håll inte inne överskottsvatten, vilket hindrar andra från att beta sina djur.",
+     "reference": "Bukhari 2353"
+    },
+    {
+     "no": 3,
+     "right": "Ge en törstig varelse vatten; det ger belöning.",
+     "reference": "Bukhari 2363; Muslim 2244"
+    },
+    {
+     "no": 4,
+     "right": "Ät och drick men slösa inte.",
+     "reference": "Koranen 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Urinera inte i stillastående vatten för att sedan tvätta dig i det.",
+     "reference": "Bukhari 239"
+    },
+    {
+     "no": 6,
+     "right": "Uträtta inte dina behov på vägar eller skuggiga viloplatser.",
+     "reference": "Muslim 269"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "name": "Luft och föroreningar",
+   "group": "K",
+   "group_name": "Miljö och ting",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sprid inte fördärv på jorden.",
+     "reference": "Koranen 7:56"
+    },
+    {
+     "no": 2,
+     "right": "Smutsa inte ner vägar eller skugga som människor använder.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 3,
+     "right": "Ta bort skadliga saker från muslimernas väg.",
+     "reference": "Muslim 2618"
+    },
+    {
+     "no": 4,
+     "right": "Slösa inte med resurser.",
+     "reference": "Koranen 7:31"
+    },
+    {
+     "no": 5,
+     "right": "Rikta inte ett vapen mot din bror.",
+     "reference": "Muslim 2617"
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "name": "Vägar",
+   "group": "K",
+   "group_name": "Miljö och ting",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Om du sitter vid vägar, ge vägen dess rätt.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 2,
+     "right": "Sänk blicken på vägen.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 3,
+     "right": "Skada inte andra på vägen.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 4,
+     "right": "Besvara hälsningen på vägen.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Uppmana till det goda och förbjud det onda på vägen.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 6,
+     "right": "Ta bort störande saker från vägen.",
+     "reference": "Muslim 2618; Muslim 553"
+    },
+    {
+     "no": 7,
+     "right": "Uträtta inte dina behov på genomfartsleder eller i skugga där människor vilar.",
+     "reference": "Muslim 269"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "name": "Offentliga platser och parker",
+   "group": "K",
+   "group_name": "Miljö och ting",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ta bort störande saker från muslimernas vägar.",
+     "reference": "Muslim 2618"
+    },
+    {
+     "no": 2,
+     "right": "Ta bort det som är till skada från vägen.",
+     "reference": "Muslim 553"
+    },
+    {
+     "no": 3,
+     "right": "Uträtta inte dina behov på allmänna vägar eller i skugga.",
+     "reference": "Muslim 269"
+    },
+    {
+     "no": 4,
+     "right": "Skada inte andra på allmänna platser.",
+     "reference": "Bukhari 2465"
+    },
+    {
+     "no": 5,
+     "right": "Sprid inte fördärv.",
+     "reference": "Koranen 7:56"
+    },
+    {
+     "no": 6,
+     "right": "Slösa inte.",
+     "reference": "Koranen 7:31"
+    },
+    {
+     "no": 7,
+     "right": "Förstör inte grödor eller boskap för att sprida fördärv.",
+     "reference": "Koranen 2:205"
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "name": "Moské (byggnad)",
+   "group": "K",
+   "group_name": "Miljö och ting",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Åkalla ingen annan än Allah i moskéerna, som tillhör Honom.",
+     "reference": "Koranen 72:18"
+    },
+    {
+     "no": 2,
+     "right": "Låt endast troende som tror på Allah och den sista dagen underhålla moskéerna.",
+     "reference": "Koranen 9:18"
+    },
+    {
+     "no": 3,
+     "right": "Spotta inte i moskén; det är en synd, och botgöringen är att begrava det.",
+     "reference": "Bukhari 415; Muslim 553"
+    },
+    {
+     "no": 4,
+     "right": "Använd inte moskéer för urin eller smuts; behåll dem för åkallan, bön och Koranen, och tvätta bort all orenhet.",
+     "reference": "Muslim 285"
+    },
+    {
+     "no": 5,
+     "right": "Bygg moskéer i grannskapen och håll dem rena och väldoftande.",
+     "reference": "Abu Dawud 455"
+    },
+    {
+     "no": 6,
+     "right": "Sopa moskén.",
+     "reference": "Bukhari 458"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "name": "Haram och Madinas helgedom",
+   "group": "K",
+   "group_name": "Miljö och ting",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kränk inte ritualerna, de heliga månaderna eller offergåvorna.",
+     "reference": "Koranen 5:2"
+    },
+    {
+     "no": 2,
+     "right": "Behandla Makka som en trygg fristad.",
+     "reference": "Koranen 29:67"
+    },
+    {
+     "no": 3,
+     "right": "Jaga inte viltet i Makka, en fristad.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 4,
+     "right": "Skär inte av törnen och gräset i Makka.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 5,
+     "right": "Ta upp borttappat gods i Makka endast för att utropa det.",
+     "reference": "Bukhari 1587; Bukhari 1834"
+    },
+    {
+     "no": 6,
+     "right": "Strid inte i Makka.",
+     "reference": "Bukhari 1834"
+    },
+    {
+     "no": 7,
+     "right": "Fäll inte träden i Madina, en fristad.",
+     "reference": "Bukhari 1867"
+    },
+    {
+     "no": 8,
+     "right": "Inför inga nyheter i religionen i Madina; den som gör det bär förbannelsen från Allah, änglarna och alla människor.",
+     "reference": "Muslim 1370; Muslim 1366; Bukhari 1867"
+    },
+    {
+     "no": 9,
+     "right": "Ge inte skydd åt den som inför nyheter i religionen i Madina.",
+     "reference": "Muslim 1370; Muslim 1366"
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "name": "Himmel, berg och hav (skapelsen)",
+   "group": "K",
+   "group_name": "Miljö och ting",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Överskrid inte balansen; väg med rättvisa.",
+     "reference": "Koranen 55:8-9"
+    },
+    {
+     "no": 2,
+     "right": "Sprid inte fördärv på jorden efter att den har ställts i ordning.",
+     "reference": "Koranen 7:56"
+    },
+    {
+     "no": 3,
+     "right": "Ta havsvilt som tillåten försörjning, med begränsningar under ihram.",
+     "reference": "Koranen 5:96"
+    },
+    {
+     "no": 4,
+     "right": "Straffa inte en varelse med eld; även myror prisar Allah.",
+     "reference": "Bukhari 3019; Abu Dawud 5268"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "name": "Mat och rikedom",
+   "group": "K",
+   "group_name": "Miljö och ting",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Slösa inte med mat och egendom; ät och drick men var inte slösaktig.",
+     "reference": "Koranen 7:31"
+    },
+    {
+     "no": 2,
+     "right": "Spendera inte slösaktigt; de slösaktiga är djävlarnas bröder.",
+     "reference": "Koranen 17:26-27"
+    },
+    {
+     "no": 3,
+     "right": "Slösa inte bort egendom genom överdåd, vilket Allah ogillar.",
+     "reference": "Bukhari 1477"
+    },
+    {
+     "no": 4,
+     "right": "Dela maten; mat för två räcker för tre, och mat för tre räcker för fyra.",
+     "reference": "Bukhari 5392"
+    },
+    {
+     "no": 5,
+     "right": "Använd maten fullt ut: slicka fingrarna och faten, eftersom du inte vet var välsignelsen ligger.",
+     "reference": "Muslim 2033a"
+    },
+    {
+     "no": 6,
+     "right": "Ta eller förbruka inte egendom orättmätigt; handla endast med ömsesidigt samtycke.",
+     "reference": "Koranen 4:29"
+    },
+    {
+     "no": 7,
+     "right": "Använd din egendom rätt och håll inte inne den från släktingar, de fattiga och resenärer.",
+     "reference": "Koranen 17:26"
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "name": "Sig själv (själen)",
+   "group": "L",
+   "group_name": "Jaget",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Döda inte er själva.",
+     "reference": "Koranen 4:29"
+    },
+    {
+     "no": 2,
+     "right": "Kasta inte er själva i fördärvet.",
+     "reference": "Koranen 2:195"
+    },
+    {
+     "no": 3,
+     "right": "Begå inte självmord på något sätt; det är förbjudet och starkt varnas för det.",
+     "reference": "Bukhari 5778"
+    },
+    {
+     "no": 4,
+     "right": "Döda inte en troende orättmätigt; det är en svår synd.",
+     "reference": "Koranen 4:93"
+    },
+    {
+     "no": 5,
+     "right": "Ge själen dess rätt: håll en balans mellan gudstjänst och vila.",
+     "reference": "Abu Dawud 1369"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "name": "Kroppen",
+   "group": "L",
+   "group_name": "Jaget",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Ge kroppen dess rätt: fasta och be inte hela natten utan vila.",
+     "reference": "Bukhari 1975"
+    },
+    {
+     "no": 2,
+     "right": "Ge själen dess rätt: fasta och bryt fastan, be och sov.",
+     "reference": "Abu Dawud 1369"
+    },
+    {
+     "no": 3,
+     "right": "Kasta dig inte i fördärvet.",
+     "reference": "Koranen 2:195"
+    },
+    {
+     "no": 4,
+     "right": "Undvik berusningsmedel, som är smuts från Satans verk.",
+     "reference": "Koranen 5:90"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "name": "Ögonen",
+   "group": "L",
+   "group_name": "Jaget",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Sänk blicken och bevara kyskheten.",
+     "reference": "Koranen 24:30"
+    },
+    {
+     "no": 2,
+     "right": "Se inte på det förbjudna; ögonen begår zina genom det.",
+     "reference": "Bukhari 6243"
+    },
+    {
+     "no": 3,
+     "right": "Följ inte det du saknar kunskap om; synen kommer att ställas till svars.",
+     "reference": "Koranen 17:36"
+    },
+    {
+     "no": 4,
+     "right": "Ge ögonen deras rätt: stanna inte uppe hela natten i gudstjänst så att de inte får vila.",
+     "reference": "Bukhari 1975"
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "name": "Öron och tunga",
+   "group": "L",
+   "group_name": "Jaget",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Följ inte utan kunskap; hörseln, synen och hjärtat kommer att ställas till svars.",
+     "reference": "Koranen 17:36"
+    },
+    {
+     "no": 2,
+     "right": "Tala gott eller var tyst.",
+     "reference": "Bukhari 6475; Bukhari 6018"
+    },
+    {
+     "no": 3,
+     "right": "Bevaka det som finns mellan dina käkar och ben, för att nå Paradiset.",
+     "reference": "Bukhari 6474"
+    },
+    {
+     "no": 4,
+     "right": "Tala inte om det förbjudna; det är tungans zina.",
+     "reference": "Bukhari 6243"
+    },
+    {
+     "no": 5,
+     "right": "Håll andra trygga från din tunga och dina händer.",
+     "reference": "Bukhari 10"
+    },
+    {
+     "no": 6,
+     "right": "Förtala inte.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 7,
+     "right": "Spionera inte.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 8,
+     "right": "Gör inte narr.",
+     "reference": "Koranen 49:11"
+    },
+    {
+     "no": 9,
+     "right": "Förolämpa inte med öknamn.",
+     "reference": "Koranen 49:11"
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "name": "Händer och fötter",
+   "group": "L",
+   "group_name": "Jaget",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Skada inte andra med din tunga eller dina händer.",
+     "reference": "Bukhari 10"
+    },
+    {
+     "no": 2,
+     "right": "Kasta er inte i fördärvet med era egna händer.",
+     "reference": "Koranen 2:195"
+    },
+    {
+     "no": 3,
+     "right": "Ta inte liv orättmätigt.",
+     "reference": "Koranen 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Ta inte andras egendom orättmätigt.",
+     "reference": "Koranen 4:29"
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "name": "Hjärtat",
+   "group": "L",
+   "group_name": "Jaget",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Kom till Allah med ett friskt hjärta, ty endast den som gör det blir räddad.",
+     "reference": "Koranen 26:88-89"
+    },
+    {
+     "no": 2,
+     "right": "Håll ditt hjärta friskt, eftersom dess hälsa avgör hela kroppens hälsa.",
+     "reference": "Bukhari 52"
+    },
+    {
+     "no": 3,
+     "right": "Avundas, hata eller vänd inte ryggen åt varandra; gudsfruktan finns här.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 4,
+     "right": "Akta dig för misstänksamhet, svartsjuka och hat.",
+     "reference": "Bukhari 6064"
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "name": "Förnuftet",
+   "group": "L",
+   "group_name": "Jaget",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Undvik berusningsmedel, som är smuts från Satans verk.",
+     "reference": "Koranen 5:90"
+    },
+    {
+     "no": 2,
+     "right": "Drick inget berusningsmedel; varje berusningsmedel är khamr och förbjudet.",
+     "reference": "Muslim 2003a"
+    },
+    {
+     "no": 3,
+     "right": "Drick inte khamr i denna värld utan att ångra dig, annars berövas du det i livet efter detta.",
+     "reference": "Bukhari 5575"
+    },
+    {
+     "no": 4,
+     "right": "Följ inte det du saknar kunskap om; hörseln, synen och förståndet kommer att ställas till svars.",
+     "reference": "Koranen 17:36"
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "name": "Tid och hälsa",
+   "group": "L",
+   "group_name": "Jaget",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Använd din tid till tro, goda gärningar och till att uppmana till sanning och tålamod.",
+     "reference": "Koranen 103:1-3"
+    },
+    {
+     "no": 2,
+     "right": "Slösa inte bort hälsa och fritid, två välsignelser som många människor förlorar.",
+     "reference": "Bukhari 6412"
+    },
+    {
+     "no": 3,
+     "right": "Ge din kropp och själ deras rätt till vila; överbelasta dem inte.",
+     "reference": "Bukhari 1975; Abu Dawud 1369"
+    },
+    {
+     "no": 4,
+     "right": "Förstör inte er själva.",
+     "reference": "Koranen 2:195"
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "name": "Människans privatliv och heder",
+   "group": "L",
+   "group_name": "Jaget",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Spionera inte, leta inte efter fel och förtala inte.",
+     "reference": "Koranen 49:12"
+    },
+    {
+     "no": 2,
+     "right": "Gör inte narr av eller svärta ner andra och använd inga förolämpande öknamn.",
+     "reference": "Koranen 49:11"
+    },
+    {
+     "no": 3,
+     "right": "Gå inte in i hem utan tillstånd och hälsning.",
+     "reference": "Koranen 24:27"
+    },
+    {
+     "no": 4,
+     "right": "Akta dig för misstänksamhet; spionera inte, avundas inte och hata inte.",
+     "reference": "Bukhari 6064"
+    },
+    {
+     "no": 5,
+     "right": "Betrakta en muslims blod, egendom och heder som okränkbara.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 6,
+     "right": "Betrakta liv, egendom och heder som heliga, liksom denna dag.",
+     "reference": "Bukhari 1739"
+    },
+    {
+     "no": 7,
+     "right": "Sprid inte skamlöshet bland de troende; det straffas.",
+     "reference": "Koranen 24:19"
+    },
+    {
+     "no": 8,
+     "right": "Gör inte en medmuslim orätt, överge honom inte och förakta honom inte.",
+     "reference": "Muslim 2564a"
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "name": "Människans liv",
+   "group": "L",
+   "group_name": "Jaget",
+   "rights_to_give": [
+    {
+     "no": 1,
+     "right": "Döda inte en enda människa orättmätigt; det är som att döda hela mänskligheten, och att rädda en är som att rädda alla.",
+     "reference": "Koranen 5:32"
+    },
+    {
+     "no": 2,
+     "right": "Döda inte det liv som Allah har gjort heligt annat än med rätt.",
+     "reference": "Koranen 6:151"
+    },
+    {
+     "no": 3,
+     "right": "Ta inte ett heligt liv annat än med laglig rätt; om du är en arvinge med befogenhet, överskrid inte gränserna.",
+     "reference": "Koranen 17:33"
+    },
+    {
+     "no": 4,
+     "right": "Döda inte en troende med avsikt; det straffas med Helvetet.",
+     "reference": "Koranen 4:93"
+    },
+    {
+     "no": 5,
+     "right": "Betrakta liv, egendom och heder som heliga.",
+     "reference": "Bukhari 1739"
+    },
+    {
+     "no": 6,
+     "right": "Betrakta en muslims blod som okränkbart.",
+     "reference": "Muslim 2564a"
+    },
+    {
+     "no": 7,
+     "right": "Döda inte er själva.",
+     "reference": "Koranen 4:29"
+    }
+   ]
+  }
+ ]
+}
