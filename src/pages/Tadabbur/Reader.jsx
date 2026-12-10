@@ -280,22 +280,6 @@ export function WebSearch({ call }) {
   </section>;
 }
 
-function AdditionalDictionaries({ result }) {
-  if (result.error) return <p role="status">{result.error}</p>;
-  if (!result.data) return <p role="status">Loading additional dictionaries…</p>;
-  return result.data.map(entry => <article key={entry.id} className="qs-result qs-dictionary-entry">
-    <div>
-      <h3>{entry.title}</h3>
-      <small>{entry.author} · <a href={entry.url} target="_blank" rel="noopener noreferrer">View original on Tafsir.app</a></small>
-      {entry.status === 'missing' && <p>No entry is available for this root.</p>}
-      {entry.status === 'unavailable' && <p>This dictionary is temporarily unavailable.</p>}
-      {entry.status === 'original' && <p>English translation is unavailable. The original Arabic entry is shown below.</p>}
-      {entry.status === 'translated' && <small>Machine-translated from Arabic</small>}
-      {entry.paragraphs?.map((text, index) => <p key={index} lang={entry.status === 'original' ? 'ar' : 'en'} dir={entry.status === 'original' ? 'rtl' : 'ltr'}>{text}</p>)}
-    </div>
-  </article>);
-}
-
 const ayahReference = address => address.split(':', 2).join(':');
 
 export function Research({ call, reading, word }) {
@@ -307,8 +291,6 @@ export function Research({ call, reading, word }) {
   const page = pageState.address === address ? pageState.page : 1;
   const reference = selected?.address === address ? selected.reference : '';
   const detail = useStudyData(call, address && '/study/word?' + new URLSearchParams({ address, page, ...(source === 'Grammar' ? { grammar: '1' } : {}) }));
-  const dictionaries = useStudyData(call, address && source === 'Dictionary' && detail.data?.root &&
-    '/study/dictionaries?' + new URLSearchParams({ address }));
   const occurrence = useStudyData(call, address && reference && source === 'Roots' && '/study/word?' + new URLSearchParams({ address, reference }));
   return <section className="qs-research qs-research-workspace">
     <div className="qs-line qs-detail-heading"><h2>Research</h2><TextControls panel="research" settings={settings} /></div>
@@ -320,7 +302,6 @@ export function Research({ call, reading, word }) {
           {source === 'Dictionary' && <>{detail.data.entries.length ? detail.data.entries.map(entry => <article key={entry.id} className="qs-result qs-dictionary-entry"><div>
             <strong>{entry.heading} · <span dir="rtl" lang="ar">{detail.data.root}</span></strong><p>{entry.english}</p>
           </div></article>) : <p>{word.meaning ? plainText(word.meaning) : 'No dictionary entry is available.'}</p>}
-            {detail.data.root && <AdditionalDictionaries result={dictionaries} />}
           </>}
           {source === 'Roots' && (detail.data.root ? <>
             <dl className="qs-word-facts"><dt>Root letters</dt><dd lang="ar" dir="rtl">{detail.data.root}</dd><dt>Uses in the Quran</dt><dd>{detail.data.count} words</dd><dt>Lemma</dt><dd lang="ar" dir="rtl">{detail.data.lemma || '—'}</dd></dl>

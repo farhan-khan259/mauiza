@@ -319,6 +319,7 @@
   .qs-mobile-phase-control { position: relative; display: flex; align-items: center; }
   .qs-mobile-phase-control svg { position: absolute; inset-inline-end: 5px; pointer-events: none; }
   .qs-studio .qs-mobile-phase select { appearance: none; -webkit-appearance: none; min-height: 32px; min-width: 105px; background: var(--qs-mint); color: #08251a; -webkit-text-fill-color: #08251a; border: 0; padding: 4px 20px 4px 8px; font-weight: 800; }
+  html[data-theme="dark"] .qs-studio .qs-mobile-phase select { background: var(--qs-mint) !important; color: #08251a !important; border-color: transparent !important; -webkit-text-fill-color: #08251a; }
   .qs-studio .qs-mobile-phase select:focus-visible { outline: 2px solid #08251a; outline-offset: -2px; }
   .qs-studio .qs-mobile-phase select option { color: var(--qs-text); -webkit-text-fill-color: var(--qs-text); background: var(--qs-bg); }
   .qs-studio .qs-mobile-phase small { color: #08251a; font-weight: 800; }
@@ -340,7 +341,7 @@
 .qs-verse-tafsir .qs-line { flex-wrap: wrap; }
 .qs-verse-tafsir .qs-tafsir-text { max-height: min(42vh, 440px); overflow: auto; padding-inline-end: 8px; line-height: 1.65; }
 .qs-grammar-part { border-top: 1px solid var(--qs-line); margin-top: 12px; padding-top: 12px; }
-.qs-dictionary-entry p { white-space: pre-wrap; max-height: 18rem; overflow: auto; }
+.qs-dictionary-entry p { white-space: pre-wrap; max-height: 18rem; overflow: auto; overflow-wrap: anywhere; word-break: break-word; }
 .qs-web-preview { display: grid; gap: 7px; min-width: 0; }
 .qs-web-preview iframe { width: 100%; height: clamp(190px, 33vh, 440px); border: 1px solid var(--qs-line); border-radius: 8px; background: #fff; }
 .qs-resize-handle { flex: none; touch-action: none; border-radius: 5px; background: #28483d; }
@@ -393,9 +394,10 @@
 .qs-stack-translate output { display: block; min-height: 72px; padding: 10px; border: 1px solid var(--qs-line); border-radius: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
 .qs-notes textarea { max-height: min(65dvh, 580px); }
 .qs-note-format .qs-button { min-width: 34px; }
+.qs-grammar-parts,.qs-word-facts { min-width: 0; max-width: 100%; }
 .qs-word-facts { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 5px 14px; margin: 4px 0; }
 .qs-word-facts > div { display: contents; }
-.qs-word-facts dd { margin: 0; text-align: start; }
+.qs-word-facts dd { min-width: 0; margin: 0; text-align: start; overflow-wrap: anywhere; word-break: break-word; }
 .qs-root-occurrence > div { width: 100%; }
 .qs-docs .qs-document-grid { grid-template-columns: minmax(0, 1fr); }
 .qs-doc-tab { display: flex; align-items: center; gap: 3px; flex: none; }
@@ -452,9 +454,10 @@
 .qs-research-workspace { display: grid; grid-template-rows: auto auto minmax(0, 1fr); gap: 6px; align-content: stretch; min-height: 0; padding: 0; overflow: hidden; }
 .qs-research-workspace > .qs-detail-heading,.qs-research-workspace > .qs-actions { padding: 0 7px; }
 .qs-research-workspace > .qs-research-content {
-  align-content: start; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin;
+  align-content: start; min-width: 0; max-width: 100%; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin;
   min-height: 0; padding: 10px; background: var(--qs-panel); border: 1px solid var(--qs-line); border-radius: 10px;
 }
+.qs-research-workspace .qs-result,.qs-research-workspace .qs-result > div,.qs-research-workspace output { min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-break: break-word; }
 .qs-research-workspace .qs-dictionary-entry p { max-height: none; overflow: visible; }
 .qs-research-workspace .qs-dictionary-entry p + p { margin-top: .75em; }
 .qs-research-sheet .qs-research-workspace { height: calc(100% - 65px); }

@@ -43,16 +43,16 @@ export default function Grammar({ word, detail }) {
     segments.find(segment => segment.pos !== 'DET') || segments[0];
   if (!primary) return <p>No grammar details are available.</p>;
   return <div className="qs-grammar-parts">
-    <GrammarPart segment={primary} word={word.arabic} root={primary.root} lemma={primary.lemma} doer={detail.doer} />
+    <GrammarPart segment={primary} word={word.arabic} root={primary.root} lemma={primary.lemma} doer={detail.doer} definite={segments.some(segment => segment.pos === 'DET')} />
     {segments.map((segment, index) => segment === primary ? null :
       <section className="qs-grammar-part" key={index}>
         <h3>{segment.features.includes('PREFIX') ? 'Connected prefix' : segment.features.includes('SUFFIX') ? 'Connected suffix' : 'Connected word'}</h3>
-        <GrammarPart segment={segment} word={segment.form} root={segment.root} lemma={segment.lemma} doer={segment.pos === 'V' ? detail.doer : null} />
+        <GrammarPart segment={segment} word={segment.pos === 'DET' && segments[index - 1]?.pos === 'P' && segments[index - 1]?.features.includes('l:P+') ? 'ال' : segment.form} root={segment.root} lemma={segment.lemma} doer={segment.pos === 'V' ? detail.doer : null} />
       </section>)}
   </div>;
 }
 
-function GrammarPart({ segment, word, root, lemma, doer }) {
+function GrammarPart({ segment, word, root, lemma, doer, definite = false }) {
   const features = segment?.features || [];
   const agreement = features.map(value => /^([123])?([MF])?([SDP])?$/.exec(value.replace(/^PRON:/, ''))).find(Boolean) || [];
   const [, person, gender, number] = agreement;
@@ -62,7 +62,7 @@ function GrammarPart({ segment, word, root, lemma, doer }) {
   const implicit = implicitPronouns[[person, gender, number].filter(Boolean).join('')] ||
     implicitPronouns[[person, number].filter(Boolean).join('')];
   const doerValue = doer?.implicit
-    ? <>{doer.text && <><span lang="ar" dir="rtl">{doer.text}</span> · </>}{implicit ? implicit + ' (implicit)' : 'Implicit'}</>
+    ? <>{implicit ? implicit + ' (implicit)' : 'Implicit'}{doer.text && <> · <span lang="ar" dir="rtl">{doer.text}</span></>}</>
     : doer?.text || 'Unavailable';
   return <>
     <dl className="qs-word-facts">
@@ -77,7 +77,7 @@ function GrammarPart({ segment, word, root, lemma, doer }) {
         {segment.pos === 'PRON' && <GrammarValue label="Point of view" value={persons[person]} />}
         <GrammarValue label="Number" value={numbers[number]} />
         <GrammarValue label="Gender" value={genders[gender]} />
-        <GrammarValue label="Form" value={segment.pos === 'PN' || features.includes('PROP') ? 'Proper' : segment.pos === 'N' ? 'Common' : null} />
+        <GrammarValue label="Form" value={segment.pos === 'PN' || features.includes('PROP') ? 'Proper' : definite || features.includes('DEF') ? 'Definite' : features.includes('INDEF') ? 'Indefinite' : null} />
       </>}
       {verb && <>
         <GrammarValue label="Time" value={knownFeature(features, times)} />
