@@ -83,6 +83,13 @@ function AyahDetails({ call, ayah }) {
         {mode === 'context' ? (response.data ? (response.data.entries.length ? response.data.entries.map((entry, index) => <article className="qs-context-entry" key={index}>
           <small>{entry.source}{entry.from !== entry.to && ' · Covers ayahs ' + entry.surah + ':' + entry.from + '–' + entry.to}</small>
           <div className="qs-context-text">{contextParagraphs(entry.context).map((paragraph, i) => <p key={i} dir="auto">{paragraph}</p>)}</div>
+          {entry.grading?.length > 0 && <div className="qs-context-grading">
+            <strong>Narration grading</strong>
+            <p><small>Grades are from a checking pass and have not been scholar-reviewed.</small></p>
+            <ul>{entry.grading.map((item, i) => <li key={i}>
+              <strong>{item.narrator}</strong> · {item.hadith_book_and_number} · Grade: {item.grade}{item.graded_by && <> · Graded by: {item.graded_by}</>}
+            </li>)}</ul>
+          </div>}
           {entry.chains?.length > 0 && <details><summary>Chains of transmission</summary><ul>{entry.chains.map((chain, i) => <li key={i}>{chain}</li>)}</ul></details>}
         </article>) : <p>We don’t have data for this ayah’s context.</p>) : <p role="status">Loading context…</p>)
           : text ? <>{response.data.coverage && <small>Commentary covers {response.data.coverage.join(', ')}</small>}{response.data.fallbackFrom && <small> · Showing {response.data.name} because {response.data.fallbackFrom} had no available commentary.</small>}{response.data.attribution && <small className="qs-tafsir-credit">{response.data.attribution}</small>}{tafsirParagraphs(text).map((paragraph, index) =>
