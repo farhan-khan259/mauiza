@@ -77,7 +77,7 @@ function GrammarPart({ segment, word, root, lemma, doer, definite = false }) {
         {segment.pos === 'PRON' && <GrammarValue label="Point of view" value={persons[person]} />}
         <GrammarValue label="Number" value={numbers[number]} />
         <GrammarValue label="Gender" value={genders[gender]} />
-        <GrammarValue label="Form" value={segment.pos === 'PN' || features.includes('PROP') ? 'Proper' : definite || features.includes('DEF') ? 'Definite' : features.includes('INDEF') ? 'Indefinite' : null} />
+        <GrammarValue label="Form" value={segment.pos === 'PN' || features.includes('PROP') ? 'Proper' : definite || features.includes('DEF') ? 'Proper' : features.includes('INDEF') ? 'Common' : null} />
       </>}
       {verb && <>
         <GrammarValue label="Time" value={knownFeature(features, times)} />
