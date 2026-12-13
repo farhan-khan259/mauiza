@@ -85,10 +85,12 @@ function AyahDetails({ call, ayah }) {
           <div className="qs-context-text">{contextParagraphs(entry.context).map((paragraph, i) => <p key={i} dir="auto">{paragraph}</p>)}</div>
           {entry.grading?.length > 0 && <div className="qs-context-grading">
             <strong>Narration grading</strong>
-            <p><small>Grades are from a checking pass and have not been scholar-reviewed.</small></p>
-            <ul>{entry.grading.map((item, i) => <li key={i}>
-              <strong>{item.narrator}</strong> · {item.hadith_book_and_number} · Grade: {item.grade}{item.graded_by && <> · Graded by: {item.graded_by}</>}
-            </li>)}</ul>
+            <div className="qs-grading-list">{entry.grading.map((item, i) => <dl className="qs-grading-item" key={i}>
+              <div><dt>Book</dt><dd>{item.narrator}</dd></div>
+              <div><dt>No.</dt><dd>{item.hadith_book_and_number}</dd></div>
+              <div><dt>Grade</dt><dd>{item.grade}</dd></div>
+              {item.graded_by && <div><dt>Graded by</dt><dd>{item.graded_by}</dd></div>}
+            </dl>)}</div>
           </div>}
           {entry.chains?.length > 0 && <details><summary>Chains of transmission</summary><ul>{entry.chains.map((chain, i) => <li key={i}>{chain}</li>)}</ul></details>}
         </article>) : <p>We don’t have data for this ayah’s context.</p>) : <p role="status">Loading context…</p>)
