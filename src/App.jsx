@@ -82,6 +82,31 @@ export default function App() {
     document.querySelector('meta[property="og:url"]')?.setAttribute("content", canonicalUrl);
   }, [pathname]);
 
+  // A shortcut created after client-side navigation must launch the current page.
+  useEffect(() => {
+    if (legacyPath || pathname.startsWith("/j/") || pathname.startsWith(platformPath + "/room/")) return;
+    const title = getPageTitle(pathname);
+    if (title === "Page Not Found") return;
+    const startUrl = window.location.href;
+    const manifest = {
+      id: startUrl,
+      start_url: startUrl,
+      scope: window.location.origin + "/",
+      display: "browser",
+      name: pathname === "/" ? "Mauiza" : `${title} | Mauiza`,
+      short_name: pathname === "/" ? "Mauiza" : title,
+      icons: [{ src: new URL("/logo.jpeg", startUrl).href, type: "image/jpeg" }],
+    };
+    const link = document.createElement("link");
+    link.rel = "manifest";
+    link.href = URL.createObjectURL(new Blob([JSON.stringify(manifest)], { type: "application/manifest+json" }));
+    document.head.appendChild(link);
+    return () => {
+      link.remove();
+      URL.revokeObjectURL(link.href);
+    };
+  }, [pathname, search, hash, legacyPath]);
+
   if (legacyPath) return <Navigate to={{ pathname: landingPath + pathname.slice(legacyLandingPath.length), search, hash }} replace />;
   if (inPlatform) return (
     <LanguageProvider>
