@@ -382,7 +382,7 @@
 .qs-grading-list { display: grid; gap: 8px; margin-top: 6px; }
 .qs-grading-item {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(110px, 100%), 1fr));
   gap: 8px 14px;
   margin: 0;
   padding: 10px;

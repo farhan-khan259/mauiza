@@ -3,6 +3,7 @@ import { BookOpen, ChevronLeft, ChevronRight, FileText, LockKeyhole, Play, Squar
 import { plainText, safeLink } from './client';
 import { TextControls, ResourceChooser, usePanelAppearance } from './StudyControls';
 import { NotePreview } from './Notes';
+import { gradingDetails } from './grading';
 import Grammar from './Grammar';
 
 export function useVerse(call, key, lang) {
@@ -85,12 +86,16 @@ function AyahDetails({ call, ayah }) {
           <div className="qs-context-text">{contextParagraphs(entry.context).map((paragraph, i) => <p key={i} dir="auto">{paragraph}</p>)}</div>
           {entry.grading?.length > 0 && <div className="qs-context-grading">
             <strong>Narration grading</strong>
-            <div className="qs-grading-list">{entry.grading.map((item, i) => <dl className="qs-grading-item" key={i}>
-              <div><dt>Book</dt><dd>{item.narrator}</dd></div>
-              <div><dt>No.</dt><dd>{item.hadith_book_and_number}</dd></div>
-              <div><dt>Grade</dt><dd>{item.grade}</dd></div>
-              {item.graded_by && <div><dt>Graded by</dt><dd>{item.graded_by}</dd></div>}
-            </dl>)}</div>
+            <div className="qs-grading-list">{entry.grading.map((item, i) => {
+              const { references, grader } = gradingDetails(item);
+              return <dl className="qs-grading-item" key={i}>
+                <div><dt>Narrator</dt><dd>{item.narrator}</dd></div>
+                <div><dt>Book</dt><dd>{references.map(ref => ref.book).join(' / ')}</dd></div>
+                <div><dt>No.</dt><dd>{references.map(ref => ref.number).join(' / ')}</dd></div>
+                <div><dt>Grade</dt><dd>{item.grade}</dd></div>
+                {grader && <div><dt>Graded by</dt><dd>{grader}</dd></div>}
+              </dl>;
+            })}</div>
           </div>}
           {entry.chains?.length > 0 && <details><summary>Chains of transmission</summary><ul>{entry.chains.map((chain, i) => <li key={i}>{chain}</li>)}</ul></details>}
         </article>) : <p>We don’t have data for this ayah’s context.</p>) : <p role="status">Loading context…</p>)
