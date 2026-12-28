@@ -86,8 +86,17 @@ function getTodayDate() {
   return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
 }
 
-function formatLocalDate(date, language, calendar) {
-  return new Intl.DateTimeFormat(language, { calendar, dateStyle: "long", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));
+function formatGregorianDate(date, language) {
+  return new Intl.DateTimeFormat(language, { calendar: "gregory", dateStyle: "long", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));
+}
+
+function formatHijriDate({ hijriDate, hijri }, language) {
+  if (!hijriDate) return "";
+  if (hijri?.monthArabic && (language === "ar" || language === "ur")) {
+    const number = new Intl.NumberFormat(language, { useGrouping: false });
+    return `${number.format(hijri.day)} ${hijri.monthArabic} ${number.format(hijri.year)} هـ`;
+  }
+  return `${hijriDate} AH`;
 }
 
 function getLocationKey(savedLocation) {
@@ -279,7 +288,7 @@ export default function MuslimsDailyEssentials() {
           {loading && <div className="daily-message"><Clock3 /> {t("loading")}</div>}
           {prayerData && !loading && (
             <>
-              <div className="daily-date-row"><div><span className="eyebrow">{t("todayDate")}</span><h2>{formatLocalDate(prayerData.date, language, "gregory")}</h2></div><div className="hijri-date">{formatLocalDate(prayerData.date, language, "islamic")}</div><button type="button" className="daily-change" onClick={() => { setLocation(null); setPrayerData(null); sessionStorage.removeItem("mauiza-daily-location"); }}>{t("changeLocation")}</button></div>
+              <div className="daily-date-row"><div><span className="eyebrow">{t("todayDate")}</span><h2>{formatGregorianDate(prayerData.date, language)}</h2></div><div className="hijri-date notranslate" translate="no">{formatHijriDate(prayerData, language)}</div><button type="button" className="daily-change" onClick={() => { setLocation(null); setPrayerData(null); sessionStorage.removeItem("mauiza-daily-location"); }}>{t("changeLocation")}</button></div>
               <div className="daily-feature-grid">
                 <article className="daily-summary-card">
                   <div className="daily-card-body"><small>{t("smartTimings")}</small><h3>{t("prayerTimes")}</h3><p>{t("method")}: {prayerData.method}</p></div>
