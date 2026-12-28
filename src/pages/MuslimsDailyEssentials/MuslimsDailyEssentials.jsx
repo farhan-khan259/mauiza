@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Clock3, Compass, LocateFixed, MapPin, Moon, MoonStar, Search, ShieldAlert, Sparkles, Sunrise, Sun, Sunset, Trash2 } from "lucide-react";
+import { Clock3, Compass, LocateFixed, MapPin, Moon, MoonStar, Bookmark, ShieldAlert, Sparkles, Sunrise, Sun, Sunset, Trash2 } from "lucide-react";
+import LocationSearch from "./LocationSearch";
 import PageHero from "../../components/PageHero/PageHero";
 import { useLanguage } from "../../context/LanguageContext";
 import { getAccurateCurrentPosition, getLocationErrorMessage } from "../../utils/geolocation";
@@ -123,8 +124,6 @@ export default function MuslimsDailyEssentials() {
   const [loading, setLoading] = useState(false);
   const [locationLoading, setLocationLoading] = useState(false);
   const [error, setError] = useState("");
-  const [search, setSearch] = useState("");
-  const [places, setPlaces] = useState([]);
   const [countdown, setCountdown] = useState(0);
   const [now, setNow] = useState(Date.now());
   const requestToken = useRef(0);
@@ -176,18 +175,6 @@ export default function MuslimsDailyEssentials() {
   }, []);
 
   useEffect(() => {
-    if (!search.trim()) { setPlaces([]); return undefined; }
-    const controller = new AbortController();
-    const timer = setTimeout(async () => {
-      try {
-        const response = await fetch(apiUrl(`/api/geocode?q=${encodeURIComponent(search.trim())}`), { signal: controller.signal });
-        if (response.ok) setPlaces((await response.json()).data || []);
-      } catch (requestError) { if (requestError.name !== "AbortError") setPlaces([]); }
-    }, 350);
-    return () => { clearTimeout(timer); controller.abort(); };
-  }, [search]);
-
-  useEffect(() => {
     const interval = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(interval);
   }, []);
@@ -209,9 +196,9 @@ export default function MuslimsDailyEssentials() {
   }, [currentPrayer, now]);
 
   const choosePlace = (place) => {
-    const lat = Number(place.latitude ?? place.lat ?? 0);
-    const lon = Number(place.longitude ?? place.lon ?? 0);
-    if (!Number.isFinite(lat) || !Number.isFinite(lon) || (lat === 0 && lon === 0)) {
+    const lat = Number(place.latitude ?? place.lat);
+    const lon = Number(place.longitude ?? place.lon);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) {
       setError(t("prayerUnavailable"));
       return;
     }
@@ -219,15 +206,13 @@ export default function MuslimsDailyEssentials() {
     const nextLocation = {
       latitude: lat,
       longitude: lon,
-      city: place.city || place.name || place.label?.split(",")[0] || "Selected location",
-      country: place.country || place.country_name || place.region || "Location",
+      city: place.coordinates ? "" : place.city || place.name || place.label?.split(",")[0] || "Selected location",
+      country: place.coordinates ? "" : place.country || place.country_name || place.region || "Location",
       accuracy: null,
       timestamp: Date.now(),
       source: "search",
     };
 
-    setSearch("");
-    setPlaces([]);
     setError("");
     requestPrayerTimes(nextLocation);
   };
@@ -275,13 +260,11 @@ export default function MuslimsDailyEssentials() {
       <section className="section daily-dashboard-section">
         <div className="container">
           <div className="daily-location-bar">
-            <div className="daily-location-copy"><MapPin /><div><span>{t("currentLocation")}</span><strong>{location?.city && location?.country ? `${location.city}, ${location.country}` : location ? t("gpsLocation") : t("noLocation")}</strong>{location && <small className="daily-coordinate-readout">{Number(location.latitude).toFixed(6)}, {Number(location.longitude).toFixed(6)}{Number.isFinite(location.accuracy) ? ` · ±${Math.round(location.accuracy)} m` : ""}</small>}</div>{location && savedLocations.some((savedLocation) => getLocationKey(savedLocation) === getLocationKey(location)) && <button type="button" className="daily-location-remove" onClick={() => deleteSavedLocation(location)} aria-label={t("deleteSavedLocation")} title={t("deleteSavedLocation")}><Trash2 aria-hidden="true" /></button>}</div>
+            <div className="daily-location-copy"><MapPin /><div><span>{t("currentLocation")}</span><strong>{location?.city && location?.country ? `${location.city}, ${location.country}` : location ? t("gpsLocation") : t("noLocation")}</strong>{location && <small className="daily-coordinate-readout">{Number(location.latitude).toFixed(6)}, {Number(location.longitude).toFixed(6)}{Number.isFinite(location.accuracy) ? ` · ±${Math.round(location.accuracy)} m` : ""}</small>}</div>{location && (savedLocations.some((savedLocation) => getLocationKey(savedLocation) === getLocationKey(location)) ? <button type="button" className="daily-location-remove" onClick={() => deleteSavedLocation(location)} aria-label={t("deleteSavedLocation")} title={t("deleteSavedLocation")}><Trash2 aria-hidden="true" /></button> : <button type="button" className="daily-location-remove" onClick={saveLocation} aria-label={t("saveLocation")} title={t("saveLocation")}><Bookmark aria-hidden="true" /></button>)}</div>
             <div className="daily-location-actions">
               <button type="button" className="daily-button daily-button-light" onClick={allowLocation} disabled={locationLoading}><LocateFixed />{locationLoading ? t("detecting") : t("allowLocation")}</button>
-              <label className="daily-place-search"><Search size={16} /><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder={"Search your location"} aria-label={t("searchCity")} /></label>
-              <button type="button" className="daily-button daily-button-save" onClick={saveLocation} disabled={!location}><MapPin />{t("saveLocation")}</button>
+              <LocationSearch onChoose={choosePlace} t={t} />
             </div>
-            {places.length > 0 && <div className="place-results">{places.map((place) => <button type="button" key={`${place.latitude}-${place.longitude}`} onClick={() => choosePlace(place)}>{place.label}</button>)}</div>}
           </div>
           {savedLocations.length > 0 && <section className="saved-locations" aria-labelledby="saved-locations-title">
             <div className="saved-locations-heading"><div><span className="eyebrow">{t("tracker")}</span><h2 id="saved-locations-title">{t("savedLocations")}</h2></div></div>

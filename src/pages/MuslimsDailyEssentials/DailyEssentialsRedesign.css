@@ -108,3 +108,20 @@ html[data-theme="dark"] .daily-message {
 @media(max-width:760px){.daily-dashboard-section{padding:42px 0 68px}.daily-dashboard-section>.container{width:min(100% - 32px,1160px)}.daily-location-bar{width:100%;gap:0}.daily-feature-grid{gap:14px;margin:30px 0 18px}.daily-summary-card .daily-card-body{padding:17px 18px 19px}.current-prayer-card{width:100%;margin-top:18px}.daily-section-heading{margin:44px 0 18px}.timeline-panel,.prohibited-panel{margin-top:38px;border-radius:16px}.prohibited-panel{padding:22px}.timing-disclaimer{margin-top:20px}.daily-info{padding:64px 0}}
 @media(max-width:560px){.daily-dashboard-section>.container{width:calc(100% - 28px)}.daily-location-bar .daily-location-actions{padding:0 16px 16px}.daily-location-actions>*{min-width:0}.daily-feature-grid{margin-top:26px}.daily-card-body{padding:17px 18px}.prayer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.prayer-card .daily-card-image{height:122px}.prayer-card .daily-card-body{padding:14px 14px 16px}.prayer-card .daily-card-body h3{font-size:15px}.prayer-card .daily-card-body>strong{font-size:20px}.timeline-panel,.prohibited-panel{padding:18px;margin-top:32px}.prohibited-panel{border-radius:15px}.prohibited-panel h2{font-size:27px}.prohibited-intro{margin:12px 0 18px}.prohibited-grid{gap:12px}.prohibited-card .daily-card-image{height:82px}.prohibited-card .daily-card-body{padding:13px 14px 15px}.prohibited-card .daily-card-body h3{font-size:20px}.daily-empty{min-height:280px;padding:64px 18px}.daily-info h2{font-size:30px}}
 @media(max-width:390px){.daily-dashboard-section>.container{width:calc(100% - 24px)}.daily-location-bar .daily-card-image{height:108px}.daily-location-bar .daily-location-copy{padding:14px}.daily-location-copy strong{font-size:14px}.current-prayer-card .daily-card-image{height:132px}.current-prayer-card .current-prayer-content{padding:19px}.current-prayer-card h2{font-size:31px}.current-prayer-card .countdown{padding:0 19px 19px}.countdown strong{font-size:31px}.prayer-grid{grid-template-columns:1fr}.prayer-card .daily-card-image{height:138px}.daily-section-heading h2{font-size:28px}.calculation-note{max-width:100%;overflow-wrap:anywhere}}
+
+.daily-search-form { display:flex; align-items:center; gap:10px; min-width:0 }
+.daily-search-form .daily-place-search { flex:1; min-width:0 }
+.daily-search-form input { width:100%; min-width:220px }
+.daily-search-form .place-results { z-index:20; max-height: min(320px,45vh); overflow:auto; inset-inline-start:0; inset-inline-end:auto; color:var(--text) }
+.daily-search-form .place-results span { padding:10px; font-size:12px }
+.daily-search-form .place-results button { text-align:start; overflow-wrap:anywhere }
+@media(max-width:900px){
+  .daily-location-actions .daily-search-form { flex:1 1 100% }
+  .daily-search-form input { min-width:0 }
+  .daily-search-form .place-results { width:100% }
+}
+@media(max-width:560px){
+  .daily-search-form { display:grid; grid-template-columns:minmax(0,1fr) }
+  .daily-search-form .place-results { position:static; margin-top:8px }
+  .daily-search-form .daily-place-search > svg { top:21px }
+}
